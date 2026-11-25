@@ -1,0 +1,203 @@
+{
+  "instituicao": "Universidade DPI",
+  "reitoria": {
+    "reitor": "Prof.ª Dra. Helena Duarte",
+    "local": "Maceió (AL)"
+  },
+  "alunos": [
+    {
+      "matricula": "2024012",
+      "nomeCompleto": "Luana Oliveira",
+      "cpf": "55566677788",
+      "dataNascimento": "2005-07-21",
+      "email": "luana.oliveira@aluno.dpi.edu.br",
+      "curso": "Sistemas de Informação",
+      "grau": "Bacharelado",
+      "dataIngresso": "2024-02-05",
+      "situacaoMatricula": "ATIVA",
+      "periodoAtual": "2026.2",
+      "periodos": [
+        {
+          "periodo": "2024.1",
+          "disciplinas": [
+            { "codigo": "SI101", "nome": "Fundamentos de Sistemas de Informação", "cargaHoraria": 60, "nota": 8.7, "situacao": "APROVADO" },
+            { "codigo": "SI102", "nome": "Lógica de Programação", "cargaHoraria": 60, "nota": 9.1, "situacao": "APROVADO" }
+          ]
+        },
+        {
+          "periodo": "2024.2",
+          "disciplinas": [
+            { "codigo": "SI201", "nome": "Programação Web", "cargaHoraria": 60, "nota": 9.5, "situacao": "APROVADO" },
+            { "codigo": "SI202", "nome": "Estatística Aplicada", "cargaHoraria": 60, "nota": 5.8, "situacao": "REPROVADO" }
+          ]
+        },
+        {
+          "periodo": "2025.1",
+          "disciplinas": [
+            { "codigo": "SI202", "nome": "Estatística Aplicada", "cargaHoraria": 60, "nota": 7.4, "situacao": "APROVADO" },
+            { "codigo": "SI301", "nome": "Análise e Projeto de Sistemas", "cargaHoraria": 60, "nota": 8.9, "situacao": "APROVADO" }
+          ]
+        },
+        {
+          "periodo": "2025.2",
+          "disciplinas": [
+            { "codigo": "SI302", "nome": "Gestão de Projetos de TI", "cargaHoraria": 60, "nota": 9.0, "situacao": "APROVADO" },
+            { "codigo": "SI303", "nome": "Banco de Dados", "cargaHoraria": 60, "nota": 8.2, "situacao": "APROVADO" }
+          ]
+        },
+        {
+          "periodo": "2026.1",
+          "disciplinas": [
+            { "codigo": "SI401", "nome": "Experiência do Usuário", "cargaHoraria": 60, "nota": 9.6, "situacao": "APROVADO" }
+          ]
+        },
+        {
+          "periodo": "2026.2",
+          "disciplinas": [
+            { "codigo": "SI402", "nome": "Ciência de Dados", "cargaHoraria": 60, "situacao": "CURSANDO" },
+            { "codigo": "SI403", "nome": "Governança de TI", "cargaHoraria": 45, "situacao": "CURSANDO" }
+          ]
+        }
+      ]
+    },
+    {
+      "matricula": "2025001",
+      "nomeCompleto": "Maria Silva",
+      "cpf": "11122233344",
+      "dataNascimento": "2006-05-15",
+      "email": "maria.silva@aluno.dpi.edu.br",
+      "curso": "Engenharia de Software",
+      "grau": "Bacharelado",
+      "dataIngresso": "2025-02-03",
+      "situacaoMatricula": "ATIVA",
+      "periodoAtual": "2026.2",
+      "periodos": [
+        {
+          "periodo": "2025.1",
+          "disciplinas": [
+            { "codigo": "ES101", "nome": "Algoritmos e Programação", "cargaHoraria": 60, "nota": 9.0, "situacao": "APROVADO" },
+            { "codigo": "MA101", "nome": "Cálculo I", "cargaHoraria": 60, "nota": 4.5, "situacao": "REPROVADO" },
+            { "codigo": "ES102", "nome": "Introdução à Engenharia de Software", "cargaHoraria": 45, "nota": 8.5, "situacao": "APROVADO" }
+          ]
+        },
+        {
+          "periodo": "2025.2",
+          "disciplinas": [
+            { "codigo": "ES201", "nome": "Estruturas de Dados", "cargaHoraria": 60, "nota": 8.0, "situacao": "APROVADO" },
+            { "codigo": "MA101", "nome": "Cálculo I", "cargaHoraria": 60, "nota": 7.0, "situacao": "APROVADO" },
+            { "codigo": "ES202", "nome": "Banco de Dados", "cargaHoraria": 60, "nota": 9.5, "situacao": "APROVADO" }
+          ]
+        },
+        {
+          "periodo": "2026.1",
+          "disciplinas": [
+            { "codigo": "ES301", "nome": "Engenharia de Requisitos", "cargaHoraria": 60, "nota": 8.8, "situacao": "APROVADO" },
+            { "codigo": "ES302", "nome": "Arquitetura de Software", "cargaHoraria": 60, "nota": 9.2, "situacao": "APROVADO" }
+          ]
+        },
+        {
+          "periodo": "2026.2",
+          "disciplinas": [
+            { "codigo": "ES401", "nome": "Segurança da Informação", "cargaHoraria": 60, "situacao": "CURSANDO" },
+            { "codigo": "ES402", "nome": "Computação em Nuvem", "cargaHoraria": 60, "situacao": "CURSANDO" }
+          ]
+        }
+      ]
+    },
+    {
+      "matricula": "2025047",
+      "nomeCompleto": "Ana Costa",
+      "cpf": "22233344455",
+      "dataNascimento": "2007-09-02",
+      "email": "ana.costa@aluno.dpi.edu.br",
+      "curso": "Ciência da Computação",
+      "grau": "Bacharelado",
+      "dataIngresso": "2025-08-04",
+      "situacaoMatricula": "ATIVA",
+      "periodoAtual": "2026.2",
+      "periodos": [
+        {
+          "periodo": "2025.2",
+          "disciplinas": [
+            { "codigo": "CC101", "nome": "Lógica de Programação", "cargaHoraria": 60, "nota": 9.7, "situacao": "APROVADO" },
+            { "codigo": "MA102", "nome": "Matemática Discreta", "cargaHoraria": 60, "nota": 8.9, "situacao": "APROVADO" }
+          ]
+        },
+        {
+          "periodo": "2026.1",
+          "disciplinas": [
+            { "codigo": "CC201", "nome": "Programação Orientada a Objetos", "cargaHoraria": 60, "nota": 9.4, "situacao": "APROVADO" },
+            { "codigo": "CC202", "nome": "Sistemas Operacionais", "cargaHoraria": 60, "nota": 7.6, "situacao": "APROVADO" }
+          ]
+        },
+        {
+          "periodo": "2026.2",
+          "disciplinas": [
+            { "codigo": "CC301", "nome": "Inteligência Artificial", "cargaHoraria": 60, "situacao": "CURSANDO" }
+          ]
+        }
+      ]
+    },
+    {
+      "matricula": "2022014",
+      "nomeCompleto": "João Pereira",
+      "cpf": "33344455566",
+      "dataNascimento": "2003-12-20",
+      "email": "joao.pereira@aluno.dpi.edu.br",
+      "curso": "Ciência da Computação",
+      "grau": "Bacharelado",
+      "dataIngresso": "2022-02-07",
+      "situacaoMatricula": "TRANCADA",
+      "periodoAtual": "2022.2",
+      "periodos": [
+        {
+          "periodo": "2022.1",
+          "disciplinas": [
+            { "codigo": "CC101", "nome": "Lógica de Programação", "cargaHoraria": 60, "nota": 6.5, "situacao": "APROVADO" },
+            { "codigo": "MA102", "nome": "Matemática Discreta", "cargaHoraria": 60, "nota": 5.0, "situacao": "REPROVADO" }
+          ]
+        },
+        {
+          "periodo": "2022.2",
+          "disciplinas": [
+            { "codigo": "CC201", "nome": "Programação Orientada a Objetos", "cargaHoraria": 60, "nota": 7.0, "situacao": "APROVADO" }
+          ]
+        }
+      ]
+    },
+    {
+      "matricula": "2021033",
+      "nomeCompleto": "Pedro Santos",
+      "cpf": "44455566677",
+      "dataNascimento": "2002-03-11",
+      "email": "pedro.santos@aluno.dpi.edu.br",
+      "curso": "Engenharia de Software",
+      "grau": "Bacharelado",
+      "dataIngresso": "2021-02-01",
+      "situacaoMatricula": "CONCLUIDA",
+      "periodoAtual": "2024.2",
+      "diploma": {
+        "titulo": "Bacharel em Engenharia de Software",
+        "dataConclusao": "2024-12-13",
+        "dataColacao": "2025-02-21",
+        "numeroRegistro": "DPI-2025-000318"
+      },
+      "periodos": [
+        {
+          "periodo": "2024.1",
+          "disciplinas": [
+            { "codigo": "ES490", "nome": "Trabalho de Conclusão de Curso I", "cargaHoraria": 90, "nota": 9.0, "situacao": "APROVADO" },
+            { "codigo": "ES480", "nome": "Gestão de Projetos", "cargaHoraria": 60, "nota": 8.2, "situacao": "APROVADO" }
+          ]
+        },
+        {
+          "periodo": "2024.2",
+          "disciplinas": [
+            { "codigo": "ES491", "nome": "Trabalho de Conclusão de Curso II", "cargaHoraria": 90, "nota": 9.5, "situacao": "APROVADO" },
+            { "codigo": "ES495", "nome": "Estágio Supervisionado", "cargaHoraria": 180, "nota": 10.0, "situacao": "APROVADO" }
+          ]
+        }
+      ]
+    }
+  ]
+}

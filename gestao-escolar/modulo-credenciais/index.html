@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Módulo de Credenciais - Hub de dados</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23166534'/%3E%3Cpath d='M14 24Q23 20 31 24V44Q23 40 14 44ZM50 24Q41 20 33 24V44Q41 40 50 44Z' fill='%23fff'/%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --ind: #166534; --ind-2: #15803d; --ind-claro: #dcfce7; --ind-escuro: #052e16; --ouro: #4ade80;
+      --bg: #f3f7f4; --painel: #fff; --borda: #dbe5de; --tinta: #14231a; --muda: #5c6f63;
+      --verde: #15803d; --verde-bg: #dcfce7; --verm: #b91c1c; --verm-bg: #fee2e2; --amb: #92400e; --amb-bg: #fef3c7; --cinza-bg: #e8efe9;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--tinta); font: 14px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    button { font: inherit; cursor: pointer; border: none; border-radius: 8px; padding: 8px 14px; font-weight: 600; background: var(--ind); color: #fff; }
+    button:hover { background: var(--ind-2); }
+    button:disabled { opacity: .5; cursor: not-allowed; }
+    button.sec { background: var(--cinza-bg); color: var(--tinta); }
+    button.sec:hover { background: #dbe6de; }
+    button.perigo { background: var(--verm); }
+    button.perigo:hover { background: #991b1b; }
+    button.pq { padding: 4px 10px; font-size: 12px; }
+    input[type=search], select { font: inherit; padding: 8px 10px; border: 1px solid var(--borda); border-radius: 8px; background: #fff; color: var(--tinta); }
+    input:focus, select:focus { outline: 2px solid #86efac; border-color: #86efac; }
+    .oculto { display: none !important; }
+    .muda { color: var(--muda); }
+    .mono { font-family: var(--mono); font-size: 12px; }
+
+    header { background: var(--ind); color: #fff; display: flex; align-items: center; gap: 18px; padding: 10px 24px; border-bottom: 4px solid var(--ouro); flex-wrap: wrap; }
+    header .marca { display: flex; align-items: center; gap: 12px; }
+    header h1 { margin: 0; font-size: 18px; }
+    header p { margin: 0; font-size: 12px; opacity: .85; }
+    header .esp { flex: 1; }
+    .chaves { display: flex; gap: 10px; flex-wrap: wrap; }
+    .chave { background: rgba(255,255,255,.12); border-radius: 10px; padding: 6px 12px; display: flex; align-items: center; gap: 10px; font-size: 12px; }
+    .chave .tit { line-height: 1.25; }
+    .chave .tit small { display: block; opacity: .8; }
+    .interruptor { position: relative; width: 42px; height: 24px; flex: 0 0 auto; }
+    .interruptor input { opacity: 0; width: 100%; height: 100%; margin: 0; position: absolute; cursor: pointer; z-index: 1; }
+    .interruptor span { position: absolute; inset: 0; background: #4d7c5d; border-radius: 24px; transition: background .15s; }
+    .interruptor span::after { content: ""; position: absolute; width: 18px; height: 18px; left: 3px; top: 3px; background: #fff; border-radius: 50%; transition: transform .15s; }
+    .interruptor input:checked + span { background: #4ade80; }
+    .interruptor input:checked + span::after { transform: translateX(18px); }
+    .interruptor input:focus-visible + span { outline: 2px solid var(--ouro); outline-offset: 2px; }
+
+    nav { background: #fff; border-bottom: 1px solid var(--borda); display: flex; gap: 4px; padding: 0 24px; }
+    nav button { background: none; color: var(--muda); border-radius: 0; padding: 13px 16px; border-bottom: 3px solid transparent; }
+    nav button:hover { background: var(--bg); color: var(--tinta); }
+    nav button[aria-selected="true"] { color: var(--ind); border-bottom-color: var(--ind); }
+    main { max-width: 1280px; margin: 0 auto; padding: 20px 24px 60px; }
+    .painel { background: var(--painel); border: 1px solid var(--borda); border-radius: 12px; padding: 18px 20px; margin-bottom: 16px; }
+    .painel h2 { margin: 0 0 4px; font-size: 17px; }
+    .painel h3 { margin: 16px 0 8px; font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--ind); }
+
+    /* alunos */
+    .filtros { display: flex; gap: 10px; flex-wrap: wrap; margin: 12px 0; }
+    .filtros input { flex: 1; min-width: 220px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--borda); vertical-align: top; }
+    th { font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: var(--muda); }
+    tbody tr.clicavel { cursor: pointer; }
+    tbody tr.clicavel:hover { background: #f3f7f4; }
+    tbody tr.sel { background: var(--ind-claro); }
+    .selo { display: inline-block; font-size: 11px; font-weight: 700; border-radius: 20px; padding: 2px 9px; white-space: nowrap; }
+    .selo.ativa, .selo.emitido { background: var(--verde-bg); color: var(--verde); }
+    .selo.transferida, .selo.aguardando { background: #e0f2fe; color: #075985; }
+    .selo.cancelada, .selo.falha { background: var(--verm-bg); color: var(--verm); }
+    .selo.concluida { background: #cffafe; color: #155e75; }
+    .selo.emitindo { background: var(--amb-bg); color: var(--amb); animation: pulsa 1s ease-in-out infinite; }
+    .selo.pendente { background: #fff; color: var(--muda); border: 1px dashed #b7cbbd; }
+    .selo.revogada { background: var(--cinza-bg); color: var(--muda); text-decoration: line-through; }
+    .selo.aviso { background: var(--amb-bg); color: var(--amb); }
+    @keyframes pulsa { 50% { opacity: .55; } }
+    .grade { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 16px; align-items: start; }
+    @media (max-width: 1000px) { .grade { grid-template-columns: 1fr; } }
+
+    /* detalhe */
+    .cab-aluno { display: flex; align-items: center; gap: 14px; }
+    .avatar { width: 52px; height: 52px; border-radius: 50%; background: var(--ind); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 18px; flex: 0 0 auto; }
+    .matricula { border: 1px solid var(--borda); border-radius: 10px; padding: 12px 14px; margin-bottom: 10px; background: #fbfdfb; }
+    .matricula .topo { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+    .campos { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 6px 14px; margin: 8px 0; }
+    .campos .k { font-size: 10px; text-transform: uppercase; letter-spacing: .05em; color: var(--muda); }
+    .campos .v { font-weight: 600; }
+    .emissao-linha { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; padding: 6px 0; border-top: 1px dashed var(--borda); }
+    .emissao-linha .esp { flex: 1; min-width: 40px; }
+    .ano-hist { margin-bottom: 10px; }
+    .ano-hist table th, .ano-hist table td { padding: 4px 8px; }
+    .aviso-caixa { background: var(--amb-bg); color: var(--amb); border-radius: 8px; padding: 8px 12px; font-size: 13px; margin: 8px 0; }
+
+    /* emissões */
+    .abas-int { display: flex; gap: 6px; margin: 8px 0 14px; }
+    .abas-int button { background: var(--cinza-bg); color: var(--tinta); }
+    .abas-int button[aria-selected="true"] { background: var(--ind); color: #fff; }
+    .barra { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin: 10px 0; }
+    .contagens { display: flex; gap: 8px; flex-wrap: wrap; }
+    .contagens div { background: var(--cinza-bg); border-radius: 10px; padding: 4px 12px; text-align: center; min-width: 78px; }
+    .contagens b { display: block; font-size: 18px; }
+    .banner { background: var(--ind-claro); border-radius: 10px; padding: 9px 14px; margin: 8px 0; }
+
+    .fundo { position: fixed; inset: 0; background: rgba(5,46,22,.55); z-index: 40; display: flex; align-items: center; justify-content: center; padding: 16px; }
+    .modal { background: #fff; border-radius: 16px; padding: 22px; width: 100%; max-width: 440px; max-height: 94vh; overflow-y: auto; text-align: center; }
+    .modal h2 { margin: 0; font-size: 18px; }
+    .modal canvas { width: 240px; height: 240px; image-rendering: pixelated; border: 1px solid var(--borda); border-radius: 10px; margin: 12px 0 6px; }
+    .modal .campo { text-align: left; margin-top: 10px; }
+    .modal .campo label { display: block; font-size: 12px; font-weight: 700; color: var(--muda); margin-bottom: 3px; }
+    .modal .campo input { width: 100%; font: 12px var(--mono); padding: 8px 10px; border: 1px solid var(--borda); border-radius: 8px; }
+    .modal .linha-btn { display: flex; gap: 8px; margin-top: 8px; justify-content: center; flex-wrap: wrap; }
+    .modal .recebida { background: var(--verde-bg); color: var(--verde); border-radius: 10px; padding: 10px; margin-top: 12px; font-weight: 700; }
+    .paginacao { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 12px; font-size: 13px; }
+    .paginacao .esp { flex: 1; }
+    .paginacao button { padding: 6px 11px; font-size: 13px; }
+    .paginacao button[aria-current="page"] { background: var(--ind); color: #fff; }
+    .paginacao button.pg { background: var(--cinza-bg); color: var(--tinta); min-width: 34px; }
+    .paginacao button.pg[aria-current="page"] { background: var(--ind); color: #fff; }
+    .paginacao select { padding: 5px 8px; }
+    .toast { position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%); background: var(--tinta); color: #fff; padding: 10px 16px; border-radius: 10px; font-size: 13px; opacity: 0; transition: opacity .2s; pointer-events: none; z-index: 50; max-width: 90vw; }
+    .toast.mostra { opacity: 1; }
+    .toast.erro { background: var(--verm); }
+    .toast.ok { background: var(--verde); }
+    .resultado { border-radius: 10px; padding: 14px 16px; margin-top: 14px; background: #f0fdf4; border: 1px solid #bbf7d0; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="marca">
+      <svg viewBox="0 0 64 64" width="40" height="40" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#fff"/><circle cx="32" cy="32" r="26" fill="none" stroke="#4ade80" stroke-width="2"/><path d="M14 24Q23 20 31 24V44Q23 40 14 44ZM50 24Q41 20 33 24V44Q41 40 50 44Z" fill="#166534"/></svg>
+      <div><h1>Módulo de Credenciais - Hub de dados</h1><p>Credenciais verificáveis do ensino básico · emissor: Sistema de Gestão Escolar</p></div>
+    </div>
+    <div class="esp"></div>
+    <div class="chaves" aria-label="Geração automática">
+      <label class="chave" title="Quando ligada, a Credencial Escolar é emitida sozinha ao chegar uma nova planilha de matrícula.">
+        <span class="tit"><strong>Credencial Escolar</strong><small>Geração automática: <span id="ch-escolar-txt">desligada</span></small></span>
+        <span class="interruptor"><input type="checkbox" id="ch-escolar" aria-label="Geração automática da Credencial Escolar" /><span></span></span>
+      </label>
+      <label class="chave" title="Quando ligada, o Certificado de Conclusão é emitido sozinho ao chegar uma nova planilha de concluintes.">
+        <span class="tit"><strong>Certificado de Conclusão</strong><small>Geração automática: <span id="ch-certificado-txt">desligada</span></small></span>
+        <span class="interruptor"><input type="checkbox" id="ch-certificado" aria-label="Geração automática do Certificado de Conclusão" /><span></span></span>
+      </label>
+    </div>
+  </header>
+  <nav role="tablist" aria-label="Seções">
+    <button type="button" role="tab" data-aba="alunos" aria-selected="true">Alunos</button>
+    <button type="button" role="tab" data-aba="emissoes" aria-selected="false">Emissões</button>
+    <button type="button" role="tab" data-aba="config" aria-selected="false">Configuração</button>
+  </nav>
+
+  <main>
+    <!-- Alunos -->
+    <section id="aba-alunos" role="tabpanel">
+      <div class="grade">
+        <div class="painel">
+          <h2>Alunos recebidos do Hub de dados educacionais</h2>
+          <div class="muda">Os dados vêm do Hub de dados educacionais e dos sistemas de matrícula das escolas: aqui não há cadastro nem edição.</div>
+          <div class="filtros">
+            <input type="search" id="busca" placeholder="Buscar por nome, CPF ou número da matrícula" aria-label="Buscar aluno" />
+            <select id="f-estado" aria-label="Estado"><option value="">Todos os estados</option></select>
+            <select id="f-etapa" aria-label="Etapa"><option value="">Todas as etapas</option><option value="EF">Fundamental</option><option value="EM">Médio</option></select>
+            <select id="f-situacao" aria-label="Situação"><option value="">Todas as situações</option><option value="ativa">Ativa</option><option value="transferida">Transferida</option><option value="cancelada">Cancelada</option><option value="concluida">Concluída</option></select>
+          </div>
+          <div style="overflow-x:auto">
+            <table>
+              <thead><tr><th>Aluno</th><th>Escola e série</th><th>Situação</th><th>Cred. Escolar</th><th>Certificado</th></tr></thead>
+              <tbody id="lista-alunos"></tbody>
+            </table>
+          </div>
+          <div class="paginacao" id="pag-alunos"></div>
+        </div>
+        <div class="painel" id="detalhe"><div class="muda">Selecione um aluno para ver matrículas, frequência, histórico e emissões.</div></div>
+      </div>
+    </section>
+
+    <!-- Emissões -->
+    <section id="aba-emissoes" role="tabpanel" class="oculto">
+      <div class="painel">
+        <h2>Emissões</h2>
+        <div class="abas-int" role="tablist">
+          <button type="button" role="tab" data-tipo="escolar" aria-selected="true">Credencial Escolar</button>
+          <button type="button" role="tab" data-tipo="certificado" aria-selected="false">Certificado de Conclusão</button>
+        </div>
+        <div id="aviso-chave" class="banner"></div>
+        <div class="barra">
+          <button type="button" id="btn-lote">Gerar credenciais em lote</button>
+          <button type="button" class="sec" id="btn-reprocessar">Reprocessar falhas</button>
+          <button type="button" class="oculto" id="btn-atualizar-hist" title="Revoga as emissões com histórico desatualizado e emite de novo, com as notas atuais">Atualizar credenciais em lote</button>
+          <div class="contagens" id="contagens"></div>
+        </div>
+        <div style="overflow-x:auto">
+          <table>
+            <thead><tr><th>Lote</th><th>Aluno</th><th>Matrícula</th><th>Status</th><th>Detalhe</th><th>Atualizado</th><th></th></tr></thead>
+            <tbody id="lista-emissoes"></tbody>
+          </table>
+        </div>
+        <div class="paginacao" id="pag-emissoes"></div>
+      </div>
+    </section>
+
+    <!-- Configuração -->
+    <section id="aba-config" role="tabpanel" class="oculto">
+      <div class="painel">
+        <h2>Geração automática</h2>
+        <div class="muda">Cada tipo de credencial tem a sua chave, no topo da página. A chave ligada emite sozinha quando chega nova planilha (matrícula para a Credencial Escolar, concluintes para o Certificado). Com a chave desligada, use o botão de lote na aba <strong>Emissões</strong>. Planilhas de notas e de frequência nunca disparam emissão.</div>
+      </div>
+      <div class="painel">
+        <h2>Zerar dados da demonstração</h2>
+        <div class="muda">Apaga lotes, alunos, matrículas, frequências, notas, conclusões e emissões. As credenciais e certificados emitidos são <strong>revogados</strong>. O catálogo e as chaves são mantidos.</div>
+        <div style="margin-top:12px"><button type="button" class="perigo" id="zerar">Zerar dados</button></div>
+        <div id="resultado-zerar"></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="fundo oculto" id="fundo-compartilhar" role="dialog" aria-modal="true" aria-labelledby="comp-titulo">
+    <div class="modal">
+      <h2 id="comp-titulo">Compartilhar com o APP do Sistema Nacional de Educação</h2>
+      <div class="muda" id="comp-quem"></div>
+      <canvas id="comp-qr" aria-label="QR code para a carteira do aluno"></canvas>
+      <div class="muda" id="comp-validade"></div>
+      <div class="recebida oculto" id="comp-recebida">✓ Credencial recebida pela carteira do aluno.</div>
+      <div class="campo"><label for="comp-base">Endereço da carteira (o aparelho do aluno precisa alcançá-lo)</label><input id="comp-base" type="text" spellcheck="false" /></div>
+      <div class="campo"><label for="comp-link">Link</label><input id="comp-link" type="text" readonly /></div>
+      <div class="linha-btn">
+        <button type="button" id="comp-copiar">Copiar link</button>
+        <a id="comp-abrir" target="_blank" rel="noopener"><button type="button" class="sec">Abrir na carteira</button></a>
+        <button type="button" class="sec" id="comp-novo">Gerar novo</button>
+        <button type="button" class="sec" id="comp-fechar">Fechar</button>
+      </div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/comum/qrcode-generator.js"></script>
+  <script src="/comum/qr.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<!--
+  Diploma da Universidade DPI — versão internacional, em inglês (Handlebars), A4 paisagem.
+
+  Segundo modelo do mesmo schema DiplomaDPI (o original em português é
+  diploma-dpi.hbs.html). A Secretaria cadastra os dois; o meta doc-language
+  abaixo diz de que idioma é cada um. O serviço escolhe o modelo pelo header
+  templateid, então o mesmo diploma sai nas duas línguas.
+
+  Os dados da credencial estão em português. Este modelo traduz o que precisa:
+    - curso, grau e título: tabela nos blocos inline abaixo (para um curso novo,
+      acrescente uma linha em "curso");
+    - datas: ajudante formatDate sobre as datas ISO (dataConclusao, dataColacao);
+    - nome da universidade e honraria da reitora: ajudante replace.
+  Ajudantes disponíveis (registrados no credential-service): eq, replace, formatDate.
+
+  Além dos campos do schema, o serviço oferece: credentialId, validationPage,
+  validationQr e validationQrEn (QR cujo link abre a validação já em inglês).
+  Não escreva chaves duplas neste comentário: o Handlebars também as preenche.
+
+  O PDF é gerado pelo wkhtmltopdf (WebKit antigo): use tabelas e CSS simples
+  (sem flexbox, grid ou variáveis CSS) e imagens embutidas. A orientação vem do
+  meta pdf-orientation (o wkhtmltopdf ignora o @page do CSS).
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="pdf-orientation" content="landscape" />
+<meta name="doc-language" content="en" />
+<title>Diploma — {{nomeCompleto}}</title>
+<style>
+  @page { size: A4 landscape; margin: 0; }
+  html, body { margin: 0; padding: 0; }
+  /* zoom 1.25: o wkhtmltopdf do serviço aplica "smart shrinking" (~0,8) e não
+     aceita opções; sem isso o diploma ocupa só 80% da folha. */
+  body { font-family: Georgia, "Times New Roman", serif; color: #1b2433; background: #fff; zoom: 1.25; }
+  .page { width: 275mm; height: 186mm; margin: 0 auto; position: relative; }
+  .frame { position: absolute; top: 0; left: 0; right: 0; bottom: 0; border: 3mm solid #1e3a8a; }
+  .frame-in { position: absolute; top: 3.5mm; left: 3.5mm; right: 3.5mm; bottom: 3.5mm; border: 0.6mm solid #f59e0b; padding: 8mm 26mm 0; text-align: center; }
+  table.head { margin: 0 auto; border-collapse: collapse; }
+  table.head td { vertical-align: middle; padding: 0 4mm; }
+  .logo { width: 20mm; height: 23mm; }
+  .inst { font-size: 21pt; font-weight: bold; color: #1e3a8a; letter-spacing: 1.5pt; text-align: left; white-space: nowrap; }
+  .sub { font-size: 9pt; color: #64708a; letter-spacing: 3pt; text-transform: uppercase; text-align: left; white-space: nowrap; }
+  .title { font-size: 34pt; color: #b7791f; letter-spacing: 12pt; margin: 6mm 0 1.5mm; font-weight: normal; }
+  .rule { width: 70mm; height: 0.6mm; background: #f59e0b; margin: 0 auto 6mm; }
+  .text { font-size: 12.5pt; line-height: 1.65; text-align: center; }
+  .name { display: block; font-size: 24pt; font-style: italic; color: #1e3a8a; margin: 3mm 0 3mm; line-height: 1.2; }
+  .degree { font-weight: bold; color: #1e3a8a; }
+  .place { font-size: 11.5pt; text-align: right; margin: 6mm 0 0; }
+  table.sig { width: 100%; margin-top: 22mm; border-collapse: collapse; }
+  table.sig td { width: 50%; text-align: center; vertical-align: top; padding: 0 18mm; font-size: 11pt; }
+  .line { border-top: 0.3mm solid #1b2433; padding-top: 2mm; }
+  .role { font-size: 9.5pt; color: #64708a; }
+  .reg { position: absolute; left: 14mm; right: 14mm; bottom: 6mm; font-family: Arial, Helvetica, sans-serif; font-size: 8pt; color: #64708a; border-top: 0.2mm solid #dfe4ec; padding-top: 2.5mm; }
+  .reg table { width: 100%; border-collapse: collapse; }
+  .reg td { vertical-align: top; padding: 0; text-align: left; }
+  .reg b { color: #1b2433; }
+  .reg td.vc { text-align: right; }
+  .reg td.vc-txt { text-align: right; vertical-align: middle; padding-right: 3mm; line-height: 1.5; }
+  .reg td.vc-qr { width: 21mm; vertical-align: middle; }
+  .reg .qr { width: 21mm; height: 21mm; display: block; }
+  .reg .code { font-family: "Courier New", Courier, monospace; color: #1b2433; }
+</style>
+</head>
+<body>
+{{#*inline "inst"}}{{replace instituicao "Universidade DPI" "DPI University"}}{{/inline}}
+{{#*inline "curso"}}{{#if (eq curso "Engenharia de Software")}}Software Engineering{{else if (eq curso "Ciência da Computação")}}Computer Science{{else if (eq curso "Sistemas de Informação")}}Information Systems{{else}}{{curso}}{{/if}}{{/inline}}
+{{#*inline "grau"}}{{#if (eq grau "Bacharelado")}}Bachelor's{{else}}{{grau}}{{/if}}{{/inline}}
+{{#*inline "titulo"}}{{#if (eq grau "Bacharelado")}}Bachelor of {{> curso}}{{else}}{{titulo}}{{/if}}{{/inline}}
+<div class="page">
+  <div class="frame"></div>
+  <div class="frame-in">
+    <table class="head">
+      <tr>
+        <td>
+          <svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 140" width="76" height="87">
+            <path d="M60 4 L112 22 V66 C112 100 89 124 60 136 C31 124 8 100 8 66 V22 Z" fill="#1e3a8a"/>
+            <path d="M60 14 L102 29 V66 C102 94 83 114 60 125 C37 114 18 94 18 66 V29 Z" fill="none" stroke="#f59e0b" stroke-width="3"/>
+            <path d="M34 48 Q47 42 58 48 V76 Q47 70 34 76 Z" fill="#ffffff"/>
+            <path d="M86 48 Q73 42 62 48 V76 Q73 70 86 76 Z" fill="#ffffff"/>
+            <text x="60" y="104" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#f59e0b" letter-spacing="2">DPI</text>
+          </svg>
+        </td>
+        <td>
+          <div class="inst">{{> inst}}</div>
+          <div class="sub">Office of the Rector</div>
+        </td>
+      </tr>
+    </table>
+
+    <div class="title">DIPLOMA</div>
+    <div class="rule"></div>
+
+    <div class="text">
+      The Rector of {{> inst}}, in the exercise of the duties of the office and in view of the
+      completion of the <b>{{> curso}}</b> program ({{> grau}}) on {{formatDate dataConclusao "en-US"}}, confers upon
+      <span class="name">{{nomeCompleto}}</span>
+      CPF (Brazilian taxpayer ID) {{cpf}}, the title of <span class="degree">{{> titulo}}</span> and grants
+      this Diploma, so that the holder may enjoy all legal rights and prerogatives.
+    </div>
+
+    <div class="place">{{local}}, Brazil, {{formatDate dataColacao "en-US"}}.</div>
+
+    <table class="sig">
+      <tr>
+        <td><div class="line">{{replace reitor "Prof.ª Dra." "Prof. Dr."}}</div><div class="role">Rector</div></td>
+        <td><div class="line">{{secretarioAcademico}}</div><div class="role">Registrar's Office</div></td>
+      </tr>
+    </table>
+
+    <div class="reg">
+      <table>
+        <tr>
+          <td style="vertical-align:middle">
+            Registration no. <b>{{numeroRegistro}}</b> · Student ID {{matricula}}<br />
+            Degree conferred on {{formatDate dataColacao "en-US"}}<br />
+            Issued as a <b>verifiable credential</b> digitally signed by {{> inst}}.<br />
+            International version (English). The Portuguese diploma is the original document.
+          </td>
+          {{#if validationQrEn}}
+          <td class="vc-txt">
+            <b>Verify authenticity:</b> scan the QR or go to<br />
+            <b>{{validationPage}}</b> and enter the code<br />
+            <span class="code">{{credentialId}}</span>
+          </td>
+          <td class="vc-qr"><img class="qr" src="{{validationQrEn}}" alt="Diploma validation QR code" /></td>
+          {{else}}
+          <td class="vc">
+            This diploma was also issued as a <b>verifiable credential</b><br />
+            digitally signed by {{> inst}}.
+          </td>
+          {{/if}}
+        </tr>
+      </table>
+    </div>
+  </div>
+</div>
+</body>
+</html>

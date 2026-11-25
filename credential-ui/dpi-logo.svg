@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 140" role="img" aria-labelledby="t">
+  <title id="t">Universidade DPI</title>
+  <!-- escudo -->
+  <path d="M60 4 L112 22 V66 C112 100 89 124 60 136 C31 124 8 100 8 66 V22 Z" fill="#1e3a8a"/>
+  <path d="M60 14 L102 29 V66 C102 94 83 114 60 125 C37 114 18 94 18 66 V29 Z" fill="none" stroke="#f59e0b" stroke-width="3"/>
+  <!-- livro aberto -->
+  <path d="M34 48 Q47 42 58 48 V76 Q47 70 34 76 Z" fill="#ffffff"/>
+  <path d="M86 48 Q73 42 62 48 V76 Q73 70 86 76 Z" fill="#ffffff"/>
+  <!-- sigla -->
+  <text x="60" y="104" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"
+        font-size="22" font-weight="700" fill="#f59e0b" letter-spacing="2">DPI</text>
+</svg>

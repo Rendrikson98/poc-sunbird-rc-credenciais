@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<!--
+  Certificado de Conclusão (ano letivo) do Sistema de Gestão Escolar — Handlebars, A4 paisagem.
+
+  Cadastrado no credential-schema pelo servidor (lib/emissao.mjs) e preenchido pelo
+  credential-service com o credentialSubject do certificado:
+    numeroMatricula, nomeCompleto, cpf, dataNascimento, escola, municipio, estado, etapa, serie,
+    turma, anoLetivoConcluido, dataConclusao, numeroRegistro, historicoConsolidadoEm,
+    historico (lista de anos: anoLetivo, serie, escola, disciplinas com disciplina e nota),
+    instituicao.
+  Variáveis extras do serviço: credentialId, validationPage, validationQr (só existem se o
+  link de validação estiver disponível). Ajudantes: eq, replace, formatDate, formatNumber.
+  Não escreva chaves duplas neste comentário: o Handlebars também as preenche.
+
+  O PDF é gerado pelo wkhtmltopdf (WebKit antigo): tabelas e CSS simples, sem flexbox/grid.
+  A orientação vem do meta pdf-orientation (o wkhtmltopdf ignora o @page do CSS).
+  O conteúdo flui: um histórico longo continua na página seguinte.
+-->
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="pdf-orientation" content="landscape" />
+<title>Certificado de Conclusão — {{nomeCompleto}}</title>
+<style>
+  @page { size: A4 landscape; margin: 0; }
+  html, body { margin: 0; padding: 0; }
+  /* zoom 1.25: compensa o "smart shrinking" do wkhtmltopdf (~0,8) */
+  body { font-family: Georgia, "Times New Roman", serif; color: #1f2340; background: #fff; zoom: 1.25; }
+  .page { width: 275mm; margin: 0 auto; padding: 0; }
+  .frame { border: 3mm solid #3730a3; padding: 1mm; }
+  .frame-in { border: 0.6mm solid #f59e0b; padding: 7mm 16mm 6mm; text-align: center; }
+  table.fill { width: 100%; height: 163mm; border-collapse: collapse; }
+  table.fill td { padding: 0; }
+  table.head { margin: 0 auto; border-collapse: collapse; }
+  table.head td { vertical-align: middle; padding: 0 3mm; }
+  .inst { font-size: 17pt; font-weight: bold; color: #3730a3; letter-spacing: 1pt; text-align: left; white-space: nowrap; }
+  .sub { font-size: 8.5pt; color: #6b7090; letter-spacing: 2.5pt; text-transform: uppercase; text-align: left; white-space: nowrap; }
+  .title { font-size: 26pt; color: #b45309; letter-spacing: 6pt; margin: 4mm 0 1mm; font-weight: normal; }
+  .rule { width: 60mm; height: 0.6mm; background: #f59e0b; margin: 0 auto 4mm; }
+  .text { font-size: 11.5pt; line-height: 1.6; text-align: center; }
+  .text b { color: #3730a3; }
+  .name { font-size: 19pt; font-style: italic; color: #3730a3; }
+  h2 { font-size: 10.5pt; letter-spacing: 1.5pt; text-transform: uppercase; color: #3730a3; margin: 5mm 0 1.5mm; text-align: left; border-bottom: 0.3mm solid #c7c9e8; padding-bottom: 1mm; }
+  table.hist { width: 100%; border-collapse: collapse; font-family: Arial, Helvetica, sans-serif; font-size: 8.5pt; text-align: left; }
+  table.hist td { border-bottom: 0.2mm solid #e3e4f2; padding: 1.4mm 2mm; vertical-align: top; }
+  table.hist td.ano { width: 42mm; white-space: nowrap; background: #f4f4fb; }
+  table.hist td.ano b { font-size: 10pt; color: #3730a3; }
+  table.hist td.ano span { color: #6b7090; font-size: 7.5pt; }
+  .d { display: inline-block; width: 49%; padding: 0.4mm 0; }
+  .d b { color: #1f2340; display: inline-block; min-width: 7mm; }
+  .vazio { font-family: Arial, Helvetica, sans-serif; font-size: 9pt; color: #6b7090; text-align: left; }
+  .nota { font-family: Arial, Helvetica, sans-serif; font-size: 7.5pt; color: #6b7090; text-align: left; margin-top: 1.5mm; }
+  table.foot { width: 100%; border-collapse: collapse; margin-top: 4mm; font-family: Arial, Helvetica, sans-serif; font-size: 8pt; color: #6b7090; border-top: 0.2mm solid #dcdcec; }
+  table.foot td { vertical-align: middle; padding: 2mm 0 0; text-align: left; }
+  table.foot td.vc-txt { text-align: right; padding-right: 3mm; line-height: 1.5; }
+  table.foot td.vc-qr { width: 19mm; }
+  table.foot b { color: #1f2340; }
+  .qr { width: 19mm; height: 19mm; display: block; }
+  .code { font-family: "Courier New", Courier, monospace; color: #1f2340; }
+</style>
+</head>
+<body>
+<div class="page">
+ <div class="frame">
+  <div class="frame-in">
+  <table class="fill"><tr><td valign="top">
+    <table class="head">
+      <tr>
+        <td>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="52" height="52">
+            <circle cx="32" cy="32" r="30" fill="#3730a3"/>
+            <circle cx="32" cy="32" r="26" fill="none" stroke="#f59e0b" stroke-width="2"/>
+            <path d="M14 24 Q23 20 31 24 V44 Q23 40 14 44 Z" fill="#fff"/>
+            <path d="M50 24 Q41 20 33 24 V44 Q41 40 50 44 Z" fill="#fff"/>
+            <path d="M32 9 L34.4 14.4 L40 15 L35.8 18.8 L37 24.4 L32 21.6 L27 24.4 L28.2 18.8 L24 15 L29.6 14.4 Z" fill="#f59e0b"/>
+          </svg>
+        </td>
+        <td>
+          <div class="inst">{{instituicao}}</div>
+          <div class="sub">Certificado digital</div>
+        </td>
+      </tr>
+    </table>
+
+    <div class="title">CERTIFICADO DE CONCLUSÃO</div>
+    <div class="rule"></div>
+
+    <div class="text">
+      Certificamos que <span class="name">{{nomeCompleto}}</span><br />
+      CPF {{cpf}}, nascido(a) em {{formatDate dataNascimento "pt-BR"}}, matrícula nº <b>{{numeroMatricula}}</b>,
+      <b>concluiu o ano letivo de {{anoLetivoConcluido}}</b> na turma <b>{{turma}}</b> do {{etapa}},
+      na {{escola}}, {{municipio}} ({{estado}}), em {{formatDate dataConclusao "pt-BR"}}.
+    </div>
+
+    <h2>Histórico escolar</h2>
+    {{#if historico}}
+    <table class="hist">
+      {{#each historico}}
+      <tr>
+        <td class="ano"><b>{{anoLetivo}}</b><br /><span>{{serie}}</span></td>
+        <td>{{#each disciplinas}}<span class="d"><b>{{formatNumber nota 1 "pt-BR"}}</b> {{disciplina}}</span>{{/each}}</td>
+      </tr>
+      {{/each}}
+    </table>
+    {{else}}
+    <div class="vazio">Nenhuma nota foi recebida até o momento.</div>
+    {{/if}}
+    <div class="nota">
+      O histórico reflete as notas recebidas até {{formatDate historicoConsolidadoEm "pt-BR"}} e pode estar incompleto.
+    </div>
+
+  </td></tr>
+  <tr><td valign="bottom">
+    <table class="foot">
+      <tr>
+        <td>
+          Registro nº <b>{{numeroRegistro}}</b><br />
+          Emitido como <b>credencial verificável</b> assinada digitalmente pelo {{instituicao}}.
+        </td>
+        {{#if validationQr}}
+        <td class="vc-txt">
+          <b>Confira a autenticidade:</b> escaneie o QR ou acesse<br />
+          <b>{{validationPage}}</b> e informe o código<br />
+          <span class="code">{{credentialId}}</span>
+        </td>
+        <td class="vc-qr"><img class="qr" src="{{validationQr}}" alt="QR de validação do certificado" /></td>
+        {{/if}}
+      </tr>
+    </table>
+  </td></tr></table>
+  </div>
+ </div>
+</div>
+</body>
+</html>

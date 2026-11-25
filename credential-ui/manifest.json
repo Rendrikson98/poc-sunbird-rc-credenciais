@@ -1,0 +1,16 @@
+{
+  "name": "Carteira Estudantil — Universidade DPI",
+  "short_name": "Carteira DPI",
+  "description": "Carteira de credenciais verificáveis da Universidade DPI (POC)",
+  "start_url": "wallet.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#172554",
+  "theme_color": "#1e3a8a",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <title>Validação de certificado — Sistema de Gestão Escolar</title>
+  <style>
+    :root {
+      --ind: #3730a3; --ind-2: #4338ca; --bg: #f4f4fa; --borda: #dedff0; --tinta: #1b1b33; --muda: #64647f;
+      --verde: #15803d; --verde-bg: #dcfce7; --verm: #b91c1c; --verm-bg: #fee2e2; --ambar: #92400e; --ambar-bg: #fef3c7;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--tinta); font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    header { background: var(--ind); color: #fff; padding: 12px 20px; border-bottom: 4px solid #a5b4fc; }
+    header h1 { margin: 0; font-size: 17px; }
+    header p { margin: 0; font-size: 12px; opacity: .85; }
+    main { max-width: 720px; margin: 0 auto; padding: 22px 16px 40px; }
+    .cartao { background: #fff; border: 1px solid var(--borda); border-radius: 14px; padding: 20px 22px; margin-bottom: 16px; }
+    h2 { margin: 0 0 6px; font-size: 20px; }
+    .muda { color: var(--muda); }
+    .oculto { display: none !important; }
+    .veredito { border-radius: 14px; padding: 18px 20px; display: flex; gap: 14px; align-items: flex-start; margin-bottom: 16px; }
+    .veredito .ic { font-size: 34px; line-height: 1; font-weight: 800; }
+    .veredito p { margin: 4px 0 0; }
+    .veredito.ok { background: var(--verde-bg); color: #14532d; border: 1px solid #bbf7d0; }
+    .veredito.no { background: var(--verm-bg); color: #7f1d1d; border: 1px solid #fecaca; }
+    .veredito.warn { background: var(--ambar-bg); color: var(--ambar); border: 1px solid #fde68a; }
+    .veredito.wait { background: #eef2ff; color: var(--ind); border: 1px solid #c7d2fe; }
+    .cab { text-align: center; padding: 6px 0 14px; border-bottom: 1px dashed #c7d2fe; margin-bottom: 12px; }
+    .cab .k { font-family: Georgia, serif; letter-spacing: .3em; color: var(--ind); font-size: 16px; }
+    .cab .n { font-family: Georgia, serif; font-style: italic; font-size: 24px; margin-top: 4px; }
+    dl { display: grid; grid-template-columns: 190px 1fr; gap: 6px 14px; margin: 0; }
+    @media (max-width: 560px) { dl { grid-template-columns: 1fr; } dd { margin-bottom: 6px; } }
+    dt { color: var(--muda); font-size: 13px; }
+    dd { margin: 0; font-weight: 600; }
+    .checks { list-style: none; margin: 0; padding: 0; }
+    .checks li { padding: 6px 0; border-bottom: 1px solid var(--borda); display: flex; gap: 10px; }
+    .checks li:last-child { border-bottom: none; }
+    .mk { font-weight: 800; width: 18px; flex: 0 0 auto; }
+    .mk.ok { color: var(--verde); } .mk.no { color: var(--verm); } .mk.na { color: var(--muda); }
+    .nota { font-size: 12px; color: var(--muda); }
+    form { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+    form label { width: 100%; font-size: 12px; font-weight: 700; color: var(--muda); }
+    form input { flex: 1; min-width: 220px; font: 14px var(--mono); border: 1px solid var(--borda); border-radius: 10px; padding: 10px 12px; }
+    button { font: inherit; font-weight: 700; cursor: pointer; border: none; border-radius: 10px; padding: 10px 18px; background: var(--ind); color: #fff; }
+    button:hover { background: var(--ind-2); }
+    footer { text-align: center; font-size: 12px; color: var(--muda); padding: 0 16px 24px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Sistema de Gestão Escolar</h1>
+    <p>Validação de certificado de conclusão</p>
+  </header>
+  <main>
+    <div class="veredito wait" id="veredito" role="status" aria-live="polite">
+      <div class="ic" id="v-ic" aria-hidden="true">…</div>
+      <div>
+        <h2 id="v-titulo">Informe o código do certificado</h2>
+        <p id="v-sub">Escaneie o QR impresso no certificado ou digite o código que aparece ao lado dele.</p>
+      </div>
+    </div>
+
+    <div class="cartao oculto" id="dados">
+      <div class="cab">
+        <div class="k">CERTIFICADO DE CONCLUSÃO</div>
+        <div class="n" id="d-nome"></div>
+      </div>
+      <dl id="d-campos"></dl>
+    </div>
+
+    <div class="cartao oculto" id="conferencias">
+      <h2 style="font-size:16px">O que foi conferido</h2>
+      <ul class="checks" id="d-checks"></ul>
+      <p class="nota" id="d-quando"></p>
+    </div>
+
+    <div class="cartao">
+      <h2 style="font-size:16px">Validar outro certificado</h2>
+      <form id="form">
+        <label for="codigo">Código de validação</label>
+        <input type="text" id="codigo" placeholder="did:rcw:…" autocomplete="off" spellcheck="false" />
+        <button type="submit">Validar</button>
+      </form>
+      <p class="nota" style="margin-top:10px">A validação consulta o emissor no momento do acesso: um certificado revogado depois de impresso aparece aqui como revogado. O CPF é exibido parcialmente.</p>
+    </div>
+  </main>
+  <footer>Sistema de Gestão Escolar (POC com dados fictícios)</footer>
+  <script src="certificado.js"></script>
+</body>
+</html>

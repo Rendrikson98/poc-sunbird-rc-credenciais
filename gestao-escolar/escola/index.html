@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sistema de Gestão da Unidade de Ensino — Matrícula</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='4' width='56' height='56' rx='14' fill='%239f1239'/%3E%3Cpath d='M32 14l18 9-18 9-18-9z M20 30v10c0 4 6 8 12 8s12-4 12-8V30' fill='%23fde68a'/%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --vinho: #9f1239; --vinho-2: #be123c; --vinho-claro: #ffe4e6; --ouro: #f59e0b;
+      --bg: #fbf7f4; --painel: #fff; --borda: #eaded8; --tinta: #2a1a1d; --muda: #6f5d61;
+      --verde: #15803d; --verde-bg: #dcfce7; --verm: #b91c1c; --verm-bg: #fee2e2; --amb: #92400e; --amb-bg: #fef3c7;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--tinta); font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    .oculto { display: none !important; }
+    .muda { color: var(--muda); }
+    .mono { font-family: var(--mono); font-size: 12px; word-break: break-all; }
+    button { font: inherit; cursor: pointer; border: none; border-radius: 10px; padding: 10px 16px; font-weight: 700; background: var(--vinho); color: #fff; }
+    button:hover { background: var(--vinho-2); }
+    button:disabled { opacity: .5; cursor: not-allowed; }
+    button.sec { background: #f3ebe7; color: var(--tinta); }
+    button.sec:hover { background: #eadfd9; }
+    input, select { width: 100%; font: inherit; padding: 10px 12px; border: 1px solid var(--borda); border-radius: 10px; background: #fff; color: var(--tinta); }
+    input:focus, select:focus { outline: 2px solid #fda4af; border-color: #fda4af; }
+    input[readonly], select:disabled { background: #f6fbf7; color: var(--tinta); }
+    label { display: block; font-size: 12px; font-weight: 700; color: var(--muda); margin-bottom: 4px; }
+
+    header { background: var(--vinho); color: #fff; border-bottom: 4px solid var(--ouro); }
+    header .wrap { max-width: 1320px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; gap: 14px; }
+    header .brasao { width: 46px; height: 46px; border-radius: 12px; background: #fde68a; color: var(--vinho); display: grid; place-items: center; font-size: 24px; }
+    header h1 { margin: 0; font-size: 19px; }
+    header p { margin: 0; font-size: 12px; opacity: .88; }
+    nav { background: #fff; border-bottom: 1px solid var(--borda); }
+    nav .wrap { max-width: 1320px; margin: 0 auto; padding: 0 24px; display: flex; gap: 4px; }
+    nav button { background: none; color: var(--muda); border-radius: 0; padding: 13px 16px; border-bottom: 3px solid transparent; }
+    nav button:hover { background: var(--bg); color: var(--tinta); }
+    nav button[aria-selected="true"] { color: var(--vinho); border-bottom-color: var(--vinho); }
+    nav .cont { background: var(--vinho-claro); color: var(--vinho); border-radius: 20px; padding: 0 8px; font-size: 12px; margin-left: 4px; }
+    main { max-width: 1320px; margin: 0 auto; padding: 22px 24px 60px; }
+    .painel { background: var(--painel); border: 1px solid var(--borda); border-radius: 14px; padding: 20px 22px; margin-bottom: 16px; }
+    .painel h2 { margin: 0 0 4px; font-size: 18px; }
+    .painel h3 { margin: 18px 0 8px; font-size: 12px; text-transform: uppercase; letter-spacing: .07em; color: var(--vinho); }
+
+    .carteira { border: 1px dashed #f0b4be; background: #fff7f8; border-radius: 14px; padding: 16px 18px; }
+    .carteira .opcoes { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
+    @media (max-width: 760px) { .carteira .opcoes { grid-template-columns: 1fr; } }
+    .opcao { background: #fff; border: 1px solid var(--borda); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 8px; }
+    .opcao strong { font-size: 15px; }
+    .opcao p { margin: 0; font-size: 13px; color: var(--muda); flex: 1; }
+    .conferido { background: var(--verde-bg); border: 1px solid #bbf7d0; color: #14532d; border-radius: 12px; padding: 12px 14px; display: flex; gap: 12px; align-items: flex-start; }
+    .conferido .esp { flex: 1; }
+    .grade { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 18px; }
+    .grade .largo { grid-column: 1 / -1; }
+    @media (max-width: 760px) { .grade { grid-template-columns: 1fr; } }
+    .campo.ok label::after { content: " ✓ conferido"; color: var(--verde); }
+    .info { background: #fbf4f1; border: 1px solid var(--borda); border-radius: 12px; padding: 12px 14px; font-size: 14px; }
+    .info dl { display: grid; grid-template-columns: 170px 1fr; gap: 4px 12px; margin: 0; }
+    .info dt { color: var(--muda); } .info dd { margin: 0; font-weight: 600; }
+    .aviso { background: var(--amb-bg); color: var(--amb); border-radius: 10px; padding: 9px 12px; font-size: 13px; }
+    .erro { background: var(--verm-bg); color: var(--verm); border-radius: 10px; padding: 9px 12px; font-size: 14px; margin-top: 12px; }
+    .acoes { display: flex; gap: 10px; margin-top: 18px; flex-wrap: wrap; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { text-align: left; padding: 7px 9px; border-bottom: 1px solid var(--borda); vertical-align: top; }
+    th { font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: var(--muda); }
+    td.n, th.n { text-align: right; }
+    .ano { margin-top: 10px; font-weight: 700; }
+    .selo { display: inline-block; font-size: 11px; font-weight: 700; border-radius: 20px; padding: 2px 9px; white-space: nowrap; }
+    .selo.manual { background: #f3ebe7; color: var(--muda); }
+    .selo.transferencia { background: #e0e7ff; color: #3730a3; }
+    .selo.certificado { background: #fef3c7; color: var(--amb); }
+    .selo.hub-dados { background: var(--verde-bg); color: var(--verde); }
+    .selo.emitido, .selo.sim { background: var(--verde-bg); color: var(--verde); }
+    .selo.aguardando { background: #e0f2fe; color: #075985; }
+    .selo.emitindo { background: var(--amb-bg); color: var(--amb); }
+    .selo.falha, .selo.nao { background: var(--verm-bg); color: var(--verm); }
+    .selo.pendente { background: #fff; color: var(--muda); border: 1px dashed #d9c3bd; }
+    .selo.revogada { background: #f3ebe7; color: var(--muda); text-decoration: line-through; }
+    .selo.so-escola { background: #f3ebe7; color: var(--muda); }
+    .cred { border: 1px solid var(--borda); border-radius: 12px; padding: 12px 14px; margin-top: 10px; background: #fff; }
+    .cred .topo { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+    .cred .esp { flex: 1; }
+    .cred .acoes { margin-top: 10px; gap: 8px; }
+    .cred .acoes button { padding: 8px 12px; font-size: 13px; }
+    .cred .acoes a { text-decoration: none; }
+    .modal.pequeno { max-width: 440px; text-align: center; }
+    .modal.pequeno canvas { width: 240px; height: 240px; margin: 12px 0 6px; }
+    .modal.pequeno .campo { text-align: left; margin-top: 10px; }
+    .modal.pequeno .campo input { font: 12px var(--mono); padding: 8px 10px; }
+    .modal.pequeno .acoes { justify-content: center; gap: 8px; }
+    .modal.pequeno .acoes button { padding: 8px 12px; font-size: 13px; }
+    .recebida { background: var(--verde-bg); color: var(--verde); border-radius: 10px; padding: 10px; margin-top: 12px; font-weight: 700; }
+    .toast { position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%); background: var(--tinta); color: #fff; padding: 10px 16px; border-radius: 10px; font-size: 13px; opacity: 0; transition: opacity .2s; pointer-events: none; z-index: 50; }
+    .toast.mostra { opacity: 1; } .toast.erro { background: var(--verm); } .toast.ok { background: var(--verde); }
+    tr.clicavel { cursor: pointer; } tr.clicavel:hover { background: #fbf4f1; } tr.sel { background: var(--vinho-claro); }
+    .lista-grade { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 16px; }
+    #aba-lista td.mono, #aba-lista td .mono, #aba-lista .selo { white-space: nowrap; }
+    #aba-lista table { font-size: 13px; }
+    #aba-lista th, #aba-lista td { padding: 7px 7px; }
+    @media (max-width: 900px) { .lista-grade { grid-template-columns: 1fr; } }
+    .feito { text-align: center; padding: 26px 10px; }
+    .feito .ic { font-size: 40px; color: var(--verde); font-weight: 800; }
+    .feito .num { font-family: var(--mono); font-size: 20px; font-weight: 700; margin: 6px 0; }
+
+    .fundo { position: fixed; inset: 0; background: rgba(42,26,29,.55); display: flex; align-items: center; justify-content: center; padding: 16px; z-index: 30; }
+    .modal { background: #fff; border-radius: 16px; width: 100%; max-width: 760px; max-height: 94vh; overflow-y: auto; padding: 22px; }
+    .modal h2 { margin: 0; font-size: 19px; }
+    .modal .cols { display: grid; grid-template-columns: 280px 1fr; gap: 20px; margin-top: 14px; }
+    @media (max-width: 720px) { .modal .cols { grid-template-columns: 1fr; } }
+    .modal canvas { width: 260px; height: 260px; image-rendering: pixelated; border: 1px solid var(--borda); border-radius: 10px; }
+    .modal .qr { text-align: center; }
+    .link-pedido { text-align: left; margin-top: 10px; }
+    .link-pedido input { font: 12px var(--mono); padding: 8px 10px; background: #fbf4f1; }
+    #m-copiar.feito { background: var(--verde); }
+    .modal .qr .acoes { gap: 6px; }
+    .modal .qr .acoes button { padding: 8px 11px; font-size: 13px; white-space: nowrap; }
+    .estado { margin-top: 8px; font-weight: 700; font-size: 14px; }
+    .estado.no { color: var(--verm); } .estado.ok { color: var(--verde); }
+    .pede h4 { margin: 0 0 4px; font-size: 13px; }
+    .pede ul { margin: 0 0 12px; padding-left: 18px; font-size: 14px; }
+    .pede .nao li { color: var(--muda); }
+    .chip { display: inline-block; background: #f3ebe7; border-radius: 20px; padding: 1px 9px; margin: 2px 3px 2px 0; font-size: 12px; color: var(--muda); }
+    footer { text-align: center; color: var(--muda); font-size: 12px; padding: 0 16px 24px; }
+  </style>
+</head>
+<body>
+  <header><div class="wrap">
+    <div class="brasao" aria-hidden="true">🍎</div>
+    <div><h1>Sistema de Gestão da Unidade de Ensino</h1><p id="sub-escola">Escola Municipal Monteiro Lobato · Secretaria Escolar · Matrícula</p></div>
+  </div></header>
+  <nav><div class="wrap" role="tablist">
+    <button type="button" role="tab" data-aba="nova" aria-selected="true">Nova matrícula</button>
+    <button type="button" role="tab" data-aba="lista" aria-selected="false">Matrículas da escola <span class="cont" id="cont">0</span></button>
+  </div></nav>
+
+  <main>
+    <!-- Nova matrícula -->
+    <section id="aba-nova">
+      <div class="painel" id="painel-form">
+        <h2>Matricular aluno</h2>
+        <p class="muda" style="margin:0 0 14px">Preencha os dados do aluno ou peça que ele apresente uma credencial pelo APP do Sistema Nacional de Educação.</p>
+
+        <div class="carteira" id="carteira-cta">
+          <strong>Usar a carteira digital do aluno</strong>
+          <div class="muda" style="font-size:13px">O aluno lê um QR code no APP, vê exatamente quais dados a escola pede e decide se compartilha.</div>
+          <div class="opcoes">
+            <div class="opcao">
+              <strong>Transferência de outra escola</strong>
+              <p>O aluno apresenta a <b>Credencial Escolar</b>. A escola aproveita os dados do aluno e o histórico escolar. A matrícula de origem é encerrada como transferida.</p>
+              <button type="button" id="btn-transferencia">Pedir Credencial Escolar (QR code)</button>
+            </div>
+            <div class="opcao">
+              <strong>Matrícula com Certificado de Conclusão</strong>
+              <p>O aluno apresenta o <b>Certificado de Conclusão</b> do ano anterior. A escola aproveita só os dados do aluno, <b>sem histórico</b>.</p>
+              <button type="button" id="btn-certificado">Pedir Certificado de Conclusão (QR code)</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="conferido oculto" id="conferido">
+          <div style="font-size:22px;font-weight:800" aria-hidden="true">✓</div>
+          <div><strong id="conf-titulo"></strong><div id="conf-sub" style="font-size:13px"></div></div>
+          <span class="esp"></span>
+          <button type="button" class="sec" id="btn-desfazer">Desfazer e preencher à mão</button>
+        </div>
+
+        <form id="form" novalidate style="margin-top:18px">
+          <div class="grade">
+            <div class="campo largo" id="c-nome"><label for="nome">Nome completo do aluno</label><input id="nome" autocomplete="off" required /></div>
+            <div class="campo" id="c-cpf"><label for="cpf">CPF</label><input id="cpf" inputmode="numeric" placeholder="000.000.000-00" autocomplete="off" required /></div>
+            <div class="campo" id="c-nasc"><label for="nasc">Data de nascimento</label><input id="nasc" type="date" required /></div>
+            <div class="campo"><label for="turma">Turma</label><select id="turma" required></select></div>
+            <div class="campo"><label for="ano">Ano letivo</label><input id="ano" readonly /></div>
+          </div>
+          <div id="bloco-origem" class="oculto" style="margin-top:16px"></div>
+          <div id="form-erro" class="erro oculto" role="alert"></div>
+          <div class="acoes">
+            <button type="submit" id="btn-matricular">Matricular</button>
+            <button type="button" class="sec" id="btn-limpar">Limpar</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="painel oculto" id="painel-feito">
+        <div class="feito">
+          <div class="ic" aria-hidden="true">✓</div>
+          <h2>Matrícula realizada</h2>
+          <div class="num" id="feito-num"></div>
+          <div id="feito-txt" class="muda"></div>
+          <div class="acoes" style="justify-content:center">
+            <button type="button" id="btn-outra">Nova matrícula</button>
+            <button type="button" class="sec" id="btn-ver-lista">Ver matrículas da escola</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lista -->
+    <section id="aba-lista" class="oculto">
+      <div class="lista-grade">
+        <div class="painel">
+          <h2>Matrículas da escola</h2>
+          <p class="muda" style="margin:0 0 10px">Inclui as recebidas do Hub de dados educacionais e as feitas aqui. Elas também aparecem no Módulo de Credenciais, que emite as credenciais. Clique num aluno para levar as credenciais à carteira ou baixar o certificado.</p>
+          <div style="overflow-x:auto"><table>
+            <thead><tr><th>Matrícula</th><th>Aluno</th><th>Turma</th><th>Origem</th><th>Hub de dados</th><th>Cred. Escolar</th><th>Certificado</th></tr></thead>
+            <tbody id="lista"></tbody>
+          </table></div>
+        </div>
+        <div class="painel" id="detalhe"><div class="muda">Selecione uma matrícula.</div></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="fundo oculto" id="modal" role="dialog" aria-modal="true" aria-labelledby="m-titulo">
+    <div class="modal">
+      <h2 id="m-titulo"></h2>
+      <div class="muda" id="m-sub" style="font-size:14px"></div>
+      <div class="cols">
+        <div class="qr">
+          <canvas id="m-qr" aria-label="QR code do pedido de compartilhamento"></canvas>
+          <div class="muda" id="m-validade" style="font-size:12px"></div>
+          <div class="estado" id="m-estado" role="status" aria-live="polite">Aguardando o aluno…</div>
+          <div class="link-pedido">
+            <label for="m-link">Link do pedido (para enviar ao aluno)</label>
+            <input id="m-link" type="text" readonly spellcheck="false" />
+          </div>
+          <div class="acoes" style="justify-content:center;margin-top:10px">
+            <button type="button" id="m-copiar" disabled>Copiar link</button>
+            <a id="m-abrir" target="_blank" rel="noopener"><button type="button" class="sec">Abrir no APP</button></a>
+            <button type="button" class="sec" id="m-cancelar">Cancelar</button>
+          </div>
+        </div>
+        <div class="pede" id="m-pede"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="fundo oculto" id="fundo-comp" role="dialog" aria-modal="true" aria-labelledby="comp-titulo">
+    <div class="modal pequeno">
+      <h2 id="comp-titulo">Levar para o APP do Sistema Nacional de Educação</h2>
+      <div class="muda" id="comp-quem"></div>
+      <canvas id="comp-qr" aria-label="QR code para a carteira do aluno"></canvas>
+      <div class="muda" id="comp-validade" style="font-size:13px"></div>
+      <div class="recebida oculto" id="comp-recebida">✓ Credencial recebida pela carteira do aluno.</div>
+      <div class="campo"><label for="comp-link">Link (para enviar ao aluno)</label><input id="comp-link" type="text" readonly spellcheck="false" /></div>
+      <div class="acoes">
+        <button type="button" id="comp-copiar">Copiar link</button>
+        <a id="comp-abrir" target="_blank" rel="noopener"><button type="button" class="sec">Abrir no APP</button></a>
+        <button type="button" class="sec" id="comp-novo">Gerar novo</button>
+        <button type="button" class="sec" id="comp-fechar">Fechar</button>
+      </div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <footer>Sistema de Gestão da Unidade de Ensino · unidade: Escola Municipal Monteiro Lobato (Maceió/AL) · POC com dados fictícios</footer>
+  <script src="/comum/qrcode-generator.js"></script>
+  <script src="/comum/qr.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <title>Validação de diploma — Universidade DPI</title>
+  <link rel="icon" href="dpi-logo.svg" type="image/svg+xml" />
+  <style>
+    :root {
+      --navy: #1e3a8a;
+      --navy-2: #1e40af;
+      --navy-dark: #172554;
+      --gold: #f59e0b;
+      --bg: #f3f5f9;
+      --border: #dfe4ec;
+      --ink: #1b2433;
+      --muted: #64708a;
+      --green: #15803d;
+      --green-bg: #dcfce7;
+      --red: #b91c1c;
+      --red-bg: #fee2e2;
+      --amber: #92400e;
+      --amber-bg: #fef3c7;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--ink); font-size: 15px; line-height: 1.5;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    header {
+      background: var(--navy); color: #fff; display: flex; align-items: center; gap: 12px;
+      padding: 12px 20px; border-bottom: 4px solid var(--gold);
+    }
+    header img { width: 36px; }
+    header h1 { margin: 0; font-size: 17px; }
+    header p { margin: 0; font-size: 12px; opacity: .8; }
+    main { max-width: 720px; margin: 0 auto; padding: 22px 16px 40px; }
+    .card { background: #fff; border: 1px solid var(--border); border-radius: 14px; padding: 20px 22px; margin-bottom: 16px; }
+    h2 { margin: 0 0 6px; font-size: 20px; }
+    .muted { color: var(--muted); }
+    .mono { font-family: var(--mono); font-size: 12px; word-break: break-all; }
+    .hidden { display: none !important; }
+
+    form.lookup { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+    form.lookup label { width: 100%; font-size: 12px; font-weight: 700; color: var(--muted); }
+    form.lookup input {
+      flex: 1; min-width: 220px; font: inherit; font-family: var(--mono); font-size: 14px;
+      border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px;
+    }
+    form.lookup input:focus { outline: 2px solid #93c5fd; border-color: #93c5fd; }
+    button {
+      font: inherit; font-weight: 700; cursor: pointer; border: none; border-radius: 10px;
+      padding: 10px 18px; background: var(--navy); color: #fff;
+    }
+    button:hover { background: var(--navy-2); }
+
+    .verdict { border-radius: 14px; padding: 18px 20px; display: flex; gap: 14px; align-items: flex-start; margin-bottom: 16px; }
+    .verdict .ic { font-size: 34px; line-height: 1; font-weight: 800; }
+    .verdict h2 { margin: 0; }
+    .verdict p { margin: 4px 0 0; }
+    .verdict.ok { background: var(--green-bg); color: #14532d; border: 1px solid #bbf7d0; }
+    .verdict.no { background: var(--red-bg); color: #7f1d1d; border: 1px solid #fecaca; }
+    .verdict.warn { background: var(--amber-bg); color: var(--amber); border: 1px solid #fde68a; }
+    .verdict.wait { background: #eef2ff; color: var(--navy); border: 1px solid #c7d2fe; }
+
+    .dip-head { text-align: center; padding: 6px 0 14px; border-bottom: 1px dashed #e9d8a6; margin-bottom: 12px; }
+    .dip-head .k { font-family: Georgia, "Times New Roman", serif; letter-spacing: .35em; color: #b7791f; font-size: 18px; }
+    .dip-head .n { font-family: Georgia, "Times New Roman", serif; font-style: italic; color: var(--navy); font-size: 24px; margin-top: 4px; }
+    .dip-head .t { font-weight: 600; }
+    dl { display: grid; grid-template-columns: 190px 1fr; gap: 6px 14px; margin: 0; }
+    @media (max-width: 560px) { dl { grid-template-columns: 1fr; } dl dd { margin-bottom: 6px; } }
+    dt { color: var(--muted); font-size: 13px; }
+    dd { margin: 0; font-weight: 600; }
+    .checks { list-style: none; margin: 0; padding: 0; }
+    .checks li { padding: 6px 0; border-bottom: 1px solid var(--border); display: flex; gap: 10px; }
+    .checks li:last-child { border-bottom: none; }
+    .checks .mk { font-weight: 800; width: 18px; flex: 0 0 auto; }
+    .checks .mk.ok { color: var(--green); }
+    .checks .mk.no { color: var(--red); }
+    .checks .mk.na { color: var(--muted); }
+    .note { font-size: 12px; color: var(--muted); }
+    footer { text-align: center; font-size: 12px; color: var(--muted); padding: 0 16px 24px; }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="dpi-logo.svg" alt="Logo da Universidade DPI" />
+    <div>
+      <h1>Universidade DPI</h1>
+      <p>Validação de diploma</p>
+    </div>
+    <span data-lang-switch style="margin-left:auto"></span>
+  </header>
+
+  <main>
+    <div class="verdict wait" id="verdict" role="status" aria-live="polite">
+      <div class="ic" id="v-ic" aria-hidden="true">…</div>
+      <div>
+        <h2 id="v-title">Informe o código do diploma</h2>
+        <p id="v-sub">Escaneie o QR impresso no diploma ou digite o código que aparece ao lado dele.</p>
+      </div>
+    </div>
+
+    <div class="card hidden" id="dados">
+      <div class="dip-head">
+        <div class="k">DIPLOMA</div>
+        <div class="n" id="d-nome"></div>
+        <div class="t" id="d-titulo"></div>
+      </div>
+      <dl id="d-campos"></dl>
+    </div>
+
+    <div class="card hidden" id="conferencias">
+      <h2 style="font-size:16px">O que foi conferido</h2>
+      <ul class="checks" id="d-checks"></ul>
+      <p class="note" id="d-quando"></p>
+    </div>
+
+    <div class="card">
+      <h2 style="font-size:16px">Validar outro diploma</h2>
+      <form class="lookup" id="form">
+        <label for="codigo">Código de validação</label>
+        <input type="text" id="codigo" placeholder="did:rcw:…" autocomplete="off" spellcheck="false" />
+        <button type="submit">Validar</button>
+      </form>
+      <p class="note" style="margin-top:10px">
+        A validação consulta a Universidade DPI no momento do acesso: um diploma revogado depois de
+        impresso aparece aqui como revogado. O CPF é exibido parcialmente.
+      </p>
+    </div>
+  </main>
+
+  <footer>Universidade DPI · Secretaria Acadêmica (POC)</footer>
+
+  <script src="i18n-en.js"></script>
+  <script src="i18n.js"></script>
+  <script src="validar-diploma.js"></script>
+</body>
+</html>

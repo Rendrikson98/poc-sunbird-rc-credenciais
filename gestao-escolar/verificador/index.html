@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal de Serviços — verificação de credenciais escolares</title>
+  <style>
+    :root { --ver: #0f766e; --ver-2: #0d9488; --bg: #f1f6f6; --borda: #d3e2e1; --tinta: #10292a; --muda: #587372;
+      --verde: #15803d; --verde-bg: #dcfce7; --verm: #b91c1c; --verm-bg: #fee2e2; --amb: #92400e; --amb-bg: #fef3c7;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--tinta); font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    header { background: var(--ver); color: #fff; padding: 12px 24px; border-bottom: 4px solid #5eead4; }
+    header h1 { margin: 0; font-size: 18px; } header p { margin: 0; font-size: 12px; opacity: .85; }
+    main { max-width: 760px; margin: 0 auto; padding: 20px 16px 50px; }
+    .cartao { background: #fff; border: 1px solid var(--borda); border-radius: 14px; padding: 18px 20px; margin-bottom: 16px; }
+    h2 { margin: 0 0 6px; font-size: 17px; }
+    .muda { color: var(--muda); } .oculto { display: none !important; } .mono { font-family: var(--mono); font-size: 12px; word-break: break-all; }
+    button { font: inherit; cursor: pointer; border: none; border-radius: 10px; padding: 10px 16px; font-weight: 700; background: var(--ver); color: #fff; }
+    button:hover { background: var(--ver-2); } button:disabled { opacity: .5; cursor: not-allowed; }
+    button.sec { background: #e2eeed; color: var(--tinta); }
+    label.rot { display: block; font-size: 12px; font-weight: 700; color: var(--muda); margin: 12px 0 4px; }
+    select, input[type=text] { width: 100%; font: inherit; padding: 9px 11px; border: 1px solid var(--borda); border-radius: 9px; background: #fff; }
+    .predefinidos { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 6px; }
+    .predefinidos button { background: #e2eeed; color: var(--ver); padding: 6px 12px; font-size: 13px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+    .chips label { border: 1px solid var(--borda); border-radius: 20px; padding: 4px 12px; font-size: 13px; cursor: pointer; background: #fff; display: flex; gap: 6px; align-items: center; }
+    .chips label.on { background: #ccfbf1; border-color: #5eead4; font-weight: 700; }
+    .chips input { margin: 0; accent-color: var(--ver); }
+    .fluxo { text-align: center; }
+    .fluxo canvas { width: 260px; height: 260px; image-rendering: pixelated; border: 1px solid var(--borda); border-radius: 10px; }
+    .estado { margin: 8px 0; font-weight: 700; }
+    .veredito { border-radius: 14px; padding: 16px 18px; display: flex; gap: 14px; align-items: flex-start; margin-bottom: 14px; }
+    .veredito .ic { font-size: 32px; font-weight: 800; line-height: 1; }
+    .veredito.ok { background: var(--verde-bg); color: #14532d; border: 1px solid #bbf7d0; }
+    .veredito.no { background: var(--verm-bg); color: #7f1d1d; border: 1px solid #fecaca; }
+    .veredito p { margin: 2px 0 0; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--borda); vertical-align: top; }
+    th { width: 38%; color: var(--muda); font-weight: 600; }
+    .checks { list-style: none; margin: 0; padding: 0; }
+    .checks li { display: flex; gap: 8px; padding: 3px 0; }
+    .mk { font-weight: 800; width: 16px; } .mk.ok { color: var(--verde); } .mk.no { color: var(--verm); } .mk.na { color: var(--muda); }
+    .linha-btn { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-top: 10px; }
+    pre { background: #f2f7f7; padding: 8px; border-radius: 8px; overflow: auto; font: 11px/1.4 var(--mono); max-height: 240px; }
+  </style>
+</head>
+<body>
+  <header><h1>Portal de Serviços</h1><p>Exemplo de serviço que pede dados da credencial escolar do aluno (com o consentimento dele)</p></header>
+  <main>
+    <div class="cartao" id="cartao-pedido">
+      <h2>O que o serviço precisa saber?</h2>
+      <p class="muda" style="margin:0">Escolha um modelo de pedido ou monte o seu. O aluno verá exatamente isto na carteira e decidirá o que enviar.</p>
+      <div class="predefinidos" id="predefinidos"></div>
+      <label class="rot" for="tipo">Credencial pedida</label>
+      <select id="tipo">
+        <option value="escolar">Credencial Escolar (escolha de campos)</option>
+        <option value="certificado">Certificado de Conclusão (documento inteiro)</option>
+      </select>
+      <label class="rot">Dados pedidos</label>
+      <div class="chips" id="chips"></div>
+      <p class="muda" id="aviso-cert" style="font-size:12px;margin:8px 0 0"></p>
+      <div style="margin-top:16px"><button type="button" id="btn-pedir">Gerar pedido (QR)</button></div>
+      <div class="muda" id="erro-pedido" style="color:var(--verm);margin-top:8px"></div>
+    </div>
+
+    <div class="cartao fluxo oculto" id="cartao-fluxo">
+      <h2>Peça ao aluno para apresentar</h2>
+      <p class="muda" style="margin:0">No APP do Sistema Nacional de Educação, toque em <strong>Apresentar</strong> e escaneie este QR.</p>
+      <canvas id="qr" aria-label="QR do pedido de verificação"></canvas>
+      <div class="estado" id="estado">Aguardando o aluno…</div>
+      <div class="linha-btn">
+        <a id="abrir" target="_blank" rel="noopener"><button type="button" class="sec">Abrir no APP</button></a>
+        <button type="button" class="sec" id="copiar">Copiar código</button>
+        <button type="button" class="sec" id="cancelar">Cancelar</button>
+      </div>
+      <div class="mono muda" id="codigo" style="margin-top:8px"></div>
+    </div>
+
+    <div class="cartao oculto" id="cartao-resultado">
+      <div class="veredito" id="veredito"><div class="ic" id="v-ic"></div><div><h2 id="v-titulo" style="margin:0"></h2><p id="v-sub"></p></div></div>
+      <h2>Dados recebidos</h2>
+      <table><tbody id="dados"></tbody></table>
+      <h2 style="margin-top:16px">Conferências</h2>
+      <ul class="checks" id="checks"></ul>
+      <details style="margin-top:10px"><summary class="muda" style="cursor:pointer">Resposta técnica</summary><pre id="bruto"></pre></details>
+      <div class="linha-btn"><button type="button" id="outro">Novo pedido</button></div>
+    </div>
+  </main>
+  <script src="/comum/qrcode-generator.js"></script>
+  <script src="/comum/qr.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

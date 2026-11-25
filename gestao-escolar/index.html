@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sistema de Gestão Escolar — PoC</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; background: linear-gradient(160deg, #1e1b4b, #3730a3 55%, #7c3aed); color: #1b1d3a; font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; display: flex; align-items: center; justify-content: center; padding: 24px; }
+    main { max-width: 860px; width: 100%; }
+    h1 { color: #fff; margin: 0 0 4px; font-size: 28px; }
+    p.sub { color: #c7d2fe; margin: 0 0 22px; }
+    .grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+    a.cartao { display: block; background: #fff; border-radius: 14px; padding: 18px 20px; text-decoration: none; color: inherit; box-shadow: 0 10px 30px rgba(0,0,0,.2); border-top: 6px solid var(--cor); }
+    a.cartao:hover { transform: translateY(-2px); }
+    a.cartao h2 { margin: 0 0 4px; font-size: 17px; color: var(--cor); }
+    a.cartao p { margin: 0; color: #62668a; font-size: 13px; }
+    .passos { margin-top: 22px; background: rgba(255,255,255,.12); border-radius: 12px; padding: 14px 18px; color: #e0e7ff; font-size: 13px; }
+    .passos ol { margin: 6px 0 0; padding-left: 20px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Sistema de Gestão Escolar</h1>
+    <p class="sub">PoC de credenciais verificáveis do ensino básico. Todos os dados são fictícios.</p>
+    <div class="grade">
+      <a class="cartao" href="/hub-dados-educacionais/" style="--cor:#166534"><h2>Hub de dados educacionais</h2><p>A secretaria estadual envia as planilhas CSV de matrícula, frequência, notas e concluintes.</p></a>
+      <a class="cartao" href="/modulo-credenciais/" style="--cor:#3730a3"><h2>Módulo de Credenciais - Hub de dados</h2><p>Consulta os alunos recebidos e emite a Credencial Escolar e o Certificado de Conclusão.</p></a>
+      <a class="cartao" href="/jornada/" style="--cor:#c2410c"><h2>APP do Sistema Nacional de Educação</h2><p>A carteira do aluno: recebe as credenciais por QR ou link e as apresenta aos serviços, com consentimento.</p></a>
+      <a class="cartao" href="/escola/" style="--cor:#9f1239"><h2>Sistema de Gestão da Unidade de Ensino</h2><p>Matrícula na Escola Municipal Monteiro Lobato: formulário manual, transferência com a Credencial Escolar ou matrícula com o Certificado de Conclusão.</p></a>
+      <a class="cartao" href="/verificador/" style="--cor:#0f766e"><h2>Portal de Serviços</h2><p>Exemplo de serviço (biblioteca, transporte, outra escola) que pede dados da credencial ao aluno.</p></a>
+    </div>
+    <div class="passos"><strong>Roteiro da demonstração</strong>
+      <ol>
+        <li>No Hub de dados educacionais, envie as planilhas da pasta <code>exemplos/</code> na ordem 01, 02, 03 e 04.</li>
+        <li>No Módulo de Credenciais, ligue ou desligue as chaves de geração automática e emita as credenciais em lote.</li>
+        <li>No Módulo de Credenciais, abra um aluno e use <strong>Compartilhar</strong> (QR ou link). No APP do Sistema Nacional de Educação, escaneie ou abra o link.</li>
+        <li>No Portal de Serviços, gere um pedido. No APP, toque em <strong>Apresentar</strong>, escolha os dados e envie.</li>
+        <li>Envie <code>05-notas-atualizacao.csv</code> e veja o histórico desatualizado e a reemissão.</li>
+        <li>Envie <code>06-concluintes-2026.csv</code> e emita os certificados: a Credencial Escolar de cada concluinte é revogada automaticamente.</li>
+      </ol>
+    </div>
+  </main>
+</body>
+</html>

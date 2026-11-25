@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechNova Soluções — Inscrição no Programa de Estágio</title>
+  <style>
+    /* Identidade visual da empresa (propositalmente diferente do azul/dourado da Universidade DPI) */
+    :root {
+      --teal: #0f766e;
+      --teal-2: #0d9488;
+      --teal-dark: #0b3b38;
+      --teal-soft: #ccfbf1;
+      --coral: #f43f5e;
+      --coral-soft: #ffe4e6;
+      --bg: #f2f6f5;
+      --panel: #ffffff;
+      --border: #d9e3e1;
+      --ink: #142322;
+      --muted: #5b6d6b;
+      --green: #15803d;
+      --green-bg: #dcfce7;
+      --red: #b91c1c;
+      --red-bg: #fee2e2;
+      --amber: #92400e;
+      --amber-bg: #fef3c7;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--ink); font-size: 14px; line-height: 1.5;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    button { font: inherit; cursor: pointer; border: none; border-radius: 10px; padding: 11px 18px; font-weight: 700; background: var(--teal); color: #fff; }
+    button:hover { background: var(--teal-2); }
+    button:disabled { opacity: .5; cursor: not-allowed; }
+    button.ghost { background: #e9f0ef; color: var(--ink); }
+    button.ghost:hover { background: #dce7e5; }
+    button.coral { background: var(--coral); }
+    button.coral:hover { background: #e11d48; }
+    button.link { background: none; color: var(--teal); padding: 0; font-weight: 600; text-decoration: underline; }
+    .hidden { display: none !important; }
+    .muted { color: var(--muted); }
+    .mono { font-family: var(--mono); font-size: 11px; word-break: break-all; }
+
+    header { background: var(--teal-dark); color: #fff; padding: 14px 28px; display: flex; align-items: center; gap: 14px; border-bottom: 4px solid var(--coral); }
+    header .brand { display: flex; align-items: center; gap: 12px; }
+    header h1 { margin: 0; font-size: 18px; letter-spacing: .01em; }
+    header p { margin: 0; font-size: 12px; opacity: .8; }
+    header .sp { flex: 1; }
+    header nav { display: flex; gap: 6px; }
+    header nav button { background: transparent; color: #cfe9e5; padding: 8px 14px; font-weight: 600; }
+    header nav button[aria-selected="true"] { background: rgba(255,255,255,.14); color: #fff; }
+
+    main { max-width: 1120px; margin: 0 auto; padding: 22px 28px 40px; }
+    .panel { background: var(--panel); border: 1px solid var(--border); border-radius: 14px; margin-bottom: 18px; }
+    .panel-b { padding: 20px 24px; }
+    .panel h2 { margin: 0 0 4px; font-size: 21px; }
+    .panel h3 { margin: 0 0 12px; font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--teal); }
+    .tag { display: inline-block; background: var(--teal-soft); color: var(--teal-dark); font-size: 12px; font-weight: 700; border-radius: 20px; padding: 3px 10px; margin: 4px 6px 0 0; }
+
+    /* vaga */
+    .job { display: grid; grid-template-columns: 1fr 260px; gap: 24px; }
+    @media (max-width: 860px) { .job { grid-template-columns: 1fr; } }
+    .job ul { margin: 6px 0 0; padding-left: 20px; }
+    .job .facts { background: #f6faf9; border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; font-size: 13px; }
+    .job .facts div { display: flex; justify-content: space-between; gap: 10px; padding: 3px 0; }
+    .job .facts b { text-align: right; }
+
+    /* atalho da carteira */
+    .vc-cta { display: flex; gap: 18px; align-items: center; background: linear-gradient(120deg, #0f766e, #115e59); color: #fff; border-radius: 14px; padding: 18px 22px; margin-bottom: 18px; }
+    .vc-cta .ic { width: 52px; height: 52px; border-radius: 14px; background: rgba(255,255,255,.15); display: flex; align-items: center; justify-content: center; font-size: 26px; flex: 0 0 auto; }
+    .vc-cta h3 { margin: 0; font-size: 17px; }
+    .vc-cta p { margin: 2px 0 0; font-size: 13px; opacity: .9; }
+    .vc-cta .sp { flex: 1; }
+    .vc-cta button { background: #fff; color: var(--teal-dark); white-space: nowrap; }
+    .vc-cta button:hover { background: var(--teal-soft); }
+    @media (max-width: 700px) { .vc-cta { flex-wrap: wrap; } }
+
+    .vc-ok { display: flex; gap: 12px; align-items: flex-start; background: var(--green-bg); border: 1px solid #bbf7d0; color: #14532d; border-radius: 12px; padding: 12px 16px; margin-bottom: 18px; }
+    .vc-ok .ic { font-size: 22px; line-height: 1; }
+    .vc-ok .sp { flex: 1; }
+
+    /* formulário */
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 18px; }
+    .grid .full { grid-column: 1 / -1; }
+    @media (max-width: 700px) { .grid { grid-template-columns: 1fr; } }
+    label.f { display: block; font-size: 12px; font-weight: 700; color: var(--muted); margin-bottom: 4px; }
+    label.f .req { color: var(--coral); }
+    input[type=text], input[type=email], input[type=tel], select, textarea {
+      width: 100%; font: inherit; color: var(--ink); background: #fff; border: 1px solid var(--border); border-radius: 9px; padding: 9px 11px;
+    }
+    input:focus, select:focus, textarea:focus { outline: 2px solid var(--teal-2); outline-offset: 0; border-color: var(--teal-2); }
+    textarea { min-height: 84px; resize: vertical; }
+    .field.verified input, .field.verified select { background: #f0fdf9; border-color: #99e2d5; color: var(--teal-dark); font-weight: 600; }
+    .vbadge { display: none; margin-left: 6px; font-size: 10px; font-weight: 800; letter-spacing: .03em; text-transform: uppercase; background: var(--teal); color: #fff; border-radius: 10px; padding: 1px 7px; vertical-align: 1px; }
+    .field.verified .vbadge { display: inline-block; }
+
+    .upload { border: 2px dashed var(--border); border-radius: 12px; padding: 18px; text-align: center; background: #fafcfc; }
+    .upload.has { border-color: var(--teal-2); background: #f0fdf9; }
+    .upload p { margin: 4px 0; }
+    .upload input[type=file] { margin-top: 8px; }
+
+    .consent { display: flex; gap: 10px; align-items: flex-start; font-size: 13px; }
+    .consent input { margin-top: 3px; }
+    .actions { display: flex; gap: 10px; justify-content: flex-end; margin-top: 18px; flex-wrap: wrap; }
+    .form-error { background: var(--red-bg); color: var(--red); border-radius: 10px; padding: 10px 14px; margin-top: 14px; }
+
+    /* histórico */
+    .hist-sum { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
+    .hist-sum div { background: #f6faf9; border: 1px solid var(--border); border-radius: 10px; padding: 6px 12px; font-size: 12px; color: var(--muted); }
+    .hist-sum b { display: block; font-size: 16px; color: var(--ink); }
+    .per { border: 1px solid var(--border); border-radius: 10px; margin-bottom: 8px; overflow: hidden; }
+    .per-t { background: #f1f7f6; padding: 6px 12px; font-weight: 700; font-size: 13px; }
+    .per table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    .per td, .per th { padding: 5px 12px; border-top: 1px solid var(--border); text-align: left; }
+    .per th { font-size: 11px; color: var(--muted); font-weight: 600; text-transform: uppercase; }
+    .per td.n { text-align: right; font-variant-numeric: tabular-nums; width: 70px; }
+    .pill { display: inline-block; font-size: 11px; font-weight: 700; border-radius: 10px; padding: 1px 8px; }
+    .pill.APROVADO { background: var(--green-bg); color: var(--green); }
+    .pill.REPROVADO { background: var(--red-bg); color: var(--red); }
+    .pill.CURSANDO { background: var(--amber-bg); color: var(--amber); }
+
+    /* modal da carteira */
+    .modal { position: fixed; inset: 0; background: rgba(8, 30, 28, .6); display: flex; align-items: center; justify-content: center; padding: 20px; z-index: 30; }
+    .modal .box { background: #fff; border-radius: 16px; max-width: 760px; width: 100%; padding: 22px 24px; box-shadow: 0 20px 50px rgba(0,0,0,.25); }
+    .modal h2 { margin: 0 0 4px; font-size: 20px; }
+    .modal .cols { display: grid; grid-template-columns: 300px 1fr; gap: 22px; margin-top: 14px; }
+    @media (max-width: 720px) { .modal .cols { grid-template-columns: 1fr; } }
+    .qr-box { text-align: center; }
+    .qr-box canvas { width: 280px; max-width: 100%; height: auto; image-rendering: pixelated; border: 1px solid var(--border); border-radius: 12px; }
+    .qr-box .renew { font-size: 12px; color: var(--muted); }
+    .copy { width: 100%; margin-top: 8px; background: #e9f0ef; color: var(--teal-dark); }
+    .copy:hover { background: #dce7e5; }
+    .copy.done { background: var(--green-bg); color: var(--green); }
+    .asks { background: #f6faf9; border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; font-size: 13px; }
+    .asks ul { margin: 4px 0 0; padding-left: 20px; }
+    .state { margin-top: 12px; padding: 10px 14px; border-radius: 10px; background: #eef6f5; font-size: 13px; }
+    .state.no { background: var(--red-bg); color: var(--red); }
+    .state.ok { background: var(--green-bg); color: var(--green); }
+    .modal .foot { display: flex; justify-content: flex-end; gap: 10px; margin-top: 16px; }
+
+    /* confirmação */
+    .done-box { text-align: center; padding: 30px 24px; }
+    .done-box .ic { font-size: 54px; color: var(--teal); }
+    .done-box h2 { margin: 6px 0; }
+    .proto { font-family: var(--mono); font-size: 18px; background: var(--teal-soft); color: var(--teal-dark); display: inline-block; padding: 6px 14px; border-radius: 10px; margin: 8px 0 14px; }
+
+    /* RH */
+    table.list { width: 100%; border-collapse: collapse; font-size: 13px; }
+    table.list th, table.list td { padding: 9px 10px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+    table.list th { font-size: 11px; text-transform: uppercase; color: var(--muted); }
+    table.list tr.sel td { background: #f0fdf9; }
+    table.list tbody tr { cursor: pointer; }
+    .origem { display: inline-block; font-size: 11px; font-weight: 700; border-radius: 10px; padding: 2px 8px; }
+    .origem.vc { background: var(--teal-soft); color: var(--teal-dark); }
+    .origem.man { background: var(--coral-soft); color: #9f1239; }
+    .detail { margin-top: 16px; border-top: 2px solid var(--teal-soft); padding-top: 14px; }
+    .kv { display: grid; grid-template-columns: 180px 1fr; gap: 4px 12px; font-size: 13px; margin-bottom: 12px; }
+    .kv dt { color: var(--muted); }
+    .kv dd { margin: 0; font-weight: 600; }
+    .note { background: var(--amber-bg); color: var(--amber); border-radius: 10px; padding: 10px 14px; font-size: 13px; margin-bottom: 12px; }
+    footer { text-align: center; font-size: 12px; color: var(--muted); padding: 10px 0 24px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+        <rect width="40" height="40" rx="10" fill="#f43f5e" />
+        <path d="M11 12h18v4h-7v13h-4V16h-7z" fill="#fff" />
+        <circle cx="29" cy="28" r="3" fill="#ccfbf1" />
+      </svg>
+      <div>
+        <h1>TechNova Soluções</h1>
+        <p>Portal de Carreiras · Programa de Estágio 2027</p>
+      </div>
+    </div>
+    <span data-lang-switch></span>
+    <div class="sp"></div>
+    <nav role="tablist" aria-label="Áreas do portal">
+      <button type="button" role="tab" id="tab-candidato" aria-selected="true" aria-controls="area-candidato">Candidatar-se</button>
+      <button type="button" role="tab" id="tab-rh" aria-selected="false" aria-controls="area-rh">Recrutamento (RH)</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =================== Área do candidato =================== -->
+    <section id="area-candidato" role="tabpanel" aria-labelledby="tab-candidato">
+      <div class="panel"><div class="panel-b job">
+        <div>
+          <span class="tag">Estágio</span><span class="tag">Híbrido · Maceió</span><span class="tag">30h/semana</span>
+          <h2 style="margin-top:8px">Estágio em Desenvolvimento de Software</h2>
+          <p class="muted" style="margin:0 0 8px">Venha construir com a gente produtos digitais usados por milhares de pessoas.</p>
+          <strong>O que você vai fazer</strong>
+          <ul>
+            <li>Desenvolver funcionalidades web com acompanhamento de um mentor;</li>
+            <li>Escrever testes e participar das revisões de código;</li>
+            <li>Participar das cerimônias do time ágil.</li>
+          </ul>
+        </div>
+        <div class="facts">
+          <div><span>Bolsa</span><b>R$ 1.800,00</b></div>
+          <div><span>Vagas</span><b>3</b></div>
+          <div><span>Público</span><b>Graduação em TI</b></div>
+          <div><span>Inscrições até</span><b>30/10/2026</b></div>
+        </div>
+      </div></div>
+
+      <form id="form" novalidate>
+        <div class="vc-cta" id="vc-cta">
+          <div class="ic" aria-hidden="true">🎓</div>
+          <div>
+            <h3>Preencha com a sua credencial acadêmica</h3>
+            <p>Use a carteira digital da sua universidade. Nome, curso, situação da matrícula e histórico chegam
+               conferidos, e você não precisa anexar o histórico em PDF.</p>
+          </div>
+          <div class="sp"></div>
+          <button type="button" id="btn-vc">Usar carteira digital</button>
+        </div>
+
+        <div class="vc-ok hidden" id="vc-ok" role="status">
+          <div class="ic" aria-hidden="true">✓</div>
+          <div>
+            <strong>Dados acadêmicos recebidos da credencial verificável</strong><br />
+            <span id="vc-ok-txt"></span>
+          </div>
+          <div class="sp"></div>
+          <button type="button" class="link" id="btn-vc-undo">Preencher manualmente</button>
+        </div>
+
+        <div class="panel"><div class="panel-b">
+          <h3>Dados pessoais</h3>
+          <div class="grid">
+            <div class="field full" id="fld-nome">
+              <label class="f" for="nome">Nome completo <span class="req">*</span><span class="vbadge">verificado</span></label>
+              <input type="text" id="nome" autocomplete="name" required />
+            </div>
+            <div class="field">
+              <label class="f" for="email">E-mail <span class="req">*</span></label>
+              <input type="email" id="email" autocomplete="email" required />
+            </div>
+            <div class="field">
+              <label class="f" for="telefone">Telefone</label>
+              <input type="tel" id="telefone" autocomplete="tel" placeholder="(41) 99999-0000" />
+            </div>
+          </div>
+        </div></div>
+
+        <div class="panel"><div class="panel-b">
+          <h3>Formação</h3>
+          <div class="grid">
+            <div class="field" id="fld-instituicao">
+              <label class="f" for="instituicao">Instituição de ensino <span class="req">*</span><span class="vbadge">verificado</span></label>
+              <input type="text" id="instituicao" required />
+            </div>
+            <div class="field" id="fld-curso">
+              <label class="f" for="curso">Curso <span class="req">*</span><span class="vbadge">verificado</span></label>
+              <input type="text" id="curso" required />
+            </div>
+            <div class="field" id="fld-situacao">
+              <label class="f" for="situacao">Situação da matrícula <span class="req">*</span><span class="vbadge">verificado</span></label>
+              <select id="situacao" required>
+                <option value="">Selecione…</option>
+                <option value="ATIVA">Ativa</option>
+                <option value="TRANCADA">Trancada</option>
+                <option value="CONCLUIDA">Concluída</option>
+                <option value="CANCELADA">Cancelada</option>
+              </select>
+            </div>
+          </div>
+
+          <h3 style="margin-top:20px">Histórico escolar <span class="req" style="color:var(--coral)">*</span></h3>
+          <div id="hist-manual">
+            <div class="upload" id="upload">
+              <p><strong>Anexe o histórico escolar em PDF</strong></p>
+              <p class="muted">O arquivo será analisado pela equipe de recrutamento. (Simulação: o arquivo não é enviado.)</p>
+              <label class="f" for="arquivo" style="margin-top:8px">Arquivo do histórico</label>
+              <input type="file" id="arquivo" accept="application/pdf,image/*" />
+              <p class="muted" id="arquivo-nome"></p>
+            </div>
+          </div>
+          <div id="hist-vc" class="hidden"></div>
+        </div></div>
+
+        <div class="panel"><div class="panel-b">
+          <h3>Sobre você</h3>
+          <label class="f" for="motivacao">Por que você quer estagiar na TechNova?</label>
+          <textarea id="motivacao" maxlength="1000"></textarea>
+          <div class="consent" style="margin-top:14px">
+            <input type="checkbox" id="lgpd" required />
+            <label for="lgpd">Autorizo a TechNova Soluções a tratar os dados desta inscrição exclusivamente para o processo seletivo, conforme a LGPD. <span class="req" style="color:var(--coral)">*</span></label>
+          </div>
+          <div class="form-error hidden" id="form-error" role="alert"></div>
+          <div class="actions">
+            <button type="reset" class="ghost" id="btn-reset">Limpar</button>
+            <button type="submit" class="coral">Enviar inscrição</button>
+          </div>
+        </div></div>
+      </form>
+
+      <div class="panel hidden" id="done"><div class="done-box">
+        <div class="ic" aria-hidden="true">✓</div>
+        <h2>Inscrição enviada</h2>
+        <p class="muted" id="done-txt"></p>
+        <div class="proto" id="done-proto"></div>
+        <div><button type="button" id="btn-again">Nova inscrição</button></div>
+      </div></div>
+    </section>
+
+    <!-- =================== Área do RH =================== -->
+    <section id="area-rh" role="tabpanel" aria-labelledby="tab-rh" class="hidden">
+      <div class="panel"><div class="panel-b">
+        <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">
+          <div style="flex:1">
+            <h2>Inscrições recebidas</h2>
+            <div class="muted">Estágio em Desenvolvimento de Software · <span id="rh-count">0</span> inscrição(ões)</div>
+          </div>
+          <button type="button" class="ghost" id="btn-clear">Apagar inscrições (simulação)</button>
+        </div>
+        <div style="overflow-x:auto;margin-top:14px">
+          <table class="list">
+            <thead><tr><th>Protocolo</th><th>Candidato</th><th>Curso</th><th>Matrícula</th><th>Origem dos dados acadêmicos</th><th>Recebida em</th></tr></thead>
+            <tbody id="rh-list"></tbody>
+          </table>
+        </div>
+        <div id="rh-detail" class="detail hidden"></div>
+      </div></div>
+    </section>
+
+    <footer>
+      Empresa fictícia para a POC. Emissor aceito para credenciais acadêmicas:
+      <strong id="trust-name">—</strong> <span class="mono" id="trust-did"></span>
+    </footer>
+  </main>
+
+  <!-- =================== Modal: pedido à carteira =================== -->
+  <div class="modal hidden" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="box">
+      <h2 id="modal-title">Compartilhar dados acadêmicos</h2>
+      <div class="muted">Escaneie com a carteira digital da sua universidade e autorize o compartilhamento.</div>
+      <div class="cols">
+        <div class="qr-box">
+          <canvas id="qr" aria-label="QR code do pedido de dados acadêmicos"></canvas>
+          <div class="renew" id="renew">Preparando…</div>
+          <button type="button" class="copy" id="copy-code" disabled>Copiar código</button>
+          <div class="muted" style="font-size:11px;margin-top:4px">Sem câmera? Cole em <strong>Colar código</strong> na carteira.</div>
+        </div>
+        <div>
+          <div class="asks">
+            <strong>A TechNova vai receber apenas</strong>
+            <ul>
+              <li>nome completo;</li>
+              <li>curso;</li>
+              <li>situação da matrícula;</li>
+              <li>histórico escolar (disciplinas, notas e situação por período);</li>
+              <li>o emissor e o identificador da credencial, para confirmar a origem e se ela não foi revogada.</li>
+            </ul>
+            <div class="muted" style="margin-top:6px">CPF, data de nascimento, e-mail e número de matrícula não são pedidos.</div>
+          </div>
+          <div class="state" id="wait-state" role="status" aria-live="polite">Aguardando a carteira…</div>
+        </div>
+      </div>
+      <div class="foot"><button type="button" class="ghost" id="btn-cancel">Cancelar</button></div>
+    </div>
+  </div>
+
+  <script src="i18n-en.js"></script>
+  <script src="i18n.js"></script>
+  <script src="qrcode-generator.js"></script>
+  <script src="estagio.js"></script>
+</body>
+</html>

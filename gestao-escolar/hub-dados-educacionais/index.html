@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hub de dados educacionais — Secretaria Estadual</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23166534'/%3E%3Cpath d='M18 33l9 9 19-20' fill='none' stroke='%23fff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --verde: #166534; --verde-2: #15803d; --verde-claro: #dcfce7; --verde-borda: #bbf7d0;
+      --bg: #f3f7f4; --painel: #fff; --borda: #dbe5de; --tinta: #14231a; --muda: #5c6f63;
+      --vermelho: #b91c1c; --vermelho-bg: #fee2e2; --ambar: #92400e; --ambar-bg: #fef3c7;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--tinta); font: 14px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    button { font: inherit; cursor: pointer; border: none; border-radius: 8px; padding: 9px 16px; font-weight: 600; background: var(--verde); color: #fff; }
+    button:hover { background: var(--verde-2); }
+    button:disabled { opacity: .5; cursor: not-allowed; }
+    button.sec { background: #e8efe9; color: var(--tinta); }
+    button.sec:hover { background: #dbe6de; }
+    button.perigo { background: var(--vermelho); }
+    button.perigo:hover { background: #991b1b; }
+    input[type=text], select { width: 100%; font: inherit; padding: 9px 11px; border: 1px solid var(--borda); border-radius: 8px; background: #fff; color: var(--tinta); }
+    input:focus, select:focus { outline: 2px solid #86efac; border-color: #86efac; }
+    label { display: block; font-size: 12px; font-weight: 700; color: var(--muda); margin-bottom: 4px; }
+    .oculto { display: none !important; }
+    .muda { color: var(--muda); }
+    .mono { font-family: var(--mono); font-size: 12px; }
+
+    /* acesso simulado */
+    #acesso { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px; background: linear-gradient(160deg, #052e16, var(--verde) 60%, #16a34a); }
+    .cartao-acesso { background: #fff; border-radius: 16px; padding: 32px; width: 100%; max-width: 400px; box-shadow: 0 20px 60px rgba(0,0,0,.3); }
+    .cartao-acesso h1 { margin: 10px 0 2px; font-size: 22px; color: var(--verde); }
+    .cartao-acesso .sub { color: var(--muda); margin-bottom: 20px; }
+    .cartao-acesso .campo { margin-bottom: 14px; }
+    .cartao-acesso button { width: 100%; margin-top: 6px; padding: 12px; }
+    .cartao-acesso .nota { font-size: 11px; color: var(--muda); margin-top: 12px; text-align: center; }
+    .logo { width: 44px; height: 44px; }
+
+    /* aplicação */
+    header { background: var(--verde); color: #fff; display: flex; align-items: center; gap: 14px; padding: 12px 24px; border-bottom: 4px solid #4ade80; }
+    header h1 { margin: 0; font-size: 18px; }
+    header p { margin: 0; font-size: 12px; opacity: .85; }
+    header .esp { flex: 1; }
+    header .usuario { font-size: 13px; display: flex; gap: 10px; align-items: center; }
+    header .usuario button { background: rgba(255,255,255,.18); padding: 6px 12px; font-size: 12px; }
+    nav { background: #fff; border-bottom: 1px solid var(--borda); display: flex; gap: 4px; padding: 0 24px; }
+    nav button { background: none; color: var(--muda); border-radius: 0; padding: 13px 16px; border-bottom: 3px solid transparent; }
+    nav button:hover { background: #f3f7f4; color: var(--tinta); }
+    nav button[aria-selected="true"] { color: var(--verde); border-bottom-color: var(--verde); }
+    main { max-width: 1100px; margin: 0 auto; padding: 22px 24px 50px; }
+    .painel { background: var(--painel); border: 1px solid var(--borda); border-radius: 12px; padding: 20px 22px; margin-bottom: 18px; }
+    .painel h2 { margin: 0 0 4px; font-size: 18px; }
+    .painel h3 { margin: 18px 0 8px; font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--verde); }
+    .linha { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 18px; }
+    @media (max-width: 760px) { .linha { grid-template-columns: 1fr; } }
+    .dica { background: #f6faf7; border: 1px solid var(--borda); border-radius: 10px; padding: 11px 14px; font-size: 13px; margin-top: 12px; }
+    .colunas span { display: inline-block; font-family: var(--mono); font-size: 12px; background: var(--verde-claro); color: var(--verde); border-radius: 6px; padding: 1px 7px; margin: 2px 3px 2px 0; }
+    .ordem { display: flex; gap: 8px; flex-wrap: wrap; margin: 8px 0 0; padding: 0; list-style: none; }
+    .ordem li { background: #eef4ef; border-radius: 20px; padding: 3px 12px; font-size: 12px; font-weight: 600; color: var(--muda); }
+    .acoes { display: flex; gap: 10px; margin-top: 16px; align-items: center; flex-wrap: wrap; }
+
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--borda); vertical-align: top; }
+    th { font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: var(--muda); }
+    td.num, th.num { text-align: right; }
+    .selo { display: inline-block; font-size: 11px; font-weight: 700; border-radius: 20px; padding: 2px 9px; white-space: nowrap; }
+    .selo.ok { background: var(--verde-claro); color: var(--verde); }
+    .selo.parcial { background: var(--ambar-bg); color: var(--ambar); }
+    .selo.rejeitado, .selo.recusado { background: var(--vermelho-bg); color: var(--vermelho); }
+
+    .resultado { border-radius: 12px; padding: 16px 18px; margin-top: 16px; border: 1px solid var(--verde-borda); background: #f0fdf4; }
+    .resultado.parcial { background: var(--ambar-bg); border-color: #fde68a; }
+    .resultado.ruim { background: var(--vermelho-bg); border-color: #fecaca; }
+    .resultado h3 { margin: 0 0 6px; font-size: 15px; text-transform: none; letter-spacing: 0; color: inherit; }
+    .contagens { display: flex; gap: 10px; flex-wrap: wrap; margin: 8px 0; }
+    .contagens div { background: rgba(255,255,255,.7); border-radius: 10px; padding: 6px 14px; text-align: center; }
+    .contagens b { display: block; font-size: 20px; }
+    .rejeicoes { margin-top: 10px; max-height: 260px; overflow: auto; background: #fff; border-radius: 8px; }
+    .toast { position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%); background: var(--tinta); color: #fff; padding: 10px 16px; border-radius: 10px; font-size: 13px; opacity: 0; transition: opacity .2s; pointer-events: none; z-index: 50; }
+    .toast.mostra { opacity: 1; }
+    .toast.erro { background: var(--vermelho); }
+    .toast.ok { background: var(--verde); }
+    details summary { cursor: pointer; color: var(--verde); font-weight: 600; }
+    .cat-grade { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; }
+    @media (max-width: 860px) { .cat-grade { grid-template-columns: 1fr; } }
+    .lista-sel { list-style: none; margin: 0; padding: 0; border: 1px solid var(--borda); border-radius: 10px; max-height: 360px; overflow: auto; }
+    .lista-sel li { padding: 9px 12px; border-bottom: 1px solid var(--borda); cursor: pointer; }
+    .lista-sel li:last-child { border-bottom: none; }
+    .lista-sel li:hover { background: #f3f7f4; }
+    .lista-sel li.ativo { background: var(--verde-claro); }
+  </style>
+</head>
+<body>
+  <!-- acesso simulado -->
+  <section id="acesso">
+    <form class="cartao-acesso" id="form-acesso">
+      <svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#166534"/><path d="M18 33l9 9 19-20" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <h1>Hub de dados educacionais</h1>
+      <div class="sub">Cadastro de alunos pelas secretarias estaduais</div>
+      <div class="campo"><label for="nome">Nome do secretário</label><input type="text" id="nome" placeholder="ex.: Marta Albuquerque" required /></div>
+      <div class="campo"><label for="estado">Estado</label><select id="estado" required></select></div>
+      <button type="submit">Entrar</button>
+      <div class="nota">Acesso simulado para a PoC — sem senha.</div>
+    </form>
+  </section>
+
+  <!-- aplicação -->
+  <section id="app" class="oculto">
+    <header>
+      <svg class="logo" viewBox="0 0 64 64" aria-hidden="true" style="width:36px;height:36px"><circle cx="32" cy="32" r="30" fill="#fff"/><path d="M18 33l9 9 19-20" fill="none" stroke="#166534" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div><h1>Hub de dados educacionais</h1><p id="cab-estado">Secretaria de Estado</p></div>
+      <div class="esp"></div>
+      <div class="usuario"><span>👤 <strong id="cab-nome"></strong></span><button type="button" id="sair">Sair</button></div>
+    </header>
+    <nav role="tablist" aria-label="Seções">
+      <button type="button" role="tab" data-aba="enviar" aria-selected="true">Enviar planilha</button>
+      <button type="button" role="tab" data-aba="lotes" aria-selected="false">Lotes enviados</button>
+      <button type="button" role="tab" data-aba="catalogo" aria-selected="false">Catálogo</button>
+      <button type="button" role="tab" data-aba="zerar" aria-selected="false">Zerar dados</button>
+    </nav>
+
+    <main>
+      <!-- Enviar -->
+      <section id="aba-enviar" role="tabpanel">
+        <div class="painel">
+          <h2>Enviar planilha</h2>
+          <div class="muda">Escolha o tipo e o arquivo CSV. Os alunos chegam ao Módulo de Credenciais assim que o lote é processado.</div>
+          <ul class="ordem" aria-label="Ordem recomendada"><li>1 · Matrícula</li><li>2 · Frequência</li><li>3 · Notas</li><li>4 · Concluintes</li></ul>
+          <div class="linha" style="margin-top:14px">
+            <div><label for="tipo">Tipo de planilha</label><select id="tipo"></select></div>
+            <div><label for="arquivo">Arquivo CSV</label><input type="file" id="arquivo" accept=".csv,text/csv" /></div>
+          </div>
+          <div class="dica" id="dica-tipo"></div>
+          <div class="acoes"><button type="button" id="enviar" disabled>Enviar planilha</button><span class="muda" id="nome-arquivo"></span></div>
+          <div id="resultado"></div>
+        </div>
+      </section>
+
+      <!-- Lotes -->
+      <section id="aba-lotes" role="tabpanel" class="oculto">
+        <div class="painel">
+          <div style="display:flex;align-items:center;gap:10px"><h2 style="flex:1">Lotes enviados</h2><button type="button" class="sec" id="atualizar-lotes">Atualizar</button></div>
+          <div style="overflow-x:auto;margin-top:10px">
+            <table>
+              <thead><tr><th>#</th><th>Data e hora</th><th>Tipo</th><th>Arquivo</th><th>Enviado por</th><th>Resultado</th><th class="num">Lidas</th><th class="num">Aceitas</th><th class="num">Rejeitadas</th></tr></thead>
+              <tbody id="lista-lotes"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Catálogo -->
+      <section id="aba-catalogo" role="tabpanel" class="oculto">
+        <div class="painel">
+          <h2>Catálogo</h2>
+          <div class="muda">Estados, escolas e turmas já cadastrados. Use os <strong>códigos</strong> nas colunas <span class="mono">escola</span> e <span class="mono">turma</span> das planilhas.</div>
+          <div class="cat-grade" style="margin-top:14px">
+            <div><label>Estado e escola</label><ul class="lista-sel" id="cat-escolas"></ul></div>
+            <div style="grid-column: span 2"><label id="cat-titulo">Turmas</label><div style="max-height:360px;overflow:auto;border:1px solid var(--borda);border-radius:10px"><table><thead><tr><th>Código da turma</th><th>Turma</th><th>Etapa</th><th>Turno</th></tr></thead><tbody id="cat-turmas"></tbody></table></div></div>
+          </div>
+          <h3>Disciplinas por etapa</h3>
+          <div id="cat-disciplinas" class="muda"></div>
+        </div>
+      </section>
+
+      <!-- Zerar -->
+      <section id="aba-zerar" role="tabpanel" class="oculto">
+        <div class="painel">
+          <h2>Zerar dados da demonstração</h2>
+          <div class="muda">Apaga lotes, alunos, matrículas, frequências, notas e conclusões, e as emissões do Módulo de Credenciais. As credenciais e certificados já emitidos são <strong>revogados</strong>. O catálogo e o estado das chaves de geração automática são mantidos.</div>
+          <div class="acoes"><button type="button" class="perigo" id="zerar">Zerar dados</button></div>
+          <div id="resultado-zerar"></div>
+        </div>
+      </section>
+    </main>
+  </section>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
