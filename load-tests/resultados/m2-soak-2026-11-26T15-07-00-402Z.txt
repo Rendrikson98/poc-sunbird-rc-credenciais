@@ -1,0 +1,60 @@
+m2 / perfil soak
+duração do teste: 1871 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_g1_resgate_ms                    196 / 193 / 275 / 303 / 398 / 1487
+  fluxo_g3_validacao_ms                  63.36 / 36.00 / 157 / 175 / 208 / 1041
+  fluxo_u1_restaurante_ms                28.46 / 26.00 / 39.00 / 42.00 / 53.00 / 104
+  http_req_duration                      17.11 / 3.50 / 73.73 / 102 / 163 / 1218
+  m2_g1_ms                               196 / 193 / 275 / 303 / 398 / 1487
+  m2_g3_ms                               63.41 / 36.00 / 157 / 175 / 208 / 1041
+  m2_u1_ms                               28.49 / 26.00 / 39.00 / 42.70 / 53.54 / 104
+
+Contadores e taxas
+  checks                                 100.00 %
+  data_received                          50856583 (27186/s)
+  data_sent                              32776243 (17521/s)
+  fluxo_g1_resgate_ok                    100.00 %
+  fluxo_g3_validacao_ok                  100.00 %
+  fluxo_u1_restaurante_ok                100.00 %
+  http_req_failed                        0.00 %
+  http_reqs                              64610 (34.54/s)
+  iterations                             10270 (5.49/s)
+
+Thresholds
+  OK     fluxo_g1_resgate_ms  p(95)<2000
+  OK     fluxo_g1_resgate_ok  rate>0.99
+  OK     fluxo_g3_validacao_ms  p(95)<2000
+  OK     fluxo_g3_validacao_ok  rate>0.99
+  OK     fluxo_u1_restaurante_ms  p(95)<2000
+  OK     fluxo_u1_restaurante_ok  rate>0.99
+  OK     http_req_failed  rate<0.01
+  OK     m2_g1_ms{fase:f1}  p(95)<2000
+  OK     m2_g1_ms{fase:f2}  p(95)<2000
+  OK     m2_g1_ms{fase:f3}  p(95)<2000
+  OK     m2_g3_ms{fase:f1}  p(95)<2000
+  OK     m2_g3_ms{fase:f2}  p(95)<2000
+  OK     m2_g3_ms{fase:f3}  p(95)<2000
+  OK     m2_u1_ms{fase:f1}  p(95)<2000
+  OK     m2_u1_ms{fase:f2}  p(95)<2000
+  OK     m2_u1_ms{fase:f3}  p(95)<2000
+
+RESULTADO: sem thresholds violados
+
+Deriva no tempo (M2): p95 por terço da duração (620 s cada)
+ G1 resgate
+  f1     med 189 ms, p95 291 ms, máx 661 ms
+  f2     med 193 ms, p95 311 ms, máx 796 ms
+  f3     med 198 ms, p95 304 ms, máx 1487 ms
+  p95 último / primeiro terço: 1.04x
+ G3 passe
+  f1     med 36 ms, p95 173 ms, máx 367 ms
+  f2     med 36 ms, p95 175 ms, máx 301 ms
+  f3     med 36 ms, p95 177 ms, máx 1041 ms
+  p95 último / primeiro terço: 1.02x
+ U1 catraca
+  f1     med 26 ms, p95 41 ms, máx 67 ms
+  f2     med 26 ms, p95 44 ms, máx 104 ms
+  f3     med 27 ms, p95 43 ms, máx 99 ms
+  p95 último / primeiro terço: 1.05x
+(memória: ver resultados/monitor-m2-soak-*.csv)

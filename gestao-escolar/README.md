@@ -1,16 +1,16 @@
 # Sistema de Gestão Escolar (POC)
 
 Cenário de credenciais verificáveis para o ensino básico, sobre o backend do Sunbird RC.
-Dados fictícios, sem autenticação, interface em português. Não altera `tools/credential-ui` (cenário da Universidade DPI).
+Dados fictícios, sem autenticação, interface em português. Não altera `credential-ui` (cenário da Universidade DPI).
 
 ## Como subir
 
-1. Suba o backend (identity 3332, credential-schema 3333, credential 3000, oid4vc 3400), como no cenário da universidade.
-2. Se for a primeira vez com este cenário, o serviço `credential` precisa ter sido reconstruído com o suporte ao cabeçalho `validationurl` e ao ajudante `formatNumber` (ver `services/credentials-service`).
+1. Suba o backend (identity 3332, credential-schema 3333, credential 3000, oid4vc 3400) com o `start-local-stack.sh` do `sunbird-rc-core` (branch `poc-local`), como em `credential-ui/README.md` (Pré-requisitos).
+2. A imagem `sunbird-rc-credential:local` precisa ser dessa branch, que tem o cabeçalho `validationurl` e os ajudantes `formatDate` e `formatNumber`.
 3. Rode:
 
 ```
-cd tools/gestao-escolar
+cd gestao-escolar
 node server.mjs
 ```
 

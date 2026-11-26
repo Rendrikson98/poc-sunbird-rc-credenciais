@@ -1,0 +1,1865 @@
+[23:42:34] k6 g3 estresse 
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: cenarios/g3.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 500 max VUs, 10m30s max duration (incl. graceful stop):
+              * g3_validacao: Up to 50.00 iterations/s for 10m0s over 5 stages (maxVUs: 100-500, gracefulStop: 30s)
+
+
+Run            [ 100% ] setup()
+g3_validacao   [   0% ]
+
+Run            [ 100% ] setup()
+g3_validacao   [   0% ]
+
+Run            [ 100% ] setup()
+g3_validacao   [   0% ]
+
+Run            [ 100% ] setup()
+g3_validacao   [   0% ]
+
+Run            [ 100% ] setup()
+g3_validacao   [   0% ]
+
+Run            [ 100% ] setup()
+g3_validacao   [   0% ]
+
+Run            [ 100% ] setup()
+g3_validacao   [   0% ]
+
+Run            [ 100% ] setup()
+g3_validacao   [   0% ]
+
+running (00m09.0s), 000/100 VUs, 0 complete and 0 interrupted iterations
+g3_validacao   [   0% ] 000/100 VUs  00m00.9s/10m0s  00.20 iters/s
+
+running (00m10.0s), 000/100 VUs, 0 complete and 0 interrupted iterations
+g3_validacao   [   0% ] 000/100 VUs  00m01.9s/10m0s  00.20 iters/s
+
+running (00m11.0s), 000/100 VUs, 0 complete and 0 interrupted iterations
+g3_validacao   [   0% ] 000/100 VUs  00m02.9s/10m0s  00.20 iters/s
+
+running (00m12.0s), 000/100 VUs, 0 complete and 0 interrupted iterations
+g3_validacao   [   1% ] 000/100 VUs  00m03.9s/10m0s  00.20 iters/s
+
+running (00m13.0s), 000/100 VUs, 0 complete and 0 interrupted iterations
+g3_validacao   [   1% ] 000/100 VUs  00m04.9s/10m0s  00.20 iters/s
+
+running (00m14.0s), 000/100 VUs, 1 complete and 0 interrupted iterations
+g3_validacao   [   1% ] 000/100 VUs  00m05.9s/10m0s  00.49 iters/s
+
+running (00m15.0s), 000/100 VUs, 1 complete and 0 interrupted iterations
+g3_validacao   [   1% ] 000/100 VUs  00m06.9s/10m0s  00.49 iters/s
+
+running (00m16.0s), 000/100 VUs, 2 complete and 0 interrupted iterations
+g3_validacao   [   1% ] 000/100 VUs  00m07.9s/10m0s  00.64 iters/s
+
+running (00m17.0s), 000/100 VUs, 3 complete and 0 interrupted iterations
+g3_validacao   [   1% ] 000/100 VUs  00m08.9s/10m0s  00.76 iters/s
+
+running (00m18.0s), 000/100 VUs, 4 complete and 0 interrupted iterations
+g3_validacao   [   2% ] 000/100 VUs  00m09.9s/10m0s  00.86 iters/s
+
+running (00m19.0s), 000/100 VUs, 4 complete and 0 interrupted iterations
+g3_validacao   [   2% ] 000/100 VUs  00m10.9s/10m0s  00.86 iters/s
+
+running (00m20.0s), 000/100 VUs, 5 complete and 0 interrupted iterations
+g3_validacao   [   2% ] 000/100 VUs  00m11.9s/10m0s  00.96 iters/s
+
+running (00m21.0s), 000/100 VUs, 6 complete and 0 interrupted iterations
+g3_validacao   [   2% ] 000/100 VUs  00m12.9s/10m0s  01.04 iters/s
+
+running (00m22.0s), 000/100 VUs, 8 complete and 0 interrupted iterations
+g3_validacao   [   2% ] 000/100 VUs  00m13.9s/10m0s  01.19 iters/s
+
+running (00m23.0s), 000/100 VUs, 9 complete and 0 interrupted iterations
+g3_validacao   [   2% ] 000/100 VUs  00m14.9s/10m0s  01.26 iters/s
+
+running (00m24.0s), 000/100 VUs, 10 complete and 0 interrupted iterations
+g3_validacao   [   3% ] 000/100 VUs  00m15.9s/10m0s  01.32 iters/s
+
+running (00m25.0s), 000/100 VUs, 11 complete and 0 interrupted iterations
+g3_validacao   [   3% ] 000/100 VUs  00m16.9s/10m0s  01.38 iters/s
+
+running (00m26.0s), 000/100 VUs, 13 complete and 0 interrupted iterations
+g3_validacao   [   3% ] 000/100 VUs  00m17.9s/10m0s  01.50 iters/s
+
+running (00m27.0s), 000/100 VUs, 14 complete and 0 interrupted iterations
+g3_validacao   [   3% ] 000/100 VUs  00m18.9s/10m0s  01.55 iters/s
+
+running (00m28.0s), 000/100 VUs, 16 complete and 0 interrupted iterations
+g3_validacao   [   3% ] 000/100 VUs  00m19.9s/10m0s  01.66 iters/s
+
+running (00m29.0s), 000/100 VUs, 18 complete and 0 interrupted iterations
+g3_validacao   [   3% ] 000/100 VUs  00m20.9s/10m0s  01.76 iters/s
+
+running (00m30.0s), 000/100 VUs, 19 complete and 0 interrupted iterations
+g3_validacao   [   4% ] 000/100 VUs  00m21.9s/10m0s  01.80 iters/s
+
+running (00m31.0s), 000/100 VUs, 21 complete and 0 interrupted iterations
+g3_validacao   [   4% ] 000/100 VUs  00m22.9s/10m0s  01.89 iters/s
+
+running (00m32.0s), 000/100 VUs, 23 complete and 0 interrupted iterations
+g3_validacao   [   4% ] 000/100 VUs  00m23.9s/10m0s  01.98 iters/s
+
+running (00m33.0s), 000/100 VUs, 25 complete and 0 interrupted iterations
+g3_validacao   [   4% ] 000/100 VUs  00m24.9s/10m0s  02.06 iters/s
+
+running (00m34.0s), 000/100 VUs, 27 complete and 0 interrupted iterations
+g3_validacao   [   4% ] 000/100 VUs  00m25.9s/10m0s  02.14 iters/s
+
+running (00m35.0s), 000/100 VUs, 30 complete and 0 interrupted iterations
+g3_validacao   [   4% ] 000/100 VUs  00m26.9s/10m0s  02.25 iters/s
+
+running (00m36.0s), 000/100 VUs, 32 complete and 0 interrupted iterations
+g3_validacao   [   5% ] 000/100 VUs  00m27.9s/10m0s  02.33 iters/s
+
+running (00m37.0s), 000/100 VUs, 34 complete and 0 interrupted iterations
+g3_validacao   [   5% ] 000/100 VUs  00m28.9s/10m0s  02.40 iters/s
+
+running (00m38.0s), 000/100 VUs, 37 complete and 0 interrupted iterations
+g3_validacao   [   5% ] 000/100 VUs  00m29.9s/10m0s  02.50 iters/s
+
+running (00m39.0s), 000/100 VUs, 39 complete and 0 interrupted iterations
+g3_validacao   [   5% ] 000/100 VUs  00m30.9s/10m0s  02.57 iters/s
+
+running (00m40.0s), 000/100 VUs, 42 complete and 0 interrupted iterations
+g3_validacao   [   5% ] 000/100 VUs  00m31.9s/10m0s  02.66 iters/s
+
+running (00m41.0s), 000/100 VUs, 45 complete and 0 interrupted iterations
+g3_validacao   [   5% ] 000/100 VUs  00m32.9s/10m0s  02.75 iters/s
+
+running (00m42.0s), 000/100 VUs, 47 complete and 0 interrupted iterations
+g3_validacao   [   6% ] 000/100 VUs  00m33.9s/10m0s  02.81 iters/s
+
+running (00m43.0s), 000/100 VUs, 50 complete and 0 interrupted iterations
+g3_validacao   [   6% ] 000/100 VUs  00m34.9s/10m0s  02.90 iters/s
+
+running (00m44.0s), 000/100 VUs, 53 complete and 0 interrupted iterations
+g3_validacao   [   6% ] 000/100 VUs  00m35.9s/10m0s  02.99 iters/s
+
+running (00m45.0s), 000/100 VUs, 56 complete and 0 interrupted iterations
+g3_validacao   [   6% ] 000/100 VUs  00m36.9s/10m0s  03.07 iters/s
+
+running (00m46.0s), 000/100 VUs, 59 complete and 0 interrupted iterations
+g3_validacao   [   6% ] 000/100 VUs  00m37.9s/10m0s  03.15 iters/s
+
+running (00m47.0s), 001/100 VUs, 62 complete and 0 interrupted iterations
+g3_validacao   [   6% ] 001/100 VUs  00m38.9s/10m0s  03.25 iters/s
+
+running (00m48.0s), 000/100 VUs, 66 complete and 0 interrupted iterations
+g3_validacao   [   7% ] 000/100 VUs  00m39.9s/10m0s  03.33 iters/s
+
+running (00m49.0s), 000/100 VUs, 69 complete and 0 interrupted iterations
+g3_validacao   [   7% ] 000/100 VUs  00m40.9s/10m0s  03.40 iters/s
+
+running (00m50.0s), 000/100 VUs, 73 complete and 0 interrupted iterations
+g3_validacao   [   7% ] 000/100 VUs  00m41.9s/10m0s  03.50 iters/s
+
+running (00m51.0s), 000/100 VUs, 76 complete and 0 interrupted iterations
+g3_validacao   [   7% ] 000/100 VUs  00m42.9s/10m0s  03.57 iters/s
+
+running (00m52.0s), 000/100 VUs, 80 complete and 0 interrupted iterations
+g3_validacao   [   7% ] 000/100 VUs  00m43.9s/10m0s  03.66 iters/s
+
+running (00m53.0s), 000/100 VUs, 83 complete and 0 interrupted iterations
+g3_validacao   [   7% ] 000/100 VUs  00m44.9s/10m0s  03.73 iters/s
+
+running (00m54.0s), 000/100 VUs, 87 complete and 0 interrupted iterations
+g3_validacao   [   8% ] 000/100 VUs  00m45.9s/10m0s  03.82 iters/s
+
+running (00m55.0s), 000/100 VUs, 91 complete and 0 interrupted iterations
+g3_validacao   [   8% ] 000/100 VUs  00m46.9s/10m0s  03.91 iters/s
+
+running (00m56.0s), 000/100 VUs, 95 complete and 0 interrupted iterations
+g3_validacao   [   8% ] 000/100 VUs  00m47.9s/10m0s  03.99 iters/s
+
+running (00m57.0s), 000/100 VUs, 99 complete and 0 interrupted iterations
+g3_validacao   [   8% ] 000/100 VUs  00m48.9s/10m0s  04.07 iters/s
+
+running (00m58.0s), 000/100 VUs, 103 complete and 0 interrupted iterations
+g3_validacao   [   8% ] 000/100 VUs  00m49.9s/10m0s  04.15 iters/s
+
+running (00m59.0s), 000/100 VUs, 107 complete and 0 interrupted iterations
+g3_validacao   [   8% ] 000/100 VUs  00m50.9s/10m0s  04.23 iters/s
+
+running (01m00.0s), 000/100 VUs, 112 complete and 0 interrupted iterations
+g3_validacao   [   9% ] 000/100 VUs  00m51.9s/10m0s  04.33 iters/s
+
+running (01m01.0s), 000/100 VUs, 116 complete and 0 interrupted iterations
+g3_validacao   [   9% ] 000/100 VUs  00m52.9s/10m0s  04.41 iters/s
+
+running (01m02.0s), 001/100 VUs, 120 complete and 0 interrupted iterations
+g3_validacao   [   9% ] 001/100 VUs  00m53.9s/10m0s  04.50 iters/s
+
+running (01m03.0s), 000/100 VUs, 125 complete and 0 interrupted iterations
+g3_validacao   [   9% ] 000/100 VUs  00m54.9s/10m0s  04.57 iters/s
+
+running (01m04.0s), 000/100 VUs, 130 complete and 0 interrupted iterations
+g3_validacao   [   9% ] 000/100 VUs  00m55.9s/10m0s  04.66 iters/s
+
+running (01m05.0s), 000/100 VUs, 134 complete and 0 interrupted iterations
+g3_validacao   [   9% ] 000/100 VUs  00m56.9s/10m0s  04.73 iters/s
+
+running (01m06.0s), 000/100 VUs, 139 complete and 0 interrupted iterations
+g3_validacao   [  10% ] 000/100 VUs  00m57.9s/10m0s  04.82 iters/s
+
+running (01m07.0s), 000/100 VUs, 144 complete and 0 interrupted iterations
+g3_validacao   [  10% ] 000/100 VUs  00m58.9s/10m0s  04.91 iters/s
+
+running (01m08.0s), 000/100 VUs, 149 complete and 0 interrupted iterations
+g3_validacao   [  10% ] 000/100 VUs  00m59.9s/10m0s  04.99 iters/s
+
+running (01m09.0s), 000/100 VUs, 154 complete and 0 interrupted iterations
+g3_validacao   [  10% ] 000/100 VUs  01m00.9s/10m0s  05.07 iters/s
+
+running (01m10.0s), 000/100 VUs, 159 complete and 0 interrupted iterations
+g3_validacao   [  10% ] 000/100 VUs  01m01.9s/10m0s  05.16 iters/s
+
+running (01m11.0s), 000/100 VUs, 164 complete and 0 interrupted iterations
+g3_validacao   [  10% ] 000/100 VUs  01m02.9s/10m0s  05.24 iters/s
+
+running (01m12.0s), 001/100 VUs, 169 complete and 0 interrupted iterations
+g3_validacao   [  11% ] 001/100 VUs  01m03.9s/10m0s  05.33 iters/s
+
+running (01m13.0s), 000/100 VUs, 175 complete and 0 interrupted iterations
+g3_validacao   [  11% ] 000/100 VUs  01m04.9s/10m0s  05.41 iters/s
+
+running (01m14.0s), 000/100 VUs, 180 complete and 0 interrupted iterations
+g3_validacao   [  11% ] 000/100 VUs  01m05.9s/10m0s  05.48 iters/s
+
+running (01m15.0s), 000/100 VUs, 186 complete and 0 interrupted iterations
+g3_validacao   [  11% ] 000/100 VUs  01m06.9s/10m0s  05.58 iters/s
+
+running (01m16.0s), 001/100 VUs, 191 complete and 0 interrupted iterations
+g3_validacao   [  11% ] 001/100 VUs  01m07.9s/10m0s  05.66 iters/s
+
+running (01m17.0s), 000/100 VUs, 197 complete and 0 interrupted iterations
+g3_validacao   [  11% ] 000/100 VUs  01m08.9s/10m0s  05.74 iters/s
+
+running (01m18.0s), 000/100 VUs, 203 complete and 0 interrupted iterations
+g3_validacao   [  12% ] 000/100 VUs  01m09.9s/10m0s  05.82 iters/s
+
+running (01m19.0s), 000/100 VUs, 209 complete and 0 interrupted iterations
+g3_validacao   [  12% ] 000/100 VUs  01m10.9s/10m0s  05.91 iters/s
+
+running (01m20.0s), 000/100 VUs, 215 complete and 0 interrupted iterations
+g3_validacao   [  12% ] 000/100 VUs  01m11.9s/10m0s  05.99 iters/s
+
+running (01m21.0s), 000/100 VUs, 221 complete and 0 interrupted iterations
+g3_validacao   [  12% ] 000/100 VUs  01m12.9s/10m0s  06.08 iters/s
+
+running (01m22.0s), 000/100 VUs, 227 complete and 0 interrupted iterations
+g3_validacao   [  12% ] 000/100 VUs  01m13.9s/10m0s  06.16 iters/s
+
+running (01m23.0s), 000/100 VUs, 233 complete and 0 interrupted iterations
+g3_validacao   [  12% ] 000/100 VUs  01m14.9s/10m0s  06.24 iters/s
+
+running (01m24.0s), 001/100 VUs, 239 complete and 0 interrupted iterations
+g3_validacao   [  13% ] 001/100 VUs  01m15.9s/10m0s  06.33 iters/s
+
+running (01m25.0s), 000/100 VUs, 246 complete and 0 interrupted iterations
+g3_validacao   [  13% ] 000/100 VUs  01m16.9s/10m0s  06.41 iters/s
+
+running (01m26.0s), 000/100 VUs, 252 complete and 0 interrupted iterations
+g3_validacao   [  13% ] 000/100 VUs  01m17.9s/10m0s  06.49 iters/s
+
+running (01m27.0s), 000/100 VUs, 259 complete and 0 interrupted iterations
+g3_validacao   [  13% ] 000/100 VUs  01m18.9s/10m0s  06.58 iters/s
+
+running (01m28.0s), 000/100 VUs, 265 complete and 0 interrupted iterations
+g3_validacao   [  13% ] 000/100 VUs  01m19.9s/10m0s  06.65 iters/s
+
+running (01m29.0s), 000/100 VUs, 272 complete and 0 interrupted iterations
+g3_validacao   [  13% ] 000/100 VUs  01m20.9s/10m0s  06.74 iters/s
+
+running (01m30.0s), 000/100 VUs, 279 complete and 0 interrupted iterations
+g3_validacao   [  14% ] 000/100 VUs  01m21.9s/10m0s  06.83 iters/s
+
+running (01m31.0s), 000/100 VUs, 286 complete and 0 interrupted iterations
+g3_validacao   [  14% ] 000/100 VUs  01m22.9s/10m0s  06.91 iters/s
+
+running (01m32.0s), 000/100 VUs, 293 complete and 0 interrupted iterations
+g3_validacao   [  14% ] 000/100 VUs  01m23.9s/10m0s  06.99 iters/s
+
+running (01m33.0s), 000/100 VUs, 300 complete and 0 interrupted iterations
+g3_validacao   [  14% ] 000/100 VUs  01m24.9s/10m0s  07.08 iters/s
+
+running (01m34.0s), 000/100 VUs, 307 complete and 0 interrupted iterations
+g3_validacao   [  14% ] 000/100 VUs  01m25.9s/10m0s  07.16 iters/s
+
+running (01m35.0s), 000/100 VUs, 314 complete and 0 interrupted iterations
+g3_validacao   [  14% ] 000/100 VUs  01m26.9s/10m0s  07.24 iters/s
+
+running (01m36.0s), 000/100 VUs, 321 complete and 0 interrupted iterations
+g3_validacao   [  15% ] 000/100 VUs  01m27.9s/10m0s  07.32 iters/s
+
+running (01m37.0s), 000/100 VUs, 329 complete and 0 interrupted iterations
+g3_validacao   [  15% ] 000/100 VUs  01m28.9s/10m0s  07.41 iters/s
+
+running (01m38.0s), 000/100 VUs, 336 complete and 0 interrupted iterations
+g3_validacao   [  15% ] 000/100 VUs  01m29.9s/10m0s  07.49 iters/s
+
+running (01m39.0s), 000/100 VUs, 344 complete and 0 interrupted iterations
+g3_validacao   [  15% ] 000/100 VUs  01m30.9s/10m0s  07.58 iters/s
+
+running (01m40.0s), 000/100 VUs, 351 complete and 0 interrupted iterations
+g3_validacao   [  15% ] 000/100 VUs  01m31.9s/10m0s  07.65 iters/s
+
+running (01m41.0s), 000/100 VUs, 359 complete and 0 interrupted iterations
+g3_validacao   [  15% ] 000/100 VUs  01m32.9s/10m0s  07.74 iters/s
+
+running (01m42.0s), 000/100 VUs, 367 complete and 0 interrupted iterations
+g3_validacao   [  16% ] 000/100 VUs  01m33.9s/10m0s  07.83 iters/s
+
+running (01m43.0s), 001/100 VUs, 374 complete and 0 interrupted iterations
+g3_validacao   [  16% ] 001/100 VUs  01m34.9s/10m0s  07.91 iters/s
+
+running (01m44.0s), 001/100 VUs, 382 complete and 0 interrupted iterations
+g3_validacao   [  16% ] 001/100 VUs  01m35.9s/10m0s  07.99 iters/s
+
+running (01m45.0s), 001/100 VUs, 390 complete and 0 interrupted iterations
+g3_validacao   [  16% ] 001/100 VUs  01m36.9s/10m0s  08.08 iters/s
+
+running (01m46.0s), 000/100 VUs, 399 complete and 0 interrupted iterations
+g3_validacao   [  16% ] 000/100 VUs  01m37.9s/10m0s  08.16 iters/s
+
+running (01m47.0s), 000/100 VUs, 407 complete and 0 interrupted iterations
+g3_validacao   [  16% ] 000/100 VUs  01m38.9s/10m0s  08.24 iters/s
+
+running (01m48.0s), 000/100 VUs, 415 complete and 0 interrupted iterations
+g3_validacao   [  17% ] 000/100 VUs  01m39.9s/10m0s  08.32 iters/s
+
+running (01m49.0s), 001/100 VUs, 423 complete and 0 interrupted iterations
+g3_validacao   [  17% ] 001/100 VUs  01m40.9s/10m0s  08.41 iters/s
+
+running (01m50.0s), 000/100 VUs, 432 complete and 0 interrupted iterations
+g3_validacao   [  17% ] 000/100 VUs  01m41.9s/10m0s  08.49 iters/s
+
+running (01m51.0s), 001/100 VUs, 440 complete and 0 interrupted iterations
+g3_validacao   [  17% ] 001/100 VUs  01m42.9s/10m0s  08.58 iters/s
+
+running (01m52.0s), 000/100 VUs, 449 complete and 0 interrupted iterations
+g3_validacao   [  17% ] 000/100 VUs  01m43.9s/10m0s  08.66 iters/s
+
+running (01m53.0s), 000/100 VUs, 458 complete and 0 interrupted iterations
+g3_validacao   [  17% ] 000/100 VUs  01m44.9s/10m0s  08.74 iters/s
+
+running (01m54.0s), 001/100 VUs, 466 complete and 0 interrupted iterations
+g3_validacao   [  18% ] 001/100 VUs  01m45.9s/10m0s  08.83 iters/s
+
+running (01m55.0s), 001/100 VUs, 475 complete and 0 interrupted iterations
+g3_validacao   [  18% ] 001/100 VUs  01m46.9s/10m0s  08.91 iters/s
+
+running (01m56.0s), 001/100 VUs, 484 complete and 0 interrupted iterations
+g3_validacao   [  18% ] 001/100 VUs  01m47.9s/10m0s  09.00 iters/s
+
+running (01m57.0s), 001/100 VUs, 493 complete and 0 interrupted iterations
+g3_validacao   [  18% ] 001/100 VUs  01m48.9s/10m0s  09.08 iters/s
+
+running (01m58.0s), 001/100 VUs, 502 complete and 0 interrupted iterations
+g3_validacao   [  18% ] 001/100 VUs  01m49.9s/10m0s  09.16 iters/s
+
+running (01m59.0s), 000/100 VUs, 512 complete and 0 interrupted iterations
+g3_validacao   [  18% ] 000/100 VUs  01m50.9s/10m0s  09.24 iters/s
+
+running (02m00.0s), 000/100 VUs, 521 complete and 0 interrupted iterations
+g3_validacao   [  19% ] 000/100 VUs  01m51.9s/10m0s  09.32 iters/s
+
+running (02m01.0s), 001/100 VUs, 530 complete and 0 interrupted iterations
+g3_validacao   [  19% ] 001/100 VUs  01m52.9s/10m0s  09.41 iters/s
+
+running (02m02.0s), 000/100 VUs, 540 complete and 0 interrupted iterations
+g3_validacao   [  19% ] 000/100 VUs  01m53.9s/10m0s  09.49 iters/s
+
+running (02m03.0s), 001/100 VUs, 549 complete and 0 interrupted iterations
+g3_validacao   [  19% ] 001/100 VUs  01m54.9s/10m0s  09.58 iters/s
+
+running (02m04.0s), 000/100 VUs, 559 complete and 0 interrupted iterations
+g3_validacao   [  19% ] 000/100 VUs  01m55.9s/10m0s  09.66 iters/s
+
+running (02m05.0s), 000/100 VUs, 569 complete and 0 interrupted iterations
+g3_validacao   [  19% ] 000/100 VUs  01m56.9s/10m0s  09.74 iters/s
+
+running (02m06.0s), 001/100 VUs, 578 complete and 0 interrupted iterations
+g3_validacao   [  20% ] 001/100 VUs  01m57.9s/10m0s  09.83 iters/s
+
+running (02m07.0s), 001/100 VUs, 588 complete and 0 interrupted iterations
+g3_validacao   [  20% ] 001/100 VUs  01m58.9s/10m0s  09.91 iters/s
+
+running (02m08.0s), 000/100 VUs, 598 complete and 0 interrupted iterations
+g3_validacao   [  20% ] 000/100 VUs  01m59.9s/10m0s  09.99 iters/s
+
+running (02m09.0s), 001/100 VUs, 608 complete and 0 interrupted iterations
+g3_validacao   [  20% ] 001/100 VUs  02m00.9s/10m0s  10.08 iters/s
+
+running (02m10.0s), 001/100 VUs, 618 complete and 0 interrupted iterations
+g3_validacao   [  20% ] 001/100 VUs  02m01.9s/10m0s  10.16 iters/s
+
+running (02m11.0s), 000/100 VUs, 629 complete and 0 interrupted iterations
+g3_validacao   [  20% ] 000/100 VUs  02m02.9s/10m0s  10.24 iters/s
+
+running (02m12.0s), 000/100 VUs, 639 complete and 0 interrupted iterations
+g3_validacao   [  21% ] 000/100 VUs  02m03.9s/10m0s  10.32 iters/s
+
+running (02m13.0s), 000/100 VUs, 649 complete and 0 interrupted iterations
+g3_validacao   [  21% ] 000/100 VUs  02m04.9s/10m0s  10.40 iters/s
+
+running (02m14.0s), 000/100 VUs, 660 complete and 0 interrupted iterations
+g3_validacao   [  21% ] 000/100 VUs  02m05.9s/10m0s  10.49 iters/s
+
+running (02m15.0s), 000/100 VUs, 670 complete and 0 interrupted iterations
+g3_validacao   [  21% ] 000/100 VUs  02m06.9s/10m0s  10.57 iters/s
+
+running (02m16.0s), 000/100 VUs, 681 complete and 0 interrupted iterations
+g3_validacao   [  21% ] 000/100 VUs  02m07.9s/10m0s  10.66 iters/s
+
+running (02m17.0s), 000/100 VUs, 692 complete and 0 interrupted iterations
+g3_validacao   [  21% ] 000/100 VUs  02m08.9s/10m0s  10.74 iters/s
+
+running (02m18.0s), 001/100 VUs, 702 complete and 0 interrupted iterations
+g3_validacao   [  22% ] 001/100 VUs  02m09.9s/10m0s  10.83 iters/s
+
+running (02m19.0s), 000/100 VUs, 713 complete and 0 interrupted iterations
+g3_validacao   [  22% ] 000/100 VUs  02m10.9s/10m0s  10.90 iters/s
+
+running (02m20.0s), 000/100 VUs, 724 complete and 0 interrupted iterations
+g3_validacao   [  22% ] 000/100 VUs  02m11.9s/10m0s  10.99 iters/s
+
+running (02m21.0s), 000/100 VUs, 735 complete and 0 interrupted iterations
+g3_validacao   [  22% ] 000/100 VUs  02m12.9s/10m0s  11.07 iters/s
+
+running (02m22.0s), 001/100 VUs, 746 complete and 0 interrupted iterations
+g3_validacao   [  22% ] 001/100 VUs  02m13.9s/10m0s  11.16 iters/s
+
+running (02m23.0s), 001/100 VUs, 757 complete and 0 interrupted iterations
+g3_validacao   [  22% ] 001/100 VUs  02m14.9s/10m0s  11.24 iters/s
+
+running (02m24.0s), 000/100 VUs, 769 complete and 0 interrupted iterations
+g3_validacao   [  23% ] 000/100 VUs  02m15.9s/10m0s  11.32 iters/s
+
+running (02m25.0s), 000/100 VUs, 780 complete and 0 interrupted iterations
+g3_validacao   [  23% ] 000/100 VUs  02m16.9s/10m0s  11.41 iters/s
+
+running (02m26.0s), 001/100 VUs, 791 complete and 0 interrupted iterations
+g3_validacao   [  23% ] 001/100 VUs  02m17.9s/10m0s  11.49 iters/s
+
+running (02m27.0s), 000/100 VUs, 803 complete and 0 interrupted iterations
+g3_validacao   [  23% ] 000/100 VUs  02m18.9s/10m0s  11.57 iters/s
+
+running (02m28.0s), 000/100 VUs, 815 complete and 0 interrupted iterations
+g3_validacao   [  23% ] 000/100 VUs  02m19.9s/10m0s  11.66 iters/s
+
+running (02m29.0s), 001/100 VUs, 826 complete and 0 interrupted iterations
+g3_validacao   [  23% ] 001/100 VUs  02m20.9s/10m0s  11.74 iters/s
+
+running (02m30.0s), 000/100 VUs, 838 complete and 0 interrupted iterations
+g3_validacao   [  24% ] 000/100 VUs  02m21.9s/10m0s  11.82 iters/s
+
+running (02m31.0s), 000/100 VUs, 850 complete and 0 interrupted iterations
+g3_validacao   [  24% ] 000/100 VUs  02m22.9s/10m0s  11.91 iters/s
+
+running (02m32.0s), 000/100 VUs, 862 complete and 0 interrupted iterations
+g3_validacao   [  24% ] 000/100 VUs  02m23.9s/10m0s  11.99 iters/s
+
+running (02m33.0s), 000/100 VUs, 874 complete and 0 interrupted iterations
+g3_validacao   [  24% ] 000/100 VUs  02m24.9s/10m0s  12.07 iters/s
+
+running (02m34.0s), 000/100 VUs, 886 complete and 0 interrupted iterations
+g3_validacao   [  24% ] 000/100 VUs  02m25.9s/10m0s  12.16 iters/s
+
+running (02m35.0s), 001/100 VUs, 898 complete and 0 interrupted iterations
+g3_validacao   [  24% ] 001/100 VUs  02m26.9s/10m0s  12.24 iters/s
+
+running (02m36.0s), 000/100 VUs, 911 complete and 0 interrupted iterations
+g3_validacao   [  25% ] 000/100 VUs  02m27.9s/10m0s  12.33 iters/s
+
+running (02m37.0s), 000/100 VUs, 923 complete and 0 interrupted iterations
+g3_validacao   [  25% ] 000/100 VUs  02m28.9s/10m0s  12.41 iters/s
+
+running (02m38.0s), 001/100 VUs, 935 complete and 0 interrupted iterations
+g3_validacao   [  25% ] 001/100 VUs  02m29.9s/10m0s  12.49 iters/s
+
+running (02m39.0s), 000/100 VUs, 948 complete and 0 interrupted iterations
+g3_validacao   [  25% ] 000/100 VUs  02m30.9s/10m0s  12.57 iters/s
+
+running (02m40.0s), 000/100 VUs, 961 complete and 0 interrupted iterations
+g3_validacao   [  25% ] 000/100 VUs  02m31.9s/10m0s  12.66 iters/s
+
+running (02m41.0s), 001/100 VUs, 973 complete and 0 interrupted iterations
+g3_validacao   [  25% ] 001/100 VUs  02m32.9s/10m0s  12.74 iters/s
+
+running (02m42.0s), 000/100 VUs, 986 complete and 0 interrupted iterations
+g3_validacao   [  26% ] 000/100 VUs  02m33.9s/10m0s  12.82 iters/s
+
+running (02m43.0s), 000/100 VUs, 999 complete and 0 interrupted iterations
+g3_validacao   [  26% ] 000/100 VUs  02m34.9s/10m0s  12.91 iters/s
+
+running (02m44.0s), 000/100 VUs, 1012 complete and 0 interrupted iterations
+g3_validacao   [  26% ] 000/100 VUs  02m35.9s/10m0s  12.99 iters/s
+
+running (02m45.0s), 000/100 VUs, 1025 complete and 0 interrupted iterations
+g3_validacao   [  26% ] 000/100 VUs  02m36.9s/10m0s  13.07 iters/s
+
+running (02m46.0s), 000/100 VUs, 1038 complete and 0 interrupted iterations
+g3_validacao   [  26% ] 000/100 VUs  02m37.9s/10m0s  13.16 iters/s
+
+running (02m47.0s), 001/100 VUs, 1051 complete and 0 interrupted iterations
+g3_validacao   [  26% ] 001/100 VUs  02m38.9s/10m0s  13.24 iters/s
+
+running (02m48.0s), 001/100 VUs, 1064 complete and 0 interrupted iterations
+g3_validacao   [  27% ] 001/100 VUs  02m39.9s/10m0s  13.33 iters/s
+
+running (02m49.0s), 000/100 VUs, 1078 complete and 0 interrupted iterations
+g3_validacao   [  27% ] 000/100 VUs  02m40.9s/10m0s  13.41 iters/s
+
+running (02m50.0s), 001/100 VUs, 1091 complete and 0 interrupted iterations
+g3_validacao   [  27% ] 001/100 VUs  02m41.9s/10m0s  13.49 iters/s
+
+running (02m51.0s), 000/100 VUs, 1105 complete and 0 interrupted iterations
+g3_validacao   [  27% ] 000/100 VUs  02m42.9s/10m0s  13.57 iters/s
+
+running (02m52.0s), 001/100 VUs, 1118 complete and 0 interrupted iterations
+g3_validacao   [  27% ] 001/100 VUs  02m43.9s/10m0s  13.66 iters/s
+
+running (02m53.0s), 000/100 VUs, 1132 complete and 0 interrupted iterations
+g3_validacao   [  27% ] 000/100 VUs  02m44.9s/10m0s  13.74 iters/s
+
+running (02m54.0s), 000/100 VUs, 1146 complete and 0 interrupted iterations
+g3_validacao   [  28% ] 000/100 VUs  02m45.9s/10m0s  13.82 iters/s
+
+running (02m55.0s), 000/100 VUs, 1160 complete and 0 interrupted iterations
+g3_validacao   [  28% ] 000/100 VUs  02m46.9s/10m0s  13.91 iters/s
+
+running (02m56.0s), 000/100 VUs, 1174 complete and 0 interrupted iterations
+g3_validacao   [  28% ] 000/100 VUs  02m47.9s/10m0s  13.99 iters/s
+
+running (02m57.0s), 000/100 VUs, 1188 complete and 0 interrupted iterations
+g3_validacao   [  28% ] 000/100 VUs  02m48.9s/10m0s  14.07 iters/s
+
+running (02m58.0s), 000/100 VUs, 1202 complete and 0 interrupted iterations
+g3_validacao   [  28% ] 000/100 VUs  02m49.9s/10m0s  14.16 iters/s
+
+running (02m59.0s), 000/100 VUs, 1216 complete and 0 interrupted iterations
+g3_validacao   [  28% ] 000/100 VUs  02m50.9s/10m0s  14.24 iters/s
+
+running (03m00.0s), 001/100 VUs, 1230 complete and 0 interrupted iterations
+g3_validacao   [  29% ] 001/100 VUs  02m51.9s/10m0s  14.33 iters/s
+
+running (03m01.0s), 000/100 VUs, 1245 complete and 0 interrupted iterations
+g3_validacao   [  29% ] 000/100 VUs  02m52.9s/10m0s  14.41 iters/s
+
+running (03m02.0s), 001/100 VUs, 1259 complete and 0 interrupted iterations
+g3_validacao   [  29% ] 001/100 VUs  02m53.9s/10m0s  14.49 iters/s
+
+running (03m03.0s), 000/100 VUs, 1274 complete and 0 interrupted iterations
+g3_validacao   [  29% ] 000/100 VUs  02m54.9s/10m0s  14.57 iters/s
+
+running (03m04.0s), 001/100 VUs, 1288 complete and 0 interrupted iterations
+g3_validacao   [  29% ] 001/100 VUs  02m55.9s/10m0s  14.66 iters/s
+
+running (03m05.0s), 000/100 VUs, 1303 complete and 0 interrupted iterations
+g3_validacao   [  29% ] 000/100 VUs  02m56.9s/10m0s  14.74 iters/s
+
+running (03m06.0s), 000/100 VUs, 1318 complete and 0 interrupted iterations
+g3_validacao   [  30% ] 000/100 VUs  02m57.9s/10m0s  14.82 iters/s
+
+running (03m07.0s), 000/100 VUs, 1333 complete and 0 interrupted iterations
+g3_validacao   [  30% ] 000/100 VUs  02m58.9s/10m0s  14.91 iters/s
+
+running (03m08.0s), 000/100 VUs, 1348 complete and 0 interrupted iterations
+g3_validacao   [  30% ] 000/100 VUs  02m59.9s/10m0s  14.99 iters/s
+
+running (03m09.0s), 001/100 VUs, 1362 complete and 0 interrupted iterations
+g3_validacao   [  30% ] 001/100 VUs  03m00.9s/10m0s  15.07 iters/s
+
+running (03m10.0s), 000/100 VUs, 1378 complete and 0 interrupted iterations
+g3_validacao   [  30% ] 000/100 VUs  03m01.9s/10m0s  15.16 iters/s
+
+running (03m11.0s), 000/100 VUs, 1393 complete and 0 interrupted iterations
+g3_validacao   [  30% ] 000/100 VUs  03m02.9s/10m0s  15.24 iters/s
+
+running (03m12.0s), 001/100 VUs, 1408 complete and 0 interrupted iterations
+g3_validacao   [  31% ] 001/100 VUs  03m03.9s/10m0s  15.33 iters/s
+
+running (03m13.0s), 000/100 VUs, 1424 complete and 0 interrupted iterations
+g3_validacao   [  31% ] 000/100 VUs  03m04.9s/10m0s  15.41 iters/s
+
+running (03m14.0s), 000/100 VUs, 1439 complete and 0 interrupted iterations
+g3_validacao   [  31% ] 000/100 VUs  03m05.9s/10m0s  15.49 iters/s
+
+running (03m15.0s), 000/100 VUs, 1455 complete and 0 interrupted iterations
+g3_validacao   [  31% ] 000/100 VUs  03m06.9s/10m0s  15.58 iters/s
+
+running (03m16.0s), 001/100 VUs, 1470 complete and 0 interrupted iterations
+g3_validacao   [  31% ] 001/100 VUs  03m07.9s/10m0s  15.66 iters/s
+
+running (03m17.0s), 000/100 VUs, 1486 complete and 0 interrupted iterations
+g3_validacao   [  31% ] 000/100 VUs  03m08.9s/10m0s  15.74 iters/s
+
+running (03m18.0s), 000/100 VUs, 1502 complete and 0 interrupted iterations
+g3_validacao   [  32% ] 000/100 VUs  03m09.9s/10m0s  15.82 iters/s
+
+running (03m19.0s), 001/100 VUs, 1517 complete and 0 interrupted iterations
+g3_validacao   [  32% ] 001/100 VUs  03m10.9s/10m0s  15.91 iters/s
+
+running (03m20.0s), 001/100 VUs, 1533 complete and 0 interrupted iterations
+g3_validacao   [  32% ] 001/100 VUs  03m11.9s/10m0s  15.99 iters/s
+
+running (03m21.0s), 001/100 VUs, 1549 complete and 0 interrupted iterations
+g3_validacao   [  32% ] 001/100 VUs  03m12.9s/10m0s  16.08 iters/s
+
+running (03m22.0s), 000/100 VUs, 1566 complete and 0 interrupted iterations
+g3_validacao   [  32% ] 000/100 VUs  03m13.9s/10m0s  16.16 iters/s
+
+running (03m23.0s), 000/100 VUs, 1582 complete and 0 interrupted iterations
+g3_validacao   [  32% ] 000/100 VUs  03m14.9s/10m0s  16.24 iters/s
+
+running (03m24.0s), 000/100 VUs, 1598 complete and 0 interrupted iterations
+g3_validacao   [  33% ] 001/100 VUs  03m15.9s/10m0s  16.33 iters/s
+
+running (03m25.0s), 001/100 VUs, 1614 complete and 0 interrupted iterations
+g3_validacao   [  33% ] 001/100 VUs  03m16.9s/10m0s  16.41 iters/s
+
+running (03m26.0s), 000/100 VUs, 1631 complete and 0 interrupted iterations
+g3_validacao   [  33% ] 000/100 VUs  03m17.9s/10m0s  16.49 iters/s
+
+running (03m27.0s), 001/100 VUs, 1647 complete and 0 interrupted iterations
+g3_validacao   [  33% ] 001/100 VUs  03m18.9s/10m0s  16.58 iters/s
+
+running (03m28.0s), 000/100 VUs, 1664 complete and 0 interrupted iterations
+g3_validacao   [  33% ] 000/100 VUs  03m19.9s/10m0s  16.66 iters/s
+
+running (03m29.0s), 000/100 VUs, 1681 complete and 0 interrupted iterations
+g3_validacao   [  33% ] 000/100 VUs  03m20.9s/10m0s  16.74 iters/s
+
+running (03m30.0s), 000/100 VUs, 1698 complete and 0 interrupted iterations
+g3_validacao   [  34% ] 000/100 VUs  03m21.9s/10m0s  16.83 iters/s
+
+running (03m31.0s), 001/100 VUs, 1714 complete and 0 interrupted iterations
+g3_validacao   [  34% ] 001/100 VUs  03m22.9s/10m0s  16.91 iters/s
+
+running (03m32.0s), 001/100 VUs, 1731 complete and 0 interrupted iterations
+g3_validacao   [  34% ] 001/100 VUs  03m23.9s/10m0s  16.99 iters/s
+
+running (03m33.0s), 001/100 VUs, 1748 complete and 0 interrupted iterations
+g3_validacao   [  34% ] 001/100 VUs  03m24.9s/10m0s  17.08 iters/s
+
+running (03m34.0s), 000/100 VUs, 1766 complete and 0 interrupted iterations
+g3_validacao   [  34% ] 000/100 VUs  03m25.9s/10m0s  17.16 iters/s
+
+running (03m35.0s), 000/100 VUs, 1783 complete and 0 interrupted iterations
+g3_validacao   [  34% ] 000/100 VUs  03m26.9s/10m0s  17.24 iters/s
+
+running (03m36.0s), 000/100 VUs, 1800 complete and 0 interrupted iterations
+g3_validacao   [  35% ] 000/100 VUs  03m27.9s/10m0s  17.32 iters/s
+
+running (03m37.0s), 001/100 VUs, 1817 complete and 0 interrupted iterations
+g3_validacao   [  35% ] 001/100 VUs  03m28.9s/10m0s  17.41 iters/s
+
+running (03m38.0s), 000/100 VUs, 1835 complete and 0 interrupted iterations
+g3_validacao   [  35% ] 000/100 VUs  03m29.9s/10m0s  17.49 iters/s
+
+running (03m39.0s), 001/100 VUs, 1852 complete and 0 interrupted iterations
+g3_validacao   [  35% ] 001/100 VUs  03m30.9s/10m0s  17.58 iters/s
+
+running (03m40.0s), 000/100 VUs, 1870 complete and 0 interrupted iterations
+g3_validacao   [  35% ] 000/100 VUs  03m31.9s/10m0s  17.66 iters/s
+
+running (03m41.0s), 000/100 VUs, 1888 complete and 0 interrupted iterations
+g3_validacao   [  35% ] 000/100 VUs  03m32.9s/10m0s  17.74 iters/s
+
+running (03m42.0s), 001/100 VUs, 1905 complete and 0 interrupted iterations
+g3_validacao   [  36% ] 001/100 VUs  03m33.9s/10m0s  17.83 iters/s
+
+running (03m43.0s), 001/100 VUs, 1923 complete and 0 interrupted iterations
+g3_validacao   [  36% ] 001/100 VUs  03m34.9s/10m0s  17.91 iters/s
+
+running (03m44.0s), 001/100 VUs, 1941 complete and 0 interrupted iterations
+g3_validacao   [  36% ] 001/100 VUs  03m35.9s/10m0s  17.99 iters/s
+
+running (03m45.0s), 001/100 VUs, 1959 complete and 0 interrupted iterations
+g3_validacao   [  36% ] 001/100 VUs  03m36.9s/10m0s  18.08 iters/s
+
+running (03m46.0s), 001/100 VUs, 1977 complete and 0 interrupted iterations
+g3_validacao   [  36% ] 001/100 VUs  03m37.9s/10m0s  18.16 iters/s
+
+running (03m47.0s), 000/100 VUs, 1996 complete and 0 interrupted iterations
+g3_validacao   [  36% ] 000/100 VUs  03m38.9s/10m0s  18.24 iters/s
+
+running (03m48.0s), 000/100 VUs, 2014 complete and 0 interrupted iterations
+g3_validacao   [  37% ] 000/100 VUs  03m39.9s/10m0s  18.32 iters/s
+
+running (03m49.0s), 001/100 VUs, 2032 complete and 0 interrupted iterations
+g3_validacao   [  37% ] 001/100 VUs  03m40.9s/10m0s  18.41 iters/s
+
+running (03m50.0s), 000/100 VUs, 2051 complete and 0 interrupted iterations
+g3_validacao   [  37% ] 000/100 VUs  03m41.9s/10m0s  18.49 iters/s
+
+running (03m51.0s), 001/100 VUs, 2069 complete and 0 interrupted iterations
+g3_validacao   [  37% ] 001/100 VUs  03m42.9s/10m0s  18.58 iters/s
+
+running (03m52.0s), 000/100 VUs, 2088 complete and 0 interrupted iterations
+g3_validacao   [  37% ] 000/100 VUs  03m43.9s/10m0s  18.66 iters/s
+
+running (03m53.0s), 001/100 VUs, 2106 complete and 0 interrupted iterations
+g3_validacao   [  37% ] 001/100 VUs  03m44.9s/10m0s  18.74 iters/s
+
+running (03m54.0s), 001/100 VUs, 2125 complete and 0 interrupted iterations
+g3_validacao   [  38% ] 001/100 VUs  03m45.9s/10m0s  18.83 iters/s
+
+running (03m55.0s), 001/100 VUs, 2144 complete and 0 interrupted iterations
+g3_validacao   [  38% ] 001/100 VUs  03m46.9s/10m0s  18.91 iters/s
+
+running (03m56.0s), 001/100 VUs, 2163 complete and 0 interrupted iterations
+g3_validacao   [  38% ] 001/100 VUs  03m47.9s/10m0s  18.99 iters/s
+
+running (03m57.0s), 001/100 VUs, 2182 complete and 0 interrupted iterations
+g3_validacao   [  38% ] 001/100 VUs  03m48.9s/10m0s  19.08 iters/s
+
+running (03m58.0s), 001/100 VUs, 2201 complete and 0 interrupted iterations
+g3_validacao   [  38% ] 001/100 VUs  03m49.9s/10m0s  19.16 iters/s
+
+running (03m59.0s), 001/100 VUs, 2220 complete and 0 interrupted iterations
+g3_validacao   [  38% ] 001/100 VUs  03m50.9s/10m0s  19.24 iters/s
+
+running (04m00.0s), 000/100 VUs, 2240 complete and 0 interrupted iterations
+g3_validacao   [  39% ] 000/100 VUs  03m51.9s/10m0s  19.32 iters/s
+
+running (04m01.0s), 001/100 VUs, 2259 complete and 0 interrupted iterations
+g3_validacao   [  39% ] 001/100 VUs  03m52.9s/10m0s  19.41 iters/s
+
+running (04m02.0s), 000/100 VUs, 2279 complete and 0 interrupted iterations
+g3_validacao   [  39% ] 000/100 VUs  03m53.9s/10m0s  19.49 iters/s
+
+running (04m03.0s), 001/100 VUs, 2298 complete and 0 interrupted iterations
+g3_validacao   [  39% ] 001/100 VUs  03m54.9s/10m0s  19.58 iters/s
+
+running (04m04.0s), 000/100 VUs, 2318 complete and 0 interrupted iterations
+g3_validacao   [  39% ] 000/100 VUs  03m55.9s/10m0s  19.66 iters/s
+
+running (04m05.0s), 001/100 VUs, 2337 complete and 0 interrupted iterations
+g3_validacao   [  39% ] 001/100 VUs  03m56.9s/10m0s  19.74 iters/s
+
+running (04m06.0s), 001/100 VUs, 2357 complete and 0 interrupted iterations
+g3_validacao   [  40% ] 001/100 VUs  03m57.9s/10m0s  19.83 iters/s
+
+running (04m07.0s), 001/100 VUs, 2377 complete and 0 interrupted iterations
+g3_validacao   [  40% ] 001/100 VUs  03m58.9s/10m0s  19.91 iters/s
+
+running (04m08.0s), 000/100 VUs, 2397 complete and 0 interrupted iterations
+g3_validacao   [  40% ] 000/100 VUs  03m59.9s/10m0s  19.99 iters/s
+
+running (04m09.0s), 001/100 VUs, 2417 complete and 0 interrupted iterations
+g3_validacao   [  40% ] 001/100 VUs  04m00.9s/10m0s  20.08 iters/s
+
+running (04m10.0s), 001/100 VUs, 2437 complete and 0 interrupted iterations
+g3_validacao   [  40% ] 001/100 VUs  04m01.9s/10m0s  20.16 iters/s
+
+running (04m11.0s), 001/100 VUs, 2457 complete and 0 interrupted iterations
+g3_validacao   [  40% ] 001/100 VUs  04m02.9s/10m0s  20.24 iters/s
+
+running (04m12.0s), 000/100 VUs, 2478 complete and 0 interrupted iterations
+g3_validacao   [  41% ] 000/100 VUs  04m03.9s/10m0s  20.32 iters/s
+
+running (04m13.0s), 000/100 VUs, 2498 complete and 0 interrupted iterations
+g3_validacao   [  41% ] 000/100 VUs  04m04.9s/10m0s  20.41 iters/s
+
+running (04m14.0s), 001/100 VUs, 2518 complete and 0 interrupted iterations
+g3_validacao   [  41% ] 001/100 VUs  04m05.9s/10m0s  20.49 iters/s
+
+running (04m15.0s), 000/100 VUs, 2539 complete and 0 interrupted iterations
+g3_validacao   [  41% ] 000/100 VUs  04m06.9s/10m0s  20.57 iters/s
+
+running (04m16.0s), 001/100 VUs, 2559 complete and 0 interrupted iterations
+g3_validacao   [  41% ] 001/100 VUs  04m07.9s/10m0s  20.66 iters/s
+
+running (04m17.0s), 001/100 VUs, 2580 complete and 0 interrupted iterations
+g3_validacao   [  41% ] 001/100 VUs  04m08.9s/10m0s  20.74 iters/s
+
+running (04m18.0s), 001/100 VUs, 2601 complete and 0 interrupted iterations
+g3_validacao   [  42% ] 001/100 VUs  04m09.9s/10m0s  20.83 iters/s
+
+running (04m19.0s), 000/100 VUs, 2622 complete and 0 interrupted iterations
+g3_validacao   [  42% ] 000/100 VUs  04m10.9s/10m0s  20.91 iters/s
+
+running (04m20.0s), 000/100 VUs, 2643 complete and 0 interrupted iterations
+g3_validacao   [  42% ] 000/100 VUs  04m11.9s/10m0s  20.99 iters/s
+
+running (04m21.0s), 000/100 VUs, 2664 complete and 0 interrupted iterations
+g3_validacao   [  42% ] 000/100 VUs  04m12.9s/10m0s  21.07 iters/s
+
+running (04m22.0s), 001/100 VUs, 2685 complete and 0 interrupted iterations
+g3_validacao   [  42% ] 001/100 VUs  04m13.9s/10m0s  21.16 iters/s
+
+running (04m23.0s), 001/100 VUs, 2706 complete and 0 interrupted iterations
+g3_validacao   [  42% ] 001/100 VUs  04m14.9s/10m0s  21.24 iters/s
+
+running (04m24.0s), 001/100 VUs, 2727 complete and 0 interrupted iterations
+g3_validacao   [  43% ] 001/100 VUs  04m15.9s/10m0s  21.32 iters/s
+
+running (04m25.0s), 000/100 VUs, 2749 complete and 0 interrupted iterations
+g3_validacao   [  43% ] 000/100 VUs  04m16.9s/10m0s  21.41 iters/s
+
+running (04m26.0s), 001/100 VUs, 2770 complete and 0 interrupted iterations
+g3_validacao   [  43% ] 001/100 VUs  04m17.9s/10m0s  21.49 iters/s
+
+running (04m27.0s), 000/100 VUs, 2792 complete and 0 interrupted iterations
+g3_validacao   [  43% ] 000/100 VUs  04m18.9s/10m0s  21.57 iters/s
+
+running (04m28.0s), 001/100 VUs, 2813 complete and 0 interrupted iterations
+g3_validacao   [  43% ] 001/100 VUs  04m19.9s/10m0s  21.66 iters/s
+
+running (04m29.0s), 001/100 VUs, 2835 complete and 0 interrupted iterations
+g3_validacao   [  43% ] 001/100 VUs  04m20.9s/10m0s  21.74 iters/s
+
+running (04m30.0s), 000/100 VUs, 2857 complete and 0 interrupted iterations
+g3_validacao   [  44% ] 000/100 VUs  04m21.9s/10m0s  21.82 iters/s
+
+running (04m31.0s), 000/100 VUs, 2879 complete and 0 interrupted iterations
+g3_validacao   [  44% ] 000/100 VUs  04m22.9s/10m0s  21.91 iters/s
+
+running (04m32.0s), 000/100 VUs, 2901 complete and 0 interrupted iterations
+g3_validacao   [  44% ] 000/100 VUs  04m23.9s/10m0s  21.99 iters/s
+
+running (04m33.0s), 000/100 VUs, 2923 complete and 0 interrupted iterations
+g3_validacao   [  44% ] 000/100 VUs  04m24.9s/10m0s  22.07 iters/s
+
+running (04m34.0s), 000/100 VUs, 2945 complete and 0 interrupted iterations
+g3_validacao   [  44% ] 000/100 VUs  04m25.9s/10m0s  22.16 iters/s
+
+running (04m35.0s), 001/100 VUs, 2967 complete and 0 interrupted iterations
+g3_validacao   [  44% ] 001/100 VUs  04m26.9s/10m0s  22.24 iters/s
+
+running (04m36.0s), 001/100 VUs, 2989 complete and 0 interrupted iterations
+g3_validacao   [  45% ] 001/100 VUs  04m27.9s/10m0s  22.33 iters/s
+
+running (04m37.0s), 000/100 VUs, 3012 complete and 0 interrupted iterations
+g3_validacao   [  45% ] 000/100 VUs  04m28.9s/10m0s  22.41 iters/s
+
+running (04m38.0s), 001/100 VUs, 3034 complete and 0 interrupted iterations
+g3_validacao   [  45% ] 001/100 VUs  04m29.9s/10m0s  22.49 iters/s
+
+running (04m39.0s), 000/100 VUs, 3057 complete and 0 interrupted iterations
+g3_validacao   [  45% ] 000/100 VUs  04m30.9s/10m0s  22.57 iters/s
+
+running (04m40.0s), 001/100 VUs, 3079 complete and 0 interrupted iterations
+g3_validacao   [  45% ] 001/100 VUs  04m31.9s/10m0s  22.66 iters/s
+
+running (04m41.0s), 001/100 VUs, 3102 complete and 0 interrupted iterations
+g3_validacao   [  45% ] 001/100 VUs  04m32.9s/10m0s  22.74 iters/s
+
+running (04m42.0s), 000/100 VUs, 3125 complete and 0 interrupted iterations
+g3_validacao   [  46% ] 000/100 VUs  04m33.9s/10m0s  22.82 iters/s
+
+running (04m43.0s), 000/100 VUs, 3148 complete and 0 interrupted iterations
+g3_validacao   [  46% ] 000/100 VUs  04m34.9s/10m0s  22.91 iters/s
+
+running (04m44.0s), 001/100 VUs, 3170 complete and 0 interrupted iterations
+g3_validacao   [  46% ] 001/100 VUs  04m35.9s/10m0s  22.99 iters/s
+
+running (04m45.0s), 000/100 VUs, 3194 complete and 0 interrupted iterations
+g3_validacao   [  46% ] 000/100 VUs  04m36.9s/10m0s  23.07 iters/s
+
+running (04m46.0s), 001/100 VUs, 3216 complete and 0 interrupted iterations
+g3_validacao   [  46% ] 001/100 VUs  04m37.9s/10m0s  23.16 iters/s
+
+running (04m47.0s), 001/100 VUs, 3240 complete and 0 interrupted iterations
+g3_validacao   [  46% ] 001/100 VUs  04m38.9s/10m0s  23.24 iters/s
+
+running (04m48.0s), 001/100 VUs, 3263 complete and 0 interrupted iterations
+g3_validacao   [  47% ] 001/100 VUs  04m39.9s/10m0s  23.33 iters/s
+
+running (04m49.0s), 001/100 VUs, 3286 complete and 0 interrupted iterations
+g3_validacao   [  47% ] 001/100 VUs  04m40.9s/10m0s  23.41 iters/s
+
+running (04m50.0s), 001/100 VUs, 3310 complete and 0 interrupted iterations
+g3_validacao   [  47% ] 001/100 VUs  04m41.9s/10m0s  23.49 iters/s
+
+running (04m51.0s), 000/100 VUs, 3334 complete and 0 interrupted iterations
+g3_validacao   [  47% ] 000/100 VUs  04m42.9s/10m0s  23.57 iters/s
+
+running (04m52.0s), 001/100 VUs, 3357 complete and 0 interrupted iterations
+g3_validacao   [  47% ] 001/100 VUs  04m43.9s/10m0s  23.66 iters/s
+
+running (04m53.0s), 000/100 VUs, 3381 complete and 0 interrupted iterations
+g3_validacao   [  47% ] 000/100 VUs  04m44.9s/10m0s  23.74 iters/s
+
+running (04m54.0s), 000/100 VUs, 3405 complete and 0 interrupted iterations
+g3_validacao   [  48% ] 000/100 VUs  04m45.9s/10m0s  23.82 iters/s
+
+running (04m55.0s), 001/100 VUs, 3428 complete and 0 interrupted iterations
+g3_validacao   [  48% ] 001/100 VUs  04m46.9s/10m0s  23.91 iters/s
+
+running (04m56.0s), 001/100 VUs, 3452 complete and 0 interrupted iterations
+g3_validacao   [  48% ] 001/100 VUs  04m47.9s/10m0s  23.99 iters/s
+
+running (04m57.0s), 000/100 VUs, 3477 complete and 0 interrupted iterations
+g3_validacao   [  48% ] 000/100 VUs  04m48.9s/10m0s  24.07 iters/s
+
+running (04m58.0s), 000/100 VUs, 3501 complete and 0 interrupted iterations
+g3_validacao   [  48% ] 000/100 VUs  04m49.9s/10m0s  24.16 iters/s
+
+running (04m59.0s), 000/100 VUs, 3525 complete and 0 interrupted iterations
+g3_validacao   [  48% ] 000/100 VUs  04m50.9s/10m0s  24.24 iters/s
+
+running (05m00.0s), 001/100 VUs, 3549 complete and 0 interrupted iterations
+g3_validacao   [  49% ] 001/100 VUs  04m51.9s/10m0s  24.33 iters/s
+
+running (05m01.0s), 001/100 VUs, 3573 complete and 0 interrupted iterations
+g3_validacao   [  49% ] 001/100 VUs  04m52.9s/10m0s  24.41 iters/s
+
+running (05m02.0s), 001/100 VUs, 3598 complete and 0 interrupted iterations
+g3_validacao   [  49% ] 001/100 VUs  04m53.9s/10m0s  24.49 iters/s
+
+running (05m03.0s), 001/100 VUs, 3622 complete and 0 interrupted iterations
+g3_validacao   [  49% ] 001/100 VUs  04m54.9s/10m0s  24.57 iters/s
+
+running (05m04.0s), 001/100 VUs, 3647 complete and 0 interrupted iterations
+g3_validacao   [  49% ] 001/100 VUs  04m55.9s/10m0s  24.66 iters/s
+
+running (05m05.0s), 001/100 VUs, 3671 complete and 0 interrupted iterations
+g3_validacao   [  49% ] 001/100 VUs  04m56.9s/10m0s  24.74 iters/s
+
+running (05m06.0s), 000/100 VUs, 3697 complete and 0 interrupted iterations
+g3_validacao   [  50% ] 000/100 VUs  04m57.9s/10m0s  24.82 iters/s
+
+running (05m07.0s), 001/100 VUs, 3721 complete and 0 interrupted iterations
+g3_validacao   [  50% ] 001/100 VUs  04m58.9s/10m0s  24.91 iters/s
+
+running (05m08.0s), 001/100 VUs, 3746 complete and 0 interrupted iterations
+g3_validacao   [  50% ] 001/100 VUs  04m59.9s/10m0s  24.99 iters/s
+
+running (05m09.0s), 001/100 VUs, 3771 complete and 0 interrupted iterations
+g3_validacao   [  50% ] 001/100 VUs  05m00.9s/10m0s  25.07 iters/s
+
+running (05m10.0s), 001/100 VUs, 3796 complete and 0 interrupted iterations
+g3_validacao   [  50% ] 001/100 VUs  05m01.9s/10m0s  25.16 iters/s
+
+running (05m11.0s), 000/100 VUs, 3822 complete and 0 interrupted iterations
+g3_validacao   [  50% ] 000/100 VUs  05m02.9s/10m0s  25.24 iters/s
+
+running (05m12.0s), 001/100 VUs, 3847 complete and 0 interrupted iterations
+g3_validacao   [  51% ] 001/100 VUs  05m03.9s/10m0s  25.33 iters/s
+
+running (05m13.0s), 001/100 VUs, 3872 complete and 0 interrupted iterations
+g3_validacao   [  51% ] 001/100 VUs  05m04.9s/10m0s  25.41 iters/s
+
+running (05m14.0s), 000/100 VUs, 3898 complete and 0 interrupted iterations
+g3_validacao   [  51% ] 000/100 VUs  05m05.9s/10m0s  25.49 iters/s
+
+running (05m15.0s), 001/100 VUs, 3923 complete and 0 interrupted iterations
+g3_validacao   [  51% ] 001/100 VUs  05m06.9s/10m0s  25.58 iters/s
+
+running (05m16.0s), 001/100 VUs, 3949 complete and 0 interrupted iterations
+g3_validacao   [  51% ] 001/100 VUs  05m07.9s/10m0s  25.66 iters/s
+
+running (05m17.0s), 000/100 VUs, 3975 complete and 0 interrupted iterations
+g3_validacao   [  51% ] 000/100 VUs  05m08.9s/10m0s  25.74 iters/s
+
+running (05m18.0s), 001/100 VUs, 4000 complete and 0 interrupted iterations
+g3_validacao   [  52% ] 001/100 VUs  05m09.9s/10m0s  25.82 iters/s
+
+running (05m19.0s), 001/100 VUs, 4026 complete and 0 interrupted iterations
+g3_validacao   [  52% ] 001/100 VUs  05m10.9s/10m0s  25.91 iters/s
+
+running (05m20.0s), 001/100 VUs, 4052 complete and 0 interrupted iterations
+g3_validacao   [  52% ] 001/100 VUs  05m11.9s/10m0s  25.99 iters/s
+
+running (05m21.0s), 001/100 VUs, 4078 complete and 0 interrupted iterations
+g3_validacao   [  52% ] 001/100 VUs  05m12.9s/10m0s  26.08 iters/s
+
+running (05m22.0s), 001/100 VUs, 4104 complete and 0 interrupted iterations
+g3_validacao   [  52% ] 001/100 VUs  05m13.9s/10m0s  26.16 iters/s
+
+running (05m23.0s), 000/100 VUs, 4131 complete and 0 interrupted iterations
+g3_validacao   [  52% ] 000/100 VUs  05m14.9s/10m0s  26.24 iters/s
+
+running (05m24.0s), 000/100 VUs, 4157 complete and 0 interrupted iterations
+g3_validacao   [  53% ] 000/100 VUs  05m15.9s/10m0s  26.32 iters/s
+
+running (05m25.0s), 001/100 VUs, 4183 complete and 0 interrupted iterations
+g3_validacao   [  53% ] 001/100 VUs  05m16.9s/10m0s  26.41 iters/s
+
+running (05m26.0s), 000/100 VUs, 4210 complete and 0 interrupted iterations
+g3_validacao   [  53% ] 000/100 VUs  05m17.9s/10m0s  26.49 iters/s
+
+running (05m27.0s), 001/100 VUs, 4236 complete and 0 interrupted iterations
+g3_validacao   [  53% ] 001/100 VUs  05m18.9s/10m0s  26.58 iters/s
+
+running (05m28.0s), 000/100 VUs, 4263 complete and 0 interrupted iterations
+g3_validacao   [  53% ] 000/100 VUs  05m19.9s/10m0s  26.66 iters/s
+
+running (05m29.0s), 001/100 VUs, 4289 complete and 0 interrupted iterations
+g3_validacao   [  53% ] 001/100 VUs  05m20.9s/10m0s  26.74 iters/s
+
+running (05m30.0s), 001/100 VUs, 4316 complete and 0 interrupted iterations
+g3_validacao   [  54% ] 001/100 VUs  05m21.9s/10m0s  26.83 iters/s
+
+running (05m31.0s), 001/100 VUs, 4343 complete and 0 interrupted iterations
+g3_validacao   [  54% ] 001/100 VUs  05m22.9s/10m0s  26.91 iters/s
+
+running (05m32.0s), 001/100 VUs, 4370 complete and 0 interrupted iterations
+g3_validacao   [  54% ] 001/100 VUs  05m23.9s/10m0s  26.99 iters/s
+
+running (05m33.0s), 001/100 VUs, 4397 complete and 0 interrupted iterations
+g3_validacao   [  54% ] 001/100 VUs  05m24.9s/10m0s  27.08 iters/s
+
+running (05m34.0s), 001/100 VUs, 4424 complete and 0 interrupted iterations
+g3_validacao   [  54% ] 001/100 VUs  05m25.9s/10m0s  27.16 iters/s
+
+running (05m35.0s), 001/100 VUs, 4451 complete and 0 interrupted iterations
+g3_validacao   [  54% ] 001/100 VUs  05m26.9s/10m0s  27.24 iters/s
+
+running (05m36.0s), 000/100 VUs, 4479 complete and 0 interrupted iterations
+g3_validacao   [  55% ] 000/100 VUs  05m27.9s/10m0s  27.32 iters/s
+
+running (05m37.0s), 001/100 VUs, 4506 complete and 0 interrupted iterations
+g3_validacao   [  55% ] 001/100 VUs  05m28.9s/10m0s  27.41 iters/s
+
+running (05m38.0s), 001/100 VUs, 4533 complete and 0 interrupted iterations
+g3_validacao   [  55% ] 001/100 VUs  05m29.9s/10m0s  27.49 iters/s
+
+running (05m39.0s), 001/100 VUs, 4561 complete and 0 interrupted iterations
+g3_validacao   [  55% ] 001/100 VUs  05m30.9s/10m0s  27.58 iters/s
+
+running (05m40.0s), 000/100 VUs, 4589 complete and 0 interrupted iterations
+g3_validacao   [  55% ] 000/100 VUs  05m31.9s/10m0s  27.66 iters/s
+
+running (05m41.0s), 001/100 VUs, 4616 complete and 0 interrupted iterations
+g3_validacao   [  55% ] 001/100 VUs  05m32.9s/10m0s  27.74 iters/s
+
+running (05m42.0s), 001/100 VUs, 4644 complete and 0 interrupted iterations
+g3_validacao   [  56% ] 001/100 VUs  05m33.9s/10m0s  27.83 iters/s
+
+running (05m43.0s), 001/100 VUs, 4672 complete and 0 interrupted iterations
+g3_validacao   [  56% ] 001/100 VUs  05m34.9s/10m0s  27.91 iters/s
+
+running (05m44.0s), 001/100 VUs, 4700 complete and 0 interrupted iterations
+g3_validacao   [  56% ] 001/100 VUs  05m35.9s/10m0s  27.99 iters/s
+
+running (05m45.0s), 001/100 VUs, 4728 complete and 0 interrupted iterations
+g3_validacao   [  56% ] 001/100 VUs  05m36.9s/10m0s  28.08 iters/s
+
+running (05m46.0s), 001/100 VUs, 4756 complete and 0 interrupted iterations
+g3_validacao   [  56% ] 001/100 VUs  05m37.9s/10m0s  28.16 iters/s
+
+running (05m47.0s), 001/100 VUs, 4784 complete and 0 interrupted iterations
+g3_validacao   [  56% ] 001/100 VUs  05m38.9s/10m0s  28.24 iters/s
+
+running (05m48.0s), 000/100 VUs, 4813 complete and 0 interrupted iterations
+g3_validacao   [  57% ] 000/100 VUs  05m39.9s/10m0s  28.32 iters/s
+
+running (05m49.0s), 001/100 VUs, 4841 complete and 0 interrupted iterations
+g3_validacao   [  57% ] 001/100 VUs  05m40.9s/10m0s  28.41 iters/s
+
+running (05m50.0s), 001/100 VUs, 4869 complete and 0 interrupted iterations
+g3_validacao   [  57% ] 001/100 VUs  05m41.9s/10m0s  28.49 iters/s
+
+running (05m51.0s), 001/100 VUs, 4898 complete and 0 interrupted iterations
+g3_validacao   [  57% ] 001/100 VUs  05m42.9s/10m0s  28.58 iters/s
+
+running (05m52.0s), 000/100 VUs, 4927 complete and 0 interrupted iterations
+g3_validacao   [  57% ] 000/100 VUs  05m43.9s/10m0s  28.66 iters/s
+
+running (05m53.0s), 001/100 VUs, 4955 complete and 0 interrupted iterations
+g3_validacao   [  57% ] 001/100 VUs  05m44.9s/10m0s  28.74 iters/s
+
+running (05m54.0s), 001/100 VUs, 4984 complete and 0 interrupted iterations
+g3_validacao   [  58% ] 001/100 VUs  05m45.9s/10m0s  28.83 iters/s
+
+running (05m55.0s), 001/100 VUs, 5013 complete and 0 interrupted iterations
+g3_validacao   [  58% ] 001/100 VUs  05m46.9s/10m0s  28.91 iters/s
+
+running (05m56.0s), 001/100 VUs, 5042 complete and 0 interrupted iterations
+g3_validacao   [  58% ] 001/100 VUs  05m47.9s/10m0s  28.99 iters/s
+
+running (05m57.0s), 001/100 VUs, 5071 complete and 0 interrupted iterations
+g3_validacao   [  58% ] 001/100 VUs  05m48.9s/10m0s  29.08 iters/s
+
+running (05m58.0s), 001/100 VUs, 5100 complete and 0 interrupted iterations
+g3_validacao   [  58% ] 001/100 VUs  05m49.9s/10m0s  29.16 iters/s
+
+running (05m59.0s), 001/100 VUs, 5129 complete and 0 interrupted iterations
+g3_validacao   [  58% ] 001/100 VUs  05m50.9s/10m0s  29.24 iters/s
+
+running (06m00.0s), 001/100 VUs, 5158 complete and 0 interrupted iterations
+g3_validacao   [  59% ] 001/100 VUs  05m51.9s/10m0s  29.32 iters/s
+
+running (06m01.0s), 001/100 VUs, 5188 complete and 0 interrupted iterations
+g3_validacao   [  59% ] 001/100 VUs  05m52.9s/10m0s  29.41 iters/s
+
+running (06m02.0s), 001/100 VUs, 5217 complete and 0 interrupted iterations
+g3_validacao   [  59% ] 001/100 VUs  05m53.9s/10m0s  29.49 iters/s
+
+running (06m03.0s), 001/100 VUs, 5247 complete and 0 interrupted iterations
+g3_validacao   [  59% ] 001/100 VUs  05m54.9s/10m0s  29.58 iters/s
+
+running (06m04.0s), 001/100 VUs, 5276 complete and 0 interrupted iterations
+g3_validacao   [  59% ] 001/100 VUs  05m55.9s/10m0s  29.66 iters/s
+
+running (06m05.0s), 001/100 VUs, 5306 complete and 0 interrupted iterations
+g3_validacao   [  59% ] 001/100 VUs  05m56.9s/10m0s  29.74 iters/s
+
+running (06m06.0s), 001/100 VUs, 5336 complete and 0 interrupted iterations
+g3_validacao   [  60% ] 001/100 VUs  05m57.9s/10m0s  29.83 iters/s
+
+running (06m07.0s), 001/100 VUs, 5366 complete and 0 interrupted iterations
+g3_validacao   [  60% ] 001/100 VUs  05m58.9s/10m0s  29.91 iters/s
+
+running (06m08.0s), 000/100 VUs, 5396 complete and 0 interrupted iterations
+g3_validacao   [  60% ] 000/100 VUs  05m59.9s/10m0s  29.99 iters/s
+
+running (06m09.0s), 000/100 VUs, 5426 complete and 0 interrupted iterations
+g3_validacao   [  60% ] 000/100 VUs  06m00.9s/10m0s  30.07 iters/s
+
+running (06m10.0s), 001/100 VUs, 5456 complete and 0 interrupted iterations
+g3_validacao   [  60% ] 001/100 VUs  06m01.9s/10m0s  30.16 iters/s
+
+running (06m11.0s), 001/100 VUs, 5486 complete and 0 interrupted iterations
+g3_validacao   [  60% ] 001/100 VUs  06m02.9s/10m0s  30.24 iters/s
+
+running (06m12.0s), 001/100 VUs, 5516 complete and 0 interrupted iterations
+g3_validacao   [  61% ] 001/100 VUs  06m03.9s/10m0s  30.32 iters/s
+
+running (06m13.0s), 000/100 VUs, 5547 complete and 0 interrupted iterations
+g3_validacao   [  61% ] 000/100 VUs  06m04.9s/10m0s  30.41 iters/s
+
+running (06m14.0s), 001/100 VUs, 5577 complete and 0 interrupted iterations
+g3_validacao   [  61% ] 001/100 VUs  06m05.9s/10m0s  30.49 iters/s
+
+running (06m15.0s), 000/100 VUs, 5608 complete and 0 interrupted iterations
+g3_validacao   [  61% ] 000/100 VUs  06m06.9s/10m0s  30.57 iters/s
+
+running (06m16.0s), 001/100 VUs, 5638 complete and 0 interrupted iterations
+g3_validacao   [  61% ] 001/100 VUs  06m07.9s/10m0s  30.66 iters/s
+
+running (06m17.0s), 001/100 VUs, 5669 complete and 0 interrupted iterations
+g3_validacao   [  61% ] 001/100 VUs  06m08.9s/10m0s  30.74 iters/s
+
+running (06m18.0s), 001/100 VUs, 5700 complete and 0 interrupted iterations
+g3_validacao   [  62% ] 001/100 VUs  06m09.9s/10m0s  30.83 iters/s
+
+running (06m19.0s), 000/100 VUs, 5731 complete and 0 interrupted iterations
+g3_validacao   [  62% ] 000/100 VUs  06m10.9s/10m0s  30.91 iters/s
+
+running (06m20.0s), 000/100 VUs, 5762 complete and 0 interrupted iterations
+g3_validacao   [  62% ] 000/100 VUs  06m11.9s/10m0s  30.99 iters/s
+
+running (06m21.0s), 000/100 VUs, 5793 complete and 0 interrupted iterations
+g3_validacao   [  62% ] 000/100 VUs  06m12.9s/10m0s  31.07 iters/s
+
+running (06m22.0s), 000/100 VUs, 5824 complete and 0 interrupted iterations
+g3_validacao   [  62% ] 000/100 VUs  06m13.9s/10m0s  31.16 iters/s
+
+running (06m23.0s), 001/100 VUs, 5855 complete and 0 interrupted iterations
+g3_validacao   [  62% ] 001/100 VUs  06m14.9s/10m0s  31.24 iters/s
+
+running (06m24.0s), 001/100 VUs, 5886 complete and 0 interrupted iterations
+g3_validacao   [  63% ] 001/100 VUs  06m15.9s/10m0s  31.32 iters/s
+
+running (06m25.0s), 000/100 VUs, 5918 complete and 0 interrupted iterations
+g3_validacao   [  63% ] 000/100 VUs  06m16.9s/10m0s  31.41 iters/s
+
+running (06m26.0s), 001/100 VUs, 5949 complete and 0 interrupted iterations
+g3_validacao   [  63% ] 001/100 VUs  06m17.9s/10m0s  31.49 iters/s
+
+running (06m27.0s), 000/100 VUs, 5981 complete and 0 interrupted iterations
+g3_validacao   [  63% ] 000/100 VUs  06m18.9s/10m0s  31.57 iters/s
+
+running (06m28.0s), 001/100 VUs, 6012 complete and 0 interrupted iterations
+g3_validacao   [  63% ] 001/100 VUs  06m19.9s/10m0s  31.66 iters/s
+
+running (06m29.0s), 001/100 VUs, 6044 complete and 0 interrupted iterations
+g3_validacao   [  63% ] 001/100 VUs  06m20.9s/10m0s  31.74 iters/s
+
+running (06m30.0s), 000/100 VUs, 6076 complete and 0 interrupted iterations
+g3_validacao   [  64% ] 000/100 VUs  06m21.9s/10m0s  31.82 iters/s
+
+running (06m31.0s), 000/100 VUs, 6108 complete and 0 interrupted iterations
+g3_validacao   [  64% ] 000/100 VUs  06m22.9s/10m0s  31.91 iters/s
+
+running (06m32.0s), 000/100 VUs, 6140 complete and 0 interrupted iterations
+g3_validacao   [  64% ] 000/100 VUs  06m23.9s/10m0s  31.99 iters/s
+
+running (06m33.0s), 001/100 VUs, 6171 complete and 0 interrupted iterations
+g3_validacao   [  64% ] 001/100 VUs  06m24.9s/10m0s  32.07 iters/s
+
+running (06m34.0s), 000/100 VUs, 6204 complete and 0 interrupted iterations
+g3_validacao   [  64% ] 000/100 VUs  06m25.9s/10m0s  32.16 iters/s
+
+running (06m35.0s), 001/100 VUs, 6236 complete and 0 interrupted iterations
+g3_validacao   [  64% ] 001/100 VUs  06m26.9s/10m0s  32.24 iters/s
+
+running (06m36.0s), 001/100 VUs, 6268 complete and 0 interrupted iterations
+g3_validacao   [  65% ] 001/100 VUs  06m27.9s/10m0s  32.33 iters/s
+
+running (06m37.0s), 000/100 VUs, 6301 complete and 0 interrupted iterations
+g3_validacao   [  65% ] 000/100 VUs  06m28.9s/10m0s  32.41 iters/s
+
+running (06m38.0s), 001/100 VUs, 6333 complete and 0 interrupted iterations
+g3_validacao   [  65% ] 001/100 VUs  06m29.9s/10m0s  32.49 iters/s
+
+running (06m39.0s), 001/100 VUs, 6365 complete and 0 interrupted iterations
+g3_validacao   [  65% ] 001/100 VUs  06m30.9s/10m0s  32.57 iters/s
+
+running (06m40.0s), 001/100 VUs, 6398 complete and 0 interrupted iterations
+g3_validacao   [  65% ] 001/100 VUs  06m31.9s/10m0s  32.66 iters/s
+
+running (06m41.0s), 001/100 VUs, 6431 complete and 0 interrupted iterations
+g3_validacao   [  65% ] 001/100 VUs  06m32.9s/10m0s  32.74 iters/s
+
+running (06m42.0s), 000/100 VUs, 6464 complete and 0 interrupted iterations
+g3_validacao   [  66% ] 000/100 VUs  06m33.9s/10m0s  32.82 iters/s
+
+running (06m43.0s), 001/100 VUs, 6496 complete and 0 interrupted iterations
+g3_validacao   [  66% ] 001/100 VUs  06m34.9s/10m0s  32.91 iters/s
+
+running (06m44.0s), 001/100 VUs, 6529 complete and 0 interrupted iterations
+g3_validacao   [  66% ] 001/100 VUs  06m35.9s/10m0s  32.99 iters/s
+
+running (06m45.0s), 001/100 VUs, 6562 complete and 0 interrupted iterations
+g3_validacao   [  66% ] 001/100 VUs  06m36.9s/10m0s  33.07 iters/s
+
+running (06m46.0s), 000/100 VUs, 6596 complete and 0 interrupted iterations
+g3_validacao   [  66% ] 000/100 VUs  06m37.9s/10m0s  33.16 iters/s
+
+running (06m47.0s), 000/100 VUs, 6629 complete and 0 interrupted iterations
+g3_validacao   [  66% ] 000/100 VUs  06m38.9s/10m0s  33.24 iters/s
+
+running (06m48.0s), 001/100 VUs, 6662 complete and 0 interrupted iterations
+g3_validacao   [  67% ] 001/100 VUs  06m39.9s/10m0s  33.33 iters/s
+
+running (06m49.0s), 001/100 VUs, 6695 complete and 0 interrupted iterations
+g3_validacao   [  67% ] 001/100 VUs  06m40.9s/10m0s  33.41 iters/s
+
+running (06m50.0s), 001/100 VUs, 6729 complete and 0 interrupted iterations
+g3_validacao   [  67% ] 001/100 VUs  06m41.9s/10m0s  33.49 iters/s
+
+running (06m51.0s), 001/100 VUs, 6762 complete and 0 interrupted iterations
+g3_validacao   [  67% ] 001/100 VUs  06m42.9s/10m0s  33.57 iters/s
+
+running (06m52.0s), 001/100 VUs, 6796 complete and 0 interrupted iterations
+g3_validacao   [  67% ] 001/100 VUs  06m43.9s/10m0s  33.66 iters/s
+
+running (06m53.0s), 001/100 VUs, 6829 complete and 0 interrupted iterations
+g3_validacao   [  67% ] 001/100 VUs  06m44.9s/10m0s  33.74 iters/s
+
+running (06m54.0s), 001/100 VUs, 6863 complete and 0 interrupted iterations
+g3_validacao   [  68% ] 001/100 VUs  06m45.9s/10m0s  33.82 iters/s
+
+running (06m55.0s), 001/100 VUs, 6897 complete and 0 interrupted iterations
+g3_validacao   [  68% ] 001/100 VUs  06m46.9s/10m0s  33.91 iters/s
+
+running (06m56.0s), 001/100 VUs, 6931 complete and 0 interrupted iterations
+g3_validacao   [  68% ] 001/100 VUs  06m47.9s/10m0s  33.99 iters/s
+
+running (06m57.0s), 001/100 VUs, 6965 complete and 0 interrupted iterations
+g3_validacao   [  68% ] 001/100 VUs  06m48.9s/10m0s  34.07 iters/s
+
+running (06m58.0s), 001/100 VUs, 6999 complete and 0 interrupted iterations
+g3_validacao   [  68% ] 001/100 VUs  06m49.9s/10m0s  34.16 iters/s
+
+running (06m59.0s), 001/100 VUs, 7033 complete and 0 interrupted iterations
+g3_validacao   [  68% ] 001/100 VUs  06m50.9s/10m0s  34.24 iters/s
+
+running (07m00.0s), 001/100 VUs, 7068 complete and 0 interrupted iterations
+g3_validacao   [  69% ] 001/100 VUs  06m51.9s/10m0s  34.33 iters/s
+
+running (07m01.0s), 001/100 VUs, 7102 complete and 0 interrupted iterations
+g3_validacao   [  69% ] 001/100 VUs  06m52.9s/10m0s  34.41 iters/s
+
+running (07m02.0s), 000/100 VUs, 7137 complete and 0 interrupted iterations
+g3_validacao   [  69% ] 000/100 VUs  06m53.9s/10m0s  34.49 iters/s
+
+running (07m03.0s), 001/100 VUs, 7171 complete and 0 interrupted iterations
+g3_validacao   [  69% ] 001/100 VUs  06m54.9s/10m0s  34.57 iters/s
+
+running (07m04.0s), 001/100 VUs, 7206 complete and 0 interrupted iterations
+g3_validacao   [  69% ] 001/100 VUs  06m55.9s/10m0s  34.66 iters/s
+
+running (07m05.0s), 001/100 VUs, 7240 complete and 0 interrupted iterations
+g3_validacao   [  69% ] 001/100 VUs  06m56.9s/10m0s  34.74 iters/s
+
+running (07m06.0s), 001/100 VUs, 7275 complete and 0 interrupted iterations
+g3_validacao   [  70% ] 001/100 VUs  06m57.9s/10m0s  34.82 iters/s
+
+running (07m07.0s), 001/100 VUs, 7310 complete and 0 interrupted iterations
+g3_validacao   [  70% ] 001/100 VUs  06m58.9s/10m0s  34.91 iters/s
+
+running (07m08.0s), 001/100 VUs, 7345 complete and 0 interrupted iterations
+g3_validacao   [  70% ] 001/100 VUs  06m59.9s/10m0s  34.99 iters/s
+
+running (07m09.0s), 001/100 VUs, 7380 complete and 0 interrupted iterations
+g3_validacao   [  70% ] 001/100 VUs  07m00.9s/10m0s  35.07 iters/s
+
+running (07m10.0s), 001/100 VUs, 7415 complete and 0 interrupted iterations
+g3_validacao   [  70% ] 001/100 VUs  07m01.9s/10m0s  35.16 iters/s
+
+running (07m11.0s), 001/100 VUs, 7450 complete and 0 interrupted iterations
+g3_validacao   [  70% ] 001/100 VUs  07m02.9s/10m0s  35.24 iters/s
+
+running (07m12.0s), 001/100 VUs, 7486 complete and 0 interrupted iterations
+g3_validacao   [  71% ] 001/100 VUs  07m03.9s/10m0s  35.33 iters/s
+
+running (07m13.0s), 001/100 VUs, 7521 complete and 0 interrupted iterations
+g3_validacao   [  71% ] 001/100 VUs  07m04.9s/10m0s  35.41 iters/s
+
+running (07m14.0s), 001/100 VUs, 7556 complete and 0 interrupted iterations
+g3_validacao   [  71% ] 001/100 VUs  07m05.9s/10m0s  35.49 iters/s
+
+running (07m15.0s), 001/100 VUs, 7592 complete and 0 interrupted iterations
+g3_validacao   [  71% ] 001/100 VUs  07m06.9s/10m0s  35.58 iters/s
+
+running (07m16.0s), 001/100 VUs, 7628 complete and 0 interrupted iterations
+g3_validacao   [  71% ] 001/100 VUs  07m07.9s/10m0s  35.66 iters/s
+
+running (07m17.0s), 001/100 VUs, 7663 complete and 0 interrupted iterations
+g3_validacao   [  71% ] 001/100 VUs  07m08.9s/10m0s  35.74 iters/s
+
+running (07m18.0s), 001/100 VUs, 7699 complete and 0 interrupted iterations
+g3_validacao   [  72% ] 001/100 VUs  07m09.9s/10m0s  35.82 iters/s
+
+running (07m19.0s), 001/100 VUs, 7735 complete and 0 interrupted iterations
+g3_validacao   [  72% ] 001/100 VUs  07m10.9s/10m0s  35.91 iters/s
+
+running (07m20.0s), 001/100 VUs, 7771 complete and 0 interrupted iterations
+g3_validacao   [  72% ] 001/100 VUs  07m11.9s/10m0s  35.99 iters/s
+
+running (07m21.0s), 001/100 VUs, 7807 complete and 0 interrupted iterations
+g3_validacao   [  72% ] 001/100 VUs  07m12.9s/10m0s  36.08 iters/s
+
+running (07m22.0s), 001/100 VUs, 7843 complete and 0 interrupted iterations
+g3_validacao   [  72% ] 001/100 VUs  07m13.9s/10m0s  36.16 iters/s
+
+running (07m23.0s), 001/100 VUs, 7879 complete and 0 interrupted iterations
+g3_validacao   [  72% ] 001/100 VUs  07m14.9s/10m0s  36.24 iters/s
+
+running (07m24.0s), 000/100 VUs, 7916 complete and 0 interrupted iterations
+g3_validacao   [  73% ] 000/100 VUs  07m15.9s/10m0s  36.32 iters/s
+
+running (07m25.0s), 001/100 VUs, 7952 complete and 0 interrupted iterations
+g3_validacao   [  73% ] 001/100 VUs  07m16.9s/10m0s  36.41 iters/s
+
+running (07m26.0s), 001/100 VUs, 7988 complete and 0 interrupted iterations
+g3_validacao   [  73% ] 001/100 VUs  07m17.9s/10m0s  36.49 iters/s
+
+running (07m27.0s), 001/100 VUs, 8025 complete and 0 interrupted iterations
+g3_validacao   [  73% ] 001/100 VUs  07m18.9s/10m0s  36.58 iters/s
+
+running (07m28.0s), 001/100 VUs, 8061 complete and 0 interrupted iterations
+g3_validacao   [  73% ] 001/100 VUs  07m19.9s/10m0s  36.66 iters/s
+
+running (07m29.0s), 001/100 VUs, 8098 complete and 0 interrupted iterations
+g3_validacao   [  73% ] 001/100 VUs  07m20.9s/10m0s  36.74 iters/s
+
+running (07m30.0s), 001/100 VUs, 8135 complete and 0 interrupted iterations
+g3_validacao   [  74% ] 001/100 VUs  07m21.9s/10m0s  36.83 iters/s
+
+running (07m31.0s), 001/100 VUs, 8172 complete and 0 interrupted iterations
+g3_validacao   [  74% ] 001/100 VUs  07m22.9s/10m0s  36.91 iters/s
+
+running (07m32.0s), 001/100 VUs, 8209 complete and 0 interrupted iterations
+g3_validacao   [  74% ] 001/100 VUs  07m23.9s/10m0s  36.99 iters/s
+
+running (07m33.0s), 001/100 VUs, 8246 complete and 0 interrupted iterations
+g3_validacao   [  74% ] 001/100 VUs  07m24.9s/10m0s  37.08 iters/s
+
+running (07m34.0s), 001/100 VUs, 8283 complete and 0 interrupted iterations
+g3_validacao   [  74% ] 001/100 VUs  07m25.9s/10m0s  37.16 iters/s
+
+running (07m35.0s), 001/100 VUs, 8320 complete and 0 interrupted iterations
+g3_validacao   [  74% ] 001/100 VUs  07m26.9s/10m0s  37.24 iters/s
+
+running (07m36.0s), 001/100 VUs, 8357 complete and 0 interrupted iterations
+g3_validacao   [  75% ] 001/100 VUs  07m27.9s/10m0s  37.32 iters/s
+
+running (07m37.0s), 001/100 VUs, 8395 complete and 0 interrupted iterations
+g3_validacao   [  75% ] 001/100 VUs  07m28.9s/10m0s  37.41 iters/s
+
+running (07m38.0s), 001/100 VUs, 8432 complete and 0 interrupted iterations
+g3_validacao   [  75% ] 001/100 VUs  07m29.9s/10m0s  37.49 iters/s
+
+running (07m39.0s), 001/100 VUs, 8470 complete and 0 interrupted iterations
+g3_validacao   [  75% ] 001/100 VUs  07m30.9s/10m0s  37.58 iters/s
+
+running (07m40.0s), 001/100 VUs, 8507 complete and 0 interrupted iterations
+g3_validacao   [  75% ] 001/100 VUs  07m31.9s/10m0s  37.66 iters/s
+
+running (07m41.0s), 001/100 VUs, 8545 complete and 0 interrupted iterations
+g3_validacao   [  75% ] 001/100 VUs  07m32.9s/10m0s  37.74 iters/s
+
+running (07m42.0s), 001/100 VUs, 8583 complete and 0 interrupted iterations
+g3_validacao   [  76% ] 001/100 VUs  07m33.9s/10m0s  37.83 iters/s
+
+running (07m43.0s), 001/100 VUs, 8621 complete and 0 interrupted iterations
+g3_validacao   [  76% ] 001/100 VUs  07m34.9s/10m0s  37.91 iters/s
+
+running (07m44.0s), 001/100 VUs, 8659 complete and 0 interrupted iterations
+g3_validacao   [  76% ] 001/100 VUs  07m35.9s/10m0s  37.99 iters/s
+
+running (07m45.0s), 001/100 VUs, 8697 complete and 0 interrupted iterations
+g3_validacao   [  76% ] 001/100 VUs  07m36.9s/10m0s  38.08 iters/s
+
+running (07m46.0s), 001/100 VUs, 8735 complete and 0 interrupted iterations
+g3_validacao   [  76% ] 001/100 VUs  07m37.9s/10m0s  38.16 iters/s
+
+running (07m47.0s), 001/100 VUs, 8773 complete and 0 interrupted iterations
+g3_validacao   [  76% ] 001/100 VUs  07m38.9s/10m0s  38.24 iters/s
+
+running (07m48.0s), 001/100 VUs, 8811 complete and 0 interrupted iterations
+g3_validacao   [  77% ] 001/100 VUs  07m39.9s/10m0s  38.32 iters/s
+
+running (07m49.0s), 001/100 VUs, 8850 complete and 0 interrupted iterations
+g3_validacao   [  77% ] 001/100 VUs  07m40.9s/10m0s  38.41 iters/s
+
+running (07m50.0s), 001/100 VUs, 8888 complete and 0 interrupted iterations
+g3_validacao   [  77% ] 001/100 VUs  07m41.9s/10m0s  38.49 iters/s
+
+running (07m51.0s), 001/100 VUs, 8927 complete and 0 interrupted iterations
+g3_validacao   [  77% ] 001/100 VUs  07m42.9s/10m0s  38.58 iters/s
+
+running (07m52.0s), 001/100 VUs, 8965 complete and 0 interrupted iterations
+g3_validacao   [  77% ] 001/100 VUs  07m43.9s/10m0s  38.66 iters/s
+
+running (07m53.0s), 001/100 VUs, 9004 complete and 0 interrupted iterations
+g3_validacao   [  77% ] 001/100 VUs  07m44.9s/10m0s  38.74 iters/s
+
+running (07m54.0s), 001/100 VUs, 9043 complete and 0 interrupted iterations
+g3_validacao   [  78% ] 001/100 VUs  07m45.9s/10m0s  38.83 iters/s
+
+running (07m55.0s), 001/100 VUs, 9082 complete and 0 interrupted iterations
+g3_validacao   [  78% ] 001/100 VUs  07m46.9s/10m0s  38.91 iters/s
+
+running (07m56.0s), 001/100 VUs, 9121 complete and 0 interrupted iterations
+g3_validacao   [  78% ] 001/100 VUs  07m47.9s/10m0s  38.99 iters/s
+
+running (07m57.0s), 001/100 VUs, 9160 complete and 0 interrupted iterations
+g3_validacao   [  78% ] 001/100 VUs  07m48.9s/10m0s  39.08 iters/s
+
+running (07m58.0s), 001/100 VUs, 9199 complete and 0 interrupted iterations
+g3_validacao   [  78% ] 001/100 VUs  07m49.9s/10m0s  39.16 iters/s
+
+running (07m59.0s), 001/100 VUs, 9238 complete and 0 interrupted iterations
+g3_validacao   [  78% ] 001/100 VUs  07m50.9s/10m0s  39.24 iters/s
+
+running (08m00.0s), 001/100 VUs, 9277 complete and 0 interrupted iterations
+g3_validacao   [  79% ] 001/100 VUs  07m51.9s/10m0s  39.32 iters/s
+
+running (08m01.0s), 001/100 VUs, 9317 complete and 0 interrupted iterations
+g3_validacao   [  79% ] 001/100 VUs  07m52.9s/10m0s  39.41 iters/s
+
+running (08m02.0s), 001/100 VUs, 9356 complete and 0 interrupted iterations
+g3_validacao   [  79% ] 001/100 VUs  07m53.9s/10m0s  39.49 iters/s
+
+running (08m03.0s), 001/100 VUs, 9396 complete and 0 interrupted iterations
+g3_validacao   [  79% ] 001/100 VUs  07m54.9s/10m0s  39.58 iters/s
+
+running (08m04.0s), 001/100 VUs, 9435 complete and 0 interrupted iterations
+g3_validacao   [  79% ] 001/100 VUs  07m55.9s/10m0s  39.66 iters/s
+
+running (08m05.0s), 001/100 VUs, 9475 complete and 0 interrupted iterations
+g3_validacao   [  79% ] 001/100 VUs  07m56.9s/10m0s  39.74 iters/s
+
+running (08m06.0s), 001/100 VUs, 9515 complete and 0 interrupted iterations
+g3_validacao   [  80% ] 001/100 VUs  07m57.9s/10m0s  39.83 iters/s
+
+running (08m07.0s), 000/100 VUs, 9555 complete and 0 interrupted iterations
+g3_validacao   [  80% ] 000/100 VUs  07m58.9s/10m0s  39.91 iters/s
+
+running (08m08.0s), 001/100 VUs, 9594 complete and 0 interrupted iterations
+g3_validacao   [  80% ] 001/100 VUs  07m59.9s/10m0s  39.99 iters/s
+
+running (08m09.0s), 001/100 VUs, 9634 complete and 0 interrupted iterations
+g3_validacao   [  80% ] 001/100 VUs  08m00.9s/10m0s  40.07 iters/s
+
+running (08m10.0s), 002/100 VUs, 9674 complete and 0 interrupted iterations
+g3_validacao   [  80% ] 002/100 VUs  08m01.9s/10m0s  40.16 iters/s
+
+running (08m11.0s), 001/100 VUs, 9715 complete and 0 interrupted iterations
+g3_validacao   [  80% ] 001/100 VUs  08m02.9s/10m0s  40.24 iters/s
+
+running (08m12.0s), 001/100 VUs, 9755 complete and 0 interrupted iterations
+g3_validacao   [  81% ] 001/100 VUs  08m03.9s/10m0s  40.32 iters/s
+
+running (08m13.0s), 001/100 VUs, 9795 complete and 0 interrupted iterations
+g3_validacao   [  81% ] 001/100 VUs  08m04.9s/10m0s  40.41 iters/s
+
+running (08m14.0s), 001/100 VUs, 9836 complete and 0 interrupted iterations
+g3_validacao   [  81% ] 001/100 VUs  08m05.9s/10m0s  40.49 iters/s
+
+running (08m15.0s), 001/100 VUs, 9876 complete and 0 interrupted iterations
+g3_validacao   [  81% ] 001/100 VUs  08m06.9s/10m0s  40.57 iters/s
+
+running (08m16.0s), 001/100 VUs, 9917 complete and 0 interrupted iterations
+g3_validacao   [  81% ] 001/100 VUs  08m07.9s/10m0s  40.66 iters/s
+
+running (08m17.0s), 001/100 VUs, 9958 complete and 0 interrupted iterations
+g3_validacao   [  81% ] 001/100 VUs  08m08.9s/10m0s  40.74 iters/s
+
+running (08m18.0s), 001/100 VUs, 9999 complete and 0 interrupted iterations
+g3_validacao   [  82% ] 001/100 VUs  08m09.9s/10m0s  40.83 iters/s
+
+running (08m19.0s), 001/100 VUs, 10039 complete and 0 interrupted iterations
+g3_validacao   [  82% ] 001/100 VUs  08m10.9s/10m0s  40.91 iters/s
+
+running (08m20.0s), 001/100 VUs, 10080 complete and 0 interrupted iterations
+g3_validacao   [  82% ] 001/100 VUs  08m11.9s/10m0s  40.99 iters/s
+
+running (08m21.0s), 001/100 VUs, 10121 complete and 0 interrupted iterations
+g3_validacao   [  82% ] 001/100 VUs  08m12.9s/10m0s  41.07 iters/s
+
+running (08m22.0s), 000/100 VUs, 10163 complete and 0 interrupted iterations
+g3_validacao   [  82% ] 000/100 VUs  08m13.9s/10m0s  41.16 iters/s
+
+running (08m23.0s), 001/100 VUs, 10204 complete and 0 interrupted iterations
+g3_validacao   [  82% ] 001/100 VUs  08m14.9s/10m0s  41.24 iters/s
+
+running (08m24.0s), 001/100 VUs, 10245 complete and 0 interrupted iterations
+g3_validacao   [  83% ] 001/100 VUs  08m15.9s/10m0s  41.32 iters/s
+
+running (08m25.0s), 001/100 VUs, 10286 complete and 0 interrupted iterations
+g3_validacao   [  83% ] 001/100 VUs  08m16.9s/10m0s  41.41 iters/s
+
+running (08m26.0s), 002/100 VUs, 10327 complete and 0 interrupted iterations
+g3_validacao   [  83% ] 002/100 VUs  08m17.9s/10m0s  41.49 iters/s
+
+running (08m27.0s), 001/100 VUs, 10369 complete and 0 interrupted iterations
+g3_validacao   [  83% ] 001/100 VUs  08m18.9s/10m0s  41.57 iters/s
+
+running (08m28.0s), 001/100 VUs, 10411 complete and 0 interrupted iterations
+g3_validacao   [  83% ] 001/100 VUs  08m19.9s/10m0s  41.66 iters/s
+
+running (08m29.0s), 001/100 VUs, 10453 complete and 0 interrupted iterations
+g3_validacao   [  83% ] 001/100 VUs  08m20.9s/10m0s  41.74 iters/s
+
+running (08m30.0s), 001/100 VUs, 10494 complete and 0 interrupted iterations
+g3_validacao   [  84% ] 001/100 VUs  08m21.9s/10m0s  41.82 iters/s
+
+running (08m31.0s), 001/100 VUs, 10536 complete and 0 interrupted iterations
+g3_validacao   [  84% ] 001/100 VUs  08m22.9s/10m0s  41.91 iters/s
+
+running (08m32.0s), 001/100 VUs, 10578 complete and 0 interrupted iterations
+g3_validacao   [  84% ] 001/100 VUs  08m23.9s/10m0s  41.99 iters/s
+
+running (08m33.0s), 001/100 VUs, 10620 complete and 0 interrupted iterations
+g3_validacao   [  84% ] 001/100 VUs  08m24.9s/10m0s  42.07 iters/s
+
+running (08m34.0s), 001/100 VUs, 10662 complete and 0 interrupted iterations
+g3_validacao   [  84% ] 001/100 VUs  08m25.9s/10m0s  42.16 iters/s
+
+running (08m35.0s), 001/100 VUs, 10705 complete and 0 interrupted iterations
+g3_validacao   [  84% ] 001/100 VUs  08m26.9s/10m0s  42.24 iters/s
+
+running (08m36.0s), 001/100 VUs, 10747 complete and 0 interrupted iterations
+g3_validacao   [  85% ] 001/100 VUs  08m27.9s/10m0s  42.33 iters/s
+
+running (08m37.0s), 001/100 VUs, 10789 complete and 0 interrupted iterations
+g3_validacao   [  85% ] 001/100 VUs  08m28.9s/10m0s  42.41 iters/s
+
+running (08m38.0s), 001/100 VUs, 10832 complete and 0 interrupted iterations
+g3_validacao   [  85% ] 001/100 VUs  08m29.9s/10m0s  42.49 iters/s
+
+running (08m39.0s), 001/100 VUs, 10874 complete and 0 interrupted iterations
+g3_validacao   [  85% ] 001/100 VUs  08m30.9s/10m0s  42.57 iters/s
+
+running (08m40.0s), 001/100 VUs, 10917 complete and 0 interrupted iterations
+g3_validacao   [  85% ] 001/100 VUs  08m31.9s/10m0s  42.66 iters/s
+
+running (08m41.0s), 002/100 VUs, 10959 complete and 0 interrupted iterations
+g3_validacao   [  85% ] 002/100 VUs  08m32.9s/10m0s  42.74 iters/s
+
+running (08m42.0s), 001/100 VUs, 11002 complete and 0 interrupted iterations
+g3_validacao   [  86% ] 001/100 VUs  08m33.9s/10m0s  42.82 iters/s
+
+running (08m43.0s), 001/100 VUs, 11045 complete and 0 interrupted iterations
+g3_validacao   [  86% ] 001/100 VUs  08m34.9s/10m0s  42.91 iters/s
+
+running (08m44.0s), 001/100 VUs, 11088 complete and 0 interrupted iterations
+g3_validacao   [  86% ] 001/100 VUs  08m35.9s/10m0s  42.99 iters/s
+
+running (08m45.0s), 001/100 VUs, 11131 complete and 0 interrupted iterations
+g3_validacao   [  86% ] 001/100 VUs  08m36.9s/10m0s  43.07 iters/s
+
+running (08m46.0s), 001/100 VUs, 11174 complete and 0 interrupted iterations
+g3_validacao   [  86% ] 001/100 VUs  08m37.9s/10m0s  43.16 iters/s
+
+running (08m47.0s), 001/100 VUs, 11217 complete and 0 interrupted iterations
+g3_validacao   [  86% ] 001/100 VUs  08m38.9s/10m0s  43.24 iters/s
+
+running (08m48.0s), 001/100 VUs, 11261 complete and 0 interrupted iterations
+g3_validacao   [  87% ] 001/100 VUs  08m39.9s/10m0s  43.33 iters/s
+
+running (08m49.0s), 001/100 VUs, 11304 complete and 0 interrupted iterations
+g3_validacao   [  87% ] 001/100 VUs  08m40.9s/10m0s  43.41 iters/s
+
+running (08m50.0s), 002/100 VUs, 11347 complete and 0 interrupted iterations
+g3_validacao   [  87% ] 002/100 VUs  08m41.9s/10m0s  43.49 iters/s
+
+running (08m51.0s), 001/100 VUs, 11391 complete and 0 interrupted iterations
+g3_validacao   [  87% ] 001/100 VUs  08m42.9s/10m0s  43.57 iters/s
+
+running (08m52.0s), 002/100 VUs, 11434 complete and 0 interrupted iterations
+g3_validacao   [  87% ] 002/100 VUs  08m43.9s/10m0s  43.66 iters/s
+
+running (08m53.0s), 001/100 VUs, 11478 complete and 0 interrupted iterations
+g3_validacao   [  87% ] 001/100 VUs  08m44.9s/10m0s  43.74 iters/s
+
+running (08m54.0s), 001/100 VUs, 11522 complete and 0 interrupted iterations
+g3_validacao   [  88% ] 001/100 VUs  08m45.9s/10m0s  43.82 iters/s
+
+running (08m55.0s), 001/100 VUs, 11566 complete and 0 interrupted iterations
+g3_validacao   [  88% ] 001/100 VUs  08m46.9s/10m0s  43.91 iters/s
+
+running (08m56.0s), 001/100 VUs, 11610 complete and 0 interrupted iterations
+g3_validacao   [  88% ] 001/100 VUs  08m47.9s/10m0s  43.99 iters/s
+
+running (08m57.0s), 001/100 VUs, 11654 complete and 0 interrupted iterations
+g3_validacao   [  88% ] 001/100 VUs  08m48.9s/10m0s  44.07 iters/s
+
+running (08m58.0s), 001/100 VUs, 11698 complete and 0 interrupted iterations
+g3_validacao   [  88% ] 001/100 VUs  08m49.9s/10m0s  44.16 iters/s
+
+running (08m59.0s), 001/100 VUs, 11742 complete and 0 interrupted iterations
+g3_validacao   [  88% ] 001/100 VUs  08m50.9s/10m0s  44.24 iters/s
+
+running (09m00.0s), 002/100 VUs, 11786 complete and 0 interrupted iterations
+g3_validacao   [  89% ] 002/100 VUs  08m51.9s/10m0s  44.33 iters/s
+
+running (09m01.0s), 001/100 VUs, 11831 complete and 0 interrupted iterations
+g3_validacao   [  89% ] 001/100 VUs  08m52.9s/10m0s  44.41 iters/s
+
+running (09m02.0s), 001/100 VUs, 11875 complete and 0 interrupted iterations
+g3_validacao   [  89% ] 001/100 VUs  08m53.9s/10m0s  44.49 iters/s
+
+running (09m03.0s), 001/100 VUs, 11920 complete and 0 interrupted iterations
+g3_validacao   [  89% ] 001/100 VUs  08m54.9s/10m0s  44.57 iters/s
+
+running (09m04.0s), 002/100 VUs, 11964 complete and 0 interrupted iterations
+g3_validacao   [  89% ] 002/100 VUs  08m55.9s/10m0s  44.66 iters/s
+
+running (09m05.0s), 001/100 VUs, 12009 complete and 0 interrupted iterations
+g3_validacao   [  89% ] 001/100 VUs  08m56.9s/10m0s  44.74 iters/s
+
+running (09m06.0s), 001/100 VUs, 12054 complete and 0 interrupted iterations
+g3_validacao   [  90% ] 001/100 VUs  08m57.9s/10m0s  44.82 iters/s
+
+running (09m07.0s), 001/100 VUs, 12099 complete and 0 interrupted iterations
+g3_validacao   [  90% ] 001/100 VUs  08m58.9s/10m0s  44.91 iters/s
+
+running (09m08.0s), 002/100 VUs, 12143 complete and 0 interrupted iterations
+g3_validacao   [  90% ] 002/100 VUs  08m59.9s/10m0s  44.99 iters/s
+
+running (09m09.0s), 001/100 VUs, 12189 complete and 0 interrupted iterations
+g3_validacao   [  90% ] 001/100 VUs  09m00.9s/10m0s  45.07 iters/s
+
+running (09m10.0s), 001/100 VUs, 12234 complete and 0 interrupted iterations
+g3_validacao   [  90% ] 001/100 VUs  09m01.9s/10m0s  45.16 iters/s
+
+running (09m11.0s), 001/100 VUs, 12279 complete and 0 interrupted iterations
+g3_validacao   [  90% ] 001/100 VUs  09m02.9s/10m0s  45.24 iters/s
+
+running (09m12.0s), 001/100 VUs, 12325 complete and 0 interrupted iterations
+g3_validacao   [  91% ] 001/100 VUs  09m03.9s/10m0s  45.33 iters/s
+
+running (09m13.0s), 001/100 VUs, 12370 complete and 0 interrupted iterations
+g3_validacao   [  91% ] 001/100 VUs  09m04.9s/10m0s  45.41 iters/s
+
+running (09m14.0s), 001/100 VUs, 12415 complete and 0 interrupted iterations
+g3_validacao   [  91% ] 001/100 VUs  09m05.9s/10m0s  45.49 iters/s
+
+running (09m15.0s), 001/100 VUs, 12461 complete and 0 interrupted iterations
+g3_validacao   [  91% ] 001/100 VUs  09m06.9s/10m0s  45.58 iters/s
+
+running (09m16.0s), 001/100 VUs, 12507 complete and 0 interrupted iterations
+g3_validacao   [  91% ] 001/100 VUs  09m07.9s/10m0s  45.66 iters/s
+
+running (09m17.0s), 001/100 VUs, 12552 complete and 0 interrupted iterations
+g3_validacao   [  91% ] 001/100 VUs  09m08.9s/10m0s  45.74 iters/s
+
+running (09m18.0s), 001/100 VUs, 12598 complete and 0 interrupted iterations
+g3_validacao   [  92% ] 001/100 VUs  09m09.9s/10m0s  45.82 iters/s
+
+running (09m19.0s), 001/100 VUs, 12644 complete and 0 interrupted iterations
+g3_validacao   [  92% ] 001/100 VUs  09m10.9s/10m0s  45.91 iters/s
+
+running (09m20.0s), 001/100 VUs, 12690 complete and 0 interrupted iterations
+g3_validacao   [  92% ] 001/100 VUs  09m11.9s/10m0s  45.99 iters/s
+
+running (09m21.0s), 001/100 VUs, 12736 complete and 0 interrupted iterations
+g3_validacao   [  92% ] 001/100 VUs  09m12.9s/10m0s  46.08 iters/s
+
+running (09m22.0s), 001/100 VUs, 12782 complete and 0 interrupted iterations
+g3_validacao   [  92% ] 001/100 VUs  09m13.9s/10m0s  46.16 iters/s
+
+running (09m23.0s), 001/100 VUs, 12828 complete and 0 interrupted iterations
+g3_validacao   [  92% ] 001/100 VUs  09m14.9s/10m0s  46.24 iters/s
+
+running (09m24.0s), 001/100 VUs, 12874 complete and 0 interrupted iterations
+g3_validacao   [  93% ] 001/100 VUs  09m15.9s/10m0s  46.32 iters/s
+
+running (09m25.0s), 001/100 VUs, 12920 complete and 0 interrupted iterations
+g3_validacao   [  93% ] 001/100 VUs  09m16.9s/10m0s  46.41 iters/s
+
+running (09m26.0s), 001/100 VUs, 12967 complete and 0 interrupted iterations
+g3_validacao   [  93% ] 001/100 VUs  09m17.9s/10m0s  46.49 iters/s
+
+running (09m27.0s), 001/100 VUs, 13014 complete and 0 interrupted iterations
+g3_validacao   [  93% ] 001/100 VUs  09m18.9s/10m0s  46.58 iters/s
+
+running (09m28.0s), 001/100 VUs, 13060 complete and 0 interrupted iterations
+g3_validacao   [  93% ] 001/100 VUs  09m19.9s/10m0s  46.66 iters/s
+
+running (09m29.0s), 002/100 VUs, 13106 complete and 0 interrupted iterations
+g3_validacao   [  93% ] 002/100 VUs  09m20.9s/10m0s  46.74 iters/s
+
+running (09m30.0s), 001/100 VUs, 13154 complete and 0 interrupted iterations
+g3_validacao   [  94% ] 001/100 VUs  09m21.9s/10m0s  46.83 iters/s
+
+running (09m31.0s), 001/100 VUs, 13201 complete and 0 interrupted iterations
+g3_validacao   [  94% ] 001/100 VUs  09m22.9s/10m0s  46.91 iters/s
+
+running (09m32.0s), 001/100 VUs, 13248 complete and 0 interrupted iterations
+g3_validacao   [  94% ] 001/100 VUs  09m23.9s/10m0s  46.99 iters/s
+
+running (09m33.0s), 002/100 VUs, 13294 complete and 0 interrupted iterations
+g3_validacao   [  94% ] 002/100 VUs  09m24.9s/10m0s  47.08 iters/s
+
+running (09m34.0s), 001/100 VUs, 13342 complete and 0 interrupted iterations
+g3_validacao   [  94% ] 001/100 VUs  09m25.9s/10m0s  47.16 iters/s
+
+running (09m35.0s), 001/100 VUs, 13389 complete and 0 interrupted iterations
+g3_validacao   [  94% ] 001/100 VUs  09m26.9s/10m0s  47.24 iters/s
+
+running (09m36.0s), 001/100 VUs, 13436 complete and 0 interrupted iterations
+g3_validacao   [  95% ] 001/100 VUs  09m27.9s/10m0s  47.32 iters/s
+
+running (09m37.0s), 001/100 VUs, 13484 complete and 0 interrupted iterations
+g3_validacao   [  95% ] 001/100 VUs  09m28.9s/10m0s  47.41 iters/s
+
+running (09m38.0s), 001/100 VUs, 13531 complete and 0 interrupted iterations
+g3_validacao   [  95% ] 001/100 VUs  09m29.9s/10m0s  47.49 iters/s
+
+running (09m39.0s), 002/100 VUs, 13578 complete and 0 interrupted iterations
+g3_validacao   [  95% ] 002/100 VUs  09m30.9s/10m0s  47.58 iters/s
+
+running (09m40.0s), 001/100 VUs, 13626 complete and 0 interrupted iterations
+g3_validacao   [  95% ] 001/100 VUs  09m31.9s/10m0s  47.66 iters/s
+
+running (09m41.0s), 001/100 VUs, 13674 complete and 0 interrupted iterations
+g3_validacao   [  95% ] 001/100 VUs  09m32.9s/10m0s  47.74 iters/s
+
+running (09m42.0s), 001/100 VUs, 13722 complete and 0 interrupted iterations
+g3_validacao   [  96% ] 001/100 VUs  09m33.9s/10m0s  47.83 iters/s
+
+running (09m43.0s), 002/100 VUs, 13769 complete and 0 interrupted iterations
+g3_validacao   [  96% ] 002/100 VUs  09m34.9s/10m0s  47.91 iters/s
+
+running (09m44.0s), 002/100 VUs, 13817 complete and 0 interrupted iterations
+g3_validacao   [  96% ] 002/100 VUs  09m35.9s/10m0s  47.99 iters/s
+
+running (09m45.0s), 002/100 VUs, 13865 complete and 0 interrupted iterations
+g3_validacao   [  96% ] 002/100 VUs  09m36.9s/10m0s  48.08 iters/s
+
+running (09m46.0s), 002/100 VUs, 13913 complete and 0 interrupted iterations
+g3_validacao   [  96% ] 002/100 VUs  09m37.9s/10m0s  48.16 iters/s
+
+running (09m47.0s), 001/100 VUs, 13962 complete and 0 interrupted iterations
+g3_validacao   [  96% ] 001/100 VUs  09m38.9s/10m0s  48.24 iters/s
+
+running (09m48.0s), 001/100 VUs, 14010 complete and 0 interrupted iterations
+g3_validacao   [  97% ] 001/100 VUs  09m39.9s/10m0s  48.32 iters/s
+
+running (09m49.0s), 002/100 VUs, 14058 complete and 0 interrupted iterations
+g3_validacao   [  97% ] 002/100 VUs  09m40.9s/10m0s  48.41 iters/s
+
+running (09m50.0s), 001/100 VUs, 14107 complete and 0 interrupted iterations
+g3_validacao   [  97% ] 001/100 VUs  09m41.9s/10m0s  48.49 iters/s
+
+running (09m51.0s), 002/100 VUs, 14155 complete and 0 interrupted iterations
+g3_validacao   [  97% ] 002/100 VUs  09m42.9s/10m0s  48.58 iters/s
+
+running (09m52.0s), 001/100 VUs, 14204 complete and 0 interrupted iterations
+g3_validacao   [  97% ] 001/100 VUs  09m43.9s/10m0s  48.66 iters/s
+
+running (09m53.0s), 002/100 VUs, 14252 complete and 0 interrupted iterations
+g3_validacao   [  97% ] 002/100 VUs  09m44.9s/10m0s  48.74 iters/s
+
+running (09m54.0s), 002/100 VUs, 14301 complete and 0 interrupted iterations
+g3_validacao   [  98% ] 002/100 VUs  09m45.9s/10m0s  48.83 iters/s
+
+running (09m55.0s), 002/100 VUs, 14350 complete and 0 interrupted iterations
+g3_validacao   [  98% ] 002/100 VUs  09m46.9s/10m0s  48.91 iters/s
+
+running (09m56.0s), 002/100 VUs, 14399 complete and 0 interrupted iterations
+g3_validacao   [  98% ] 002/100 VUs  09m47.9s/10m0s  48.99 iters/s
+
+running (09m57.0s), 002/100 VUs, 14448 complete and 0 interrupted iterations
+g3_validacao   [  98% ] 002/100 VUs  09m48.9s/10m0s  49.08 iters/s
+
+running (09m58.0s), 002/100 VUs, 14497 complete and 0 interrupted iterations
+g3_validacao   [  98% ] 002/100 VUs  09m49.9s/10m0s  49.16 iters/s
+
+running (09m59.0s), 002/100 VUs, 14546 complete and 0 interrupted iterations
+g3_validacao   [  98% ] 002/100 VUs  09m50.9s/10m0s  49.24 iters/s
+
+running (10m00.0s), 001/100 VUs, 14596 complete and 0 interrupted iterations
+g3_validacao   [  99% ] 001/100 VUs  09m51.9s/10m0s  49.32 iters/s
+
+running (10m01.0s), 001/100 VUs, 14645 complete and 0 interrupted iterations
+g3_validacao   [  99% ] 001/100 VUs  09m52.9s/10m0s  49.41 iters/s
+
+running (10m02.0s), 001/100 VUs, 14695 complete and 0 interrupted iterations
+g3_validacao   [  99% ] 001/100 VUs  09m53.9s/10m0s  49.49 iters/s
+
+running (10m03.0s), 001/100 VUs, 14744 complete and 0 interrupted iterations
+g3_validacao   [  99% ] 001/100 VUs  09m54.9s/10m0s  49.57 iters/s
+
+running (10m04.0s), 001/100 VUs, 14794 complete and 0 interrupted iterations
+g3_validacao   [  99% ] 001/100 VUs  09m55.9s/10m0s  49.66 iters/s
+
+running (10m05.0s), 002/100 VUs, 14843 complete and 0 interrupted iterations
+g3_validacao   [  99% ] 002/100 VUs  09m56.9s/10m0s  49.74 iters/s
+
+running (10m06.0s), 002/100 VUs, 14893 complete and 0 interrupted iterations
+g3_validacao   [ 100% ] 002/100 VUs  09m57.9s/10m0s  49.83 iters/s
+
+running (10m07.0s), 001/100 VUs, 14943 complete and 0 interrupted iterations
+g3_validacao   [ 100% ] 001/100 VUs  09m58.9s/10m0s  49.91 iters/s
+
+running (10m08.0s), 001/100 VUs, 14993 complete and 0 interrupted iterations
+g3_validacao   [ 100% ] 001/100 VUs  09m59.9s/10m0s  49.99 iters/s
+
+g3 / perfil estresse
+duração do teste: 608 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_g3_validacao_ms                  25.22 / 25.00 / 29.00 / 32.00 / 37.00 / 139
+  http_req_duration                      4.48 / 2.55 / 9.33 / 10.20 / 12.54 / 273
+
+Contadores e taxas
+  checks                                 100.00 %
+  data_received                          41231650 (67808/s)
+  data_sent                              55683230 (91574/s)
+  fluxo_g3_validacao_ok                  100.00 %
+  http_req_failed                        0.00 %
+  http_reqs                              75245 (124/s)
+  iterations                             14999 (24.67/s)
+
+Thresholds
+  (nenhum)
+
+RESULTADO: sem thresholds violados
+
+running (10m08.1s), 000/100 VUs, 14999 complete and 0 interrupted iterations
+g3_validacao ✓ [ 100% ] 000/100 VUs  10m0s  50.00 iters/s
+RESULTADO g3 estresse codigo=0 duracao=616s log=resultados/g3-estresse-2026-11-25T23-42-28.log

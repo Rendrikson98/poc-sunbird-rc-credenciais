@@ -1,0 +1,2120 @@
+[22:29:45] k6 g2 carga 
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: cenarios/g2.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 1 max VUs, 1h0m30s max duration (incl. graceful stop):
+              * g2_lote: 1 iterations shared among 1 VUs (maxDuration: 1h0m0s, gracefulStop: 30s)
+
+
+running (0h00m01.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m01.0s/1h0m0s  0/1 shared iters
+
+running (0h00m02.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m02.0s/1h0m0s  0/1 shared iters
+
+running (0h00m03.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m03.0s/1h0m0s  0/1 shared iters
+
+running (0h00m04.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m04.0s/1h0m0s  0/1 shared iters
+
+running (0h00m05.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m05.0s/1h0m0s  0/1 shared iters
+
+running (0h00m06.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m06.0s/1h0m0s  0/1 shared iters
+
+running (0h00m07.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m07.0s/1h0m0s  0/1 shared iters
+
+running (0h00m08.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m08.0s/1h0m0s  0/1 shared iters
+
+running (0h00m09.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m09.0s/1h0m0s  0/1 shared iters
+
+running (0h00m10.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m10.0s/1h0m0s  0/1 shared iters
+
+running (0h00m11.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m11.0s/1h0m0s  0/1 shared iters
+
+running (0h00m12.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m12.0s/1h0m0s  0/1 shared iters
+
+running (0h00m13.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m13.0s/1h0m0s  0/1 shared iters
+
+running (0h00m14.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m14.0s/1h0m0s  0/1 shared iters
+
+running (0h00m15.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m15.0s/1h0m0s  0/1 shared iters
+
+running (0h00m16.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m16.0s/1h0m0s  0/1 shared iters
+
+running (0h00m17.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m17.0s/1h0m0s  0/1 shared iters
+
+running (0h00m18.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m18.0s/1h0m0s  0/1 shared iters
+
+running (0h00m19.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m19.0s/1h0m0s  0/1 shared iters
+
+running (0h00m20.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m20.0s/1h0m0s  0/1 shared iters
+
+running (0h00m21.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m21.0s/1h0m0s  0/1 shared iters
+
+running (0h00m22.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m22.0s/1h0m0s  0/1 shared iters
+
+running (0h00m23.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m23.0s/1h0m0s  0/1 shared iters
+
+running (0h00m24.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m24.0s/1h0m0s  0/1 shared iters
+
+running (0h00m25.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m25.0s/1h0m0s  0/1 shared iters
+
+running (0h00m26.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m26.0s/1h0m0s  0/1 shared iters
+
+running (0h00m27.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m27.0s/1h0m0s  0/1 shared iters
+
+running (0h00m28.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m28.0s/1h0m0s  0/1 shared iters
+
+running (0h00m29.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m29.0s/1h0m0s  0/1 shared iters
+
+running (0h00m30.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m30.0s/1h0m0s  0/1 shared iters
+
+running (0h00m31.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m31.0s/1h0m0s  0/1 shared iters
+
+running (0h00m32.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m32.0s/1h0m0s  0/1 shared iters
+
+running (0h00m33.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m33.0s/1h0m0s  0/1 shared iters
+
+running (0h00m34.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m34.0s/1h0m0s  0/1 shared iters
+
+running (0h00m35.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m35.0s/1h0m0s  0/1 shared iters
+
+running (0h00m36.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m36.0s/1h0m0s  0/1 shared iters
+
+running (0h00m37.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m37.0s/1h0m0s  0/1 shared iters
+
+running (0h00m38.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m38.0s/1h0m0s  0/1 shared iters
+
+running (0h00m39.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m39.0s/1h0m0s  0/1 shared iters
+
+running (0h00m40.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m40.0s/1h0m0s  0/1 shared iters
+
+running (0h00m41.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m41.0s/1h0m0s  0/1 shared iters
+
+running (0h00m42.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m42.0s/1h0m0s  0/1 shared iters
+
+running (0h00m43.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m43.0s/1h0m0s  0/1 shared iters
+
+running (0h00m44.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m44.0s/1h0m0s  0/1 shared iters
+
+running (0h00m45.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m45.0s/1h0m0s  0/1 shared iters
+
+running (0h00m46.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m46.0s/1h0m0s  0/1 shared iters
+
+running (0h00m47.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m47.0s/1h0m0s  0/1 shared iters
+
+running (0h00m48.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m48.0s/1h0m0s  0/1 shared iters
+
+running (0h00m49.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m49.0s/1h0m0s  0/1 shared iters
+
+running (0h00m50.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m50.0s/1h0m0s  0/1 shared iters
+
+running (0h00m51.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m51.0s/1h0m0s  0/1 shared iters
+
+running (0h00m52.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m52.0s/1h0m0s  0/1 shared iters
+
+running (0h00m53.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m53.0s/1h0m0s  0/1 shared iters
+
+running (0h00m54.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m54.0s/1h0m0s  0/1 shared iters
+
+running (0h00m55.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m55.0s/1h0m0s  0/1 shared iters
+
+running (0h00m56.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m56.0s/1h0m0s  0/1 shared iters
+
+running (0h00m57.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m57.0s/1h0m0s  0/1 shared iters
+
+running (0h00m58.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m58.0s/1h0m0s  0/1 shared iters
+
+running (0h00m59.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m59.0s/1h0m0s  0/1 shared iters
+
+running (0h01m00.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m00.0s/1h0m0s  0/1 shared iters
+
+running (0h01m01.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m01.0s/1h0m0s  0/1 shared iters
+
+running (0h01m02.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m02.0s/1h0m0s  0/1 shared iters
+
+running (0h01m03.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m03.0s/1h0m0s  0/1 shared iters
+
+running (0h01m04.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m04.0s/1h0m0s  0/1 shared iters
+
+running (0h01m05.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m05.0s/1h0m0s  0/1 shared iters
+
+running (0h01m06.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m06.0s/1h0m0s  0/1 shared iters
+
+running (0h01m07.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m07.0s/1h0m0s  0/1 shared iters
+
+running (0h01m08.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m08.0s/1h0m0s  0/1 shared iters
+
+running (0h01m09.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m09.0s/1h0m0s  0/1 shared iters
+
+running (0h01m10.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m10.0s/1h0m0s  0/1 shared iters
+
+running (0h01m11.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m11.0s/1h0m0s  0/1 shared iters
+
+running (0h01m12.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m12.0s/1h0m0s  0/1 shared iters
+
+running (0h01m13.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m13.0s/1h0m0s  0/1 shared iters
+
+running (0h01m14.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m14.0s/1h0m0s  0/1 shared iters
+
+running (0h01m15.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m15.0s/1h0m0s  0/1 shared iters
+
+running (0h01m16.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m16.0s/1h0m0s  0/1 shared iters
+
+running (0h01m17.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m17.0s/1h0m0s  0/1 shared iters
+
+running (0h01m18.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m18.0s/1h0m0s  0/1 shared iters
+
+running (0h01m19.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m19.0s/1h0m0s  0/1 shared iters
+
+running (0h01m20.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m20.0s/1h0m0s  0/1 shared iters
+
+running (0h01m21.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m21.0s/1h0m0s  0/1 shared iters
+
+running (0h01m22.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m22.0s/1h0m0s  0/1 shared iters
+
+running (0h01m23.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m23.0s/1h0m0s  0/1 shared iters
+
+running (0h01m24.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m24.0s/1h0m0s  0/1 shared iters
+
+running (0h01m25.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m25.0s/1h0m0s  0/1 shared iters
+
+running (0h01m26.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m26.0s/1h0m0s  0/1 shared iters
+
+running (0h01m27.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m27.0s/1h0m0s  0/1 shared iters
+
+running (0h01m28.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m28.0s/1h0m0s  0/1 shared iters
+
+running (0h01m29.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m29.0s/1h0m0s  0/1 shared iters
+
+running (0h01m30.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m30.0s/1h0m0s  0/1 shared iters
+
+running (0h01m31.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m31.0s/1h0m0s  0/1 shared iters
+
+running (0h01m32.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m32.0s/1h0m0s  0/1 shared iters
+
+running (0h01m33.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m33.0s/1h0m0s  0/1 shared iters
+
+running (0h01m34.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m34.0s/1h0m0s  0/1 shared iters
+
+running (0h01m35.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m35.0s/1h0m0s  0/1 shared iters
+
+running (0h01m36.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m36.0s/1h0m0s  0/1 shared iters
+
+running (0h01m37.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m37.0s/1h0m0s  0/1 shared iters
+
+running (0h01m38.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m38.0s/1h0m0s  0/1 shared iters
+
+running (0h01m39.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m39.0s/1h0m0s  0/1 shared iters
+
+running (0h01m40.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m40.0s/1h0m0s  0/1 shared iters
+
+running (0h01m41.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m41.0s/1h0m0s  0/1 shared iters
+
+running (0h01m42.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m42.0s/1h0m0s  0/1 shared iters
+
+running (0h01m43.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m43.0s/1h0m0s  0/1 shared iters
+
+running (0h01m44.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m44.0s/1h0m0s  0/1 shared iters
+
+running (0h01m45.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m45.0s/1h0m0s  0/1 shared iters
+
+running (0h01m46.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m46.0s/1h0m0s  0/1 shared iters
+
+running (0h01m47.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m47.0s/1h0m0s  0/1 shared iters
+
+running (0h01m48.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m48.0s/1h0m0s  0/1 shared iters
+
+running (0h01m49.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m49.0s/1h0m0s  0/1 shared iters
+
+running (0h01m50.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m50.0s/1h0m0s  0/1 shared iters
+
+running (0h01m51.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m51.0s/1h0m0s  0/1 shared iters
+
+running (0h01m52.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m52.0s/1h0m0s  0/1 shared iters
+
+running (0h01m53.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m53.0s/1h0m0s  0/1 shared iters
+
+running (0h01m54.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m54.0s/1h0m0s  0/1 shared iters
+
+running (0h01m55.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m55.0s/1h0m0s  0/1 shared iters
+
+running (0h01m56.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m56.0s/1h0m0s  0/1 shared iters
+
+running (0h01m57.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m57.0s/1h0m0s  0/1 shared iters
+
+running (0h01m58.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m58.0s/1h0m0s  0/1 shared iters
+
+running (0h01m59.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h01m59.0s/1h0m0s  0/1 shared iters
+
+running (0h02m00.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m00.0s/1h0m0s  0/1 shared iters
+
+running (0h02m01.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m01.0s/1h0m0s  0/1 shared iters
+
+running (0h02m02.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m02.0s/1h0m0s  0/1 shared iters
+
+running (0h02m03.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m03.0s/1h0m0s  0/1 shared iters
+
+running (0h02m04.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m04.0s/1h0m0s  0/1 shared iters
+
+running (0h02m05.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m05.0s/1h0m0s  0/1 shared iters
+
+running (0h02m06.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m06.0s/1h0m0s  0/1 shared iters
+
+running (0h02m07.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m07.0s/1h0m0s  0/1 shared iters
+
+running (0h02m08.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m08.0s/1h0m0s  0/1 shared iters
+
+running (0h02m09.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m09.0s/1h0m0s  0/1 shared iters
+
+running (0h02m10.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m10.0s/1h0m0s  0/1 shared iters
+
+running (0h02m11.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m11.0s/1h0m0s  0/1 shared iters
+
+running (0h02m12.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m12.0s/1h0m0s  0/1 shared iters
+
+running (0h02m13.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m13.0s/1h0m0s  0/1 shared iters
+
+running (0h02m14.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m14.0s/1h0m0s  0/1 shared iters
+
+running (0h02m15.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m15.0s/1h0m0s  0/1 shared iters
+
+running (0h02m16.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m16.0s/1h0m0s  0/1 shared iters
+
+running (0h02m17.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m17.0s/1h0m0s  0/1 shared iters
+
+running (0h02m18.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m18.0s/1h0m0s  0/1 shared iters
+
+running (0h02m19.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m19.0s/1h0m0s  0/1 shared iters
+
+running (0h02m20.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m20.0s/1h0m0s  0/1 shared iters
+
+running (0h02m21.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m21.0s/1h0m0s  0/1 shared iters
+
+running (0h02m22.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m22.0s/1h0m0s  0/1 shared iters
+
+running (0h02m23.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m23.0s/1h0m0s  0/1 shared iters
+
+running (0h02m24.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m24.0s/1h0m0s  0/1 shared iters
+
+running (0h02m25.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m25.0s/1h0m0s  0/1 shared iters
+
+running (0h02m26.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m26.0s/1h0m0s  0/1 shared iters
+
+running (0h02m27.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m27.0s/1h0m0s  0/1 shared iters
+
+running (0h02m28.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m28.0s/1h0m0s  0/1 shared iters
+
+running (0h02m29.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m29.0s/1h0m0s  0/1 shared iters
+
+running (0h02m30.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m30.0s/1h0m0s  0/1 shared iters
+
+running (0h02m31.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m31.0s/1h0m0s  0/1 shared iters
+
+running (0h02m32.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m32.0s/1h0m0s  0/1 shared iters
+
+running (0h02m33.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m33.0s/1h0m0s  0/1 shared iters
+
+running (0h02m34.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m34.0s/1h0m0s  0/1 shared iters
+
+running (0h02m35.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m35.0s/1h0m0s  0/1 shared iters
+
+running (0h02m36.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m36.0s/1h0m0s  0/1 shared iters
+
+running (0h02m37.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m37.0s/1h0m0s  0/1 shared iters
+
+running (0h02m38.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m38.0s/1h0m0s  0/1 shared iters
+
+running (0h02m39.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m39.0s/1h0m0s  0/1 shared iters
+
+running (0h02m40.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m40.0s/1h0m0s  0/1 shared iters
+
+running (0h02m41.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m41.0s/1h0m0s  0/1 shared iters
+
+running (0h02m42.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m42.0s/1h0m0s  0/1 shared iters
+
+running (0h02m43.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m43.0s/1h0m0s  0/1 shared iters
+
+running (0h02m44.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m44.0s/1h0m0s  0/1 shared iters
+
+running (0h02m45.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m45.0s/1h0m0s  0/1 shared iters
+
+running (0h02m46.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m46.0s/1h0m0s  0/1 shared iters
+
+running (0h02m47.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m47.0s/1h0m0s  0/1 shared iters
+
+running (0h02m48.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m48.0s/1h0m0s  0/1 shared iters
+
+running (0h02m49.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m49.0s/1h0m0s  0/1 shared iters
+
+running (0h02m50.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m50.0s/1h0m0s  0/1 shared iters
+
+running (0h02m51.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m51.0s/1h0m0s  0/1 shared iters
+
+running (0h02m52.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m52.0s/1h0m0s  0/1 shared iters
+
+running (0h02m53.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m53.0s/1h0m0s  0/1 shared iters
+
+running (0h02m54.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m54.0s/1h0m0s  0/1 shared iters
+
+running (0h02m55.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m55.0s/1h0m0s  0/1 shared iters
+
+running (0h02m56.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m56.0s/1h0m0s  0/1 shared iters
+
+running (0h02m57.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m57.0s/1h0m0s  0/1 shared iters
+
+running (0h02m58.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m58.0s/1h0m0s  0/1 shared iters
+
+running (0h02m59.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h02m59.0s/1h0m0s  0/1 shared iters
+
+running (0h03m00.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m00.0s/1h0m0s  0/1 shared iters
+
+running (0h03m01.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m01.0s/1h0m0s  0/1 shared iters
+
+running (0h03m02.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m02.0s/1h0m0s  0/1 shared iters
+
+running (0h03m03.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m03.0s/1h0m0s  0/1 shared iters
+
+running (0h03m04.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m04.0s/1h0m0s  0/1 shared iters
+
+running (0h03m05.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m05.0s/1h0m0s  0/1 shared iters
+
+running (0h03m06.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m06.0s/1h0m0s  0/1 shared iters
+
+running (0h03m07.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m07.0s/1h0m0s  0/1 shared iters
+
+running (0h03m08.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m08.0s/1h0m0s  0/1 shared iters
+
+running (0h03m09.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m09.0s/1h0m0s  0/1 shared iters
+
+running (0h03m10.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m10.0s/1h0m0s  0/1 shared iters
+
+running (0h03m11.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m11.0s/1h0m0s  0/1 shared iters
+
+running (0h03m12.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m12.0s/1h0m0s  0/1 shared iters
+
+running (0h03m13.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m13.0s/1h0m0s  0/1 shared iters
+
+running (0h03m14.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m14.0s/1h0m0s  0/1 shared iters
+
+running (0h03m15.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m15.0s/1h0m0s  0/1 shared iters
+
+running (0h03m16.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m16.0s/1h0m0s  0/1 shared iters
+
+running (0h03m17.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m17.0s/1h0m0s  0/1 shared iters
+
+running (0h03m18.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m18.0s/1h0m0s  0/1 shared iters
+
+running (0h03m19.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m19.0s/1h0m0s  0/1 shared iters
+
+running (0h03m20.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m20.0s/1h0m0s  0/1 shared iters
+
+running (0h03m21.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m21.0s/1h0m0s  0/1 shared iters
+
+running (0h03m22.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m22.0s/1h0m0s  0/1 shared iters
+
+running (0h03m23.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m23.0s/1h0m0s  0/1 shared iters
+
+running (0h03m24.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m24.0s/1h0m0s  0/1 shared iters
+
+running (0h03m25.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m25.0s/1h0m0s  0/1 shared iters
+
+running (0h03m26.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m26.0s/1h0m0s  0/1 shared iters
+
+running (0h03m27.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m27.0s/1h0m0s  0/1 shared iters
+
+running (0h03m28.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m28.0s/1h0m0s  0/1 shared iters
+
+running (0h03m29.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m29.0s/1h0m0s  0/1 shared iters
+
+running (0h03m30.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m30.0s/1h0m0s  0/1 shared iters
+
+running (0h03m31.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m31.0s/1h0m0s  0/1 shared iters
+
+running (0h03m32.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m32.0s/1h0m0s  0/1 shared iters
+
+running (0h03m33.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m33.0s/1h0m0s  0/1 shared iters
+
+running (0h03m34.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m34.0s/1h0m0s  0/1 shared iters
+
+running (0h03m35.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m35.0s/1h0m0s  0/1 shared iters
+
+running (0h03m36.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m36.0s/1h0m0s  0/1 shared iters
+
+running (0h03m37.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m37.0s/1h0m0s  0/1 shared iters
+
+running (0h03m38.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m38.0s/1h0m0s  0/1 shared iters
+
+running (0h03m39.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m39.0s/1h0m0s  0/1 shared iters
+
+running (0h03m40.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m40.0s/1h0m0s  0/1 shared iters
+
+running (0h03m41.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m41.0s/1h0m0s  0/1 shared iters
+
+running (0h03m42.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m42.0s/1h0m0s  0/1 shared iters
+
+running (0h03m43.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m43.0s/1h0m0s  0/1 shared iters
+
+running (0h03m44.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m44.0s/1h0m0s  0/1 shared iters
+
+running (0h03m45.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m45.0s/1h0m0s  0/1 shared iters
+
+running (0h03m46.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m46.0s/1h0m0s  0/1 shared iters
+
+running (0h03m47.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m47.0s/1h0m0s  0/1 shared iters
+
+running (0h03m48.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m48.0s/1h0m0s  0/1 shared iters
+
+running (0h03m49.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m49.0s/1h0m0s  0/1 shared iters
+
+running (0h03m50.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m50.0s/1h0m0s  0/1 shared iters
+
+running (0h03m51.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m51.0s/1h0m0s  0/1 shared iters
+
+running (0h03m52.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m52.0s/1h0m0s  0/1 shared iters
+
+running (0h03m53.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m53.0s/1h0m0s  0/1 shared iters
+
+running (0h03m54.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m54.0s/1h0m0s  0/1 shared iters
+
+running (0h03m55.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m55.0s/1h0m0s  0/1 shared iters
+
+running (0h03m56.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m56.0s/1h0m0s  0/1 shared iters
+
+running (0h03m57.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m57.0s/1h0m0s  0/1 shared iters
+
+running (0h03m58.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m58.0s/1h0m0s  0/1 shared iters
+
+running (0h03m59.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h03m59.0s/1h0m0s  0/1 shared iters
+
+running (0h04m00.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m00.0s/1h0m0s  0/1 shared iters
+
+running (0h04m01.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m01.0s/1h0m0s  0/1 shared iters
+
+running (0h04m02.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m02.0s/1h0m0s  0/1 shared iters
+
+running (0h04m03.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m03.0s/1h0m0s  0/1 shared iters
+
+running (0h04m04.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m04.0s/1h0m0s  0/1 shared iters
+
+running (0h04m05.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m05.0s/1h0m0s  0/1 shared iters
+
+running (0h04m06.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m06.0s/1h0m0s  0/1 shared iters
+
+running (0h04m07.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m07.0s/1h0m0s  0/1 shared iters
+
+running (0h04m08.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m08.0s/1h0m0s  0/1 shared iters
+
+running (0h04m09.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m09.0s/1h0m0s  0/1 shared iters
+
+running (0h04m10.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m10.0s/1h0m0s  0/1 shared iters
+
+running (0h04m11.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m11.0s/1h0m0s  0/1 shared iters
+
+running (0h04m12.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m12.0s/1h0m0s  0/1 shared iters
+
+running (0h04m13.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m13.0s/1h0m0s  0/1 shared iters
+
+running (0h04m14.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m14.0s/1h0m0s  0/1 shared iters
+
+running (0h04m15.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m15.0s/1h0m0s  0/1 shared iters
+
+running (0h04m16.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m16.0s/1h0m0s  0/1 shared iters
+
+running (0h04m17.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m17.0s/1h0m0s  0/1 shared iters
+
+running (0h04m18.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m18.0s/1h0m0s  0/1 shared iters
+
+running (0h04m19.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m19.0s/1h0m0s  0/1 shared iters
+
+running (0h04m20.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m20.0s/1h0m0s  0/1 shared iters
+
+running (0h04m21.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m21.0s/1h0m0s  0/1 shared iters
+
+running (0h04m22.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m22.0s/1h0m0s  0/1 shared iters
+
+running (0h04m23.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m23.0s/1h0m0s  0/1 shared iters
+
+running (0h04m24.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m24.0s/1h0m0s  0/1 shared iters
+
+running (0h04m25.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m25.0s/1h0m0s  0/1 shared iters
+
+running (0h04m26.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m26.0s/1h0m0s  0/1 shared iters
+
+running (0h04m27.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m27.0s/1h0m0s  0/1 shared iters
+
+running (0h04m28.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m28.0s/1h0m0s  0/1 shared iters
+
+running (0h04m29.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m29.0s/1h0m0s  0/1 shared iters
+
+running (0h04m30.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m30.0s/1h0m0s  0/1 shared iters
+
+running (0h04m31.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m31.0s/1h0m0s  0/1 shared iters
+
+running (0h04m32.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m32.0s/1h0m0s  0/1 shared iters
+
+running (0h04m33.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m33.0s/1h0m0s  0/1 shared iters
+
+running (0h04m34.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m34.0s/1h0m0s  0/1 shared iters
+
+running (0h04m35.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m35.0s/1h0m0s  0/1 shared iters
+
+running (0h04m36.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m36.0s/1h0m0s  0/1 shared iters
+
+running (0h04m37.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m37.0s/1h0m0s  0/1 shared iters
+
+running (0h04m38.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m38.0s/1h0m0s  0/1 shared iters
+
+running (0h04m39.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m39.0s/1h0m0s  0/1 shared iters
+
+running (0h04m40.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m40.0s/1h0m0s  0/1 shared iters
+
+running (0h04m41.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m41.0s/1h0m0s  0/1 shared iters
+
+running (0h04m42.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m42.0s/1h0m0s  0/1 shared iters
+
+running (0h04m43.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m43.0s/1h0m0s  0/1 shared iters
+
+running (0h04m44.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m44.0s/1h0m0s  0/1 shared iters
+
+running (0h04m45.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m45.0s/1h0m0s  0/1 shared iters
+
+running (0h04m46.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m46.0s/1h0m0s  0/1 shared iters
+
+running (0h04m47.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m47.0s/1h0m0s  0/1 shared iters
+
+running (0h04m48.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m48.0s/1h0m0s  0/1 shared iters
+
+running (0h04m49.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m49.0s/1h0m0s  0/1 shared iters
+
+running (0h04m50.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m50.0s/1h0m0s  0/1 shared iters
+
+running (0h04m51.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m51.0s/1h0m0s  0/1 shared iters
+
+running (0h04m52.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m52.0s/1h0m0s  0/1 shared iters
+
+running (0h04m53.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m53.0s/1h0m0s  0/1 shared iters
+
+running (0h04m54.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m54.0s/1h0m0s  0/1 shared iters
+
+running (0h04m55.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m55.0s/1h0m0s  0/1 shared iters
+
+running (0h04m56.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m56.0s/1h0m0s  0/1 shared iters
+
+running (0h04m57.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m57.0s/1h0m0s  0/1 shared iters
+
+running (0h04m58.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m58.0s/1h0m0s  0/1 shared iters
+
+running (0h04m59.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h04m59.0s/1h0m0s  0/1 shared iters
+
+running (0h05m00.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m00.0s/1h0m0s  0/1 shared iters
+
+running (0h05m01.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m01.0s/1h0m0s  0/1 shared iters
+
+running (0h05m02.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m02.0s/1h0m0s  0/1 shared iters
+
+running (0h05m03.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m03.0s/1h0m0s  0/1 shared iters
+
+running (0h05m04.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m04.0s/1h0m0s  0/1 shared iters
+
+running (0h05m05.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m05.0s/1h0m0s  0/1 shared iters
+
+running (0h05m06.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m06.0s/1h0m0s  0/1 shared iters
+
+running (0h05m07.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m07.0s/1h0m0s  0/1 shared iters
+
+running (0h05m08.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m08.0s/1h0m0s  0/1 shared iters
+
+running (0h05m09.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m09.0s/1h0m0s  0/1 shared iters
+
+running (0h05m10.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m10.0s/1h0m0s  0/1 shared iters
+
+running (0h05m11.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m11.0s/1h0m0s  0/1 shared iters
+
+running (0h05m12.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m12.0s/1h0m0s  0/1 shared iters
+
+running (0h05m13.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m13.0s/1h0m0s  0/1 shared iters
+
+running (0h05m14.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m14.0s/1h0m0s  0/1 shared iters
+
+running (0h05m15.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m15.0s/1h0m0s  0/1 shared iters
+
+running (0h05m16.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m16.0s/1h0m0s  0/1 shared iters
+
+running (0h05m17.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m17.0s/1h0m0s  0/1 shared iters
+
+running (0h05m18.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m18.0s/1h0m0s  0/1 shared iters
+
+running (0h05m19.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m19.0s/1h0m0s  0/1 shared iters
+
+running (0h05m20.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m20.0s/1h0m0s  0/1 shared iters
+
+running (0h05m21.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m21.0s/1h0m0s  0/1 shared iters
+
+running (0h05m22.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m22.0s/1h0m0s  0/1 shared iters
+
+running (0h05m23.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m23.0s/1h0m0s  0/1 shared iters
+
+running (0h05m24.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m24.0s/1h0m0s  0/1 shared iters
+
+running (0h05m25.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m25.0s/1h0m0s  0/1 shared iters
+
+running (0h05m26.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m26.0s/1h0m0s  0/1 shared iters
+
+running (0h05m27.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m27.0s/1h0m0s  0/1 shared iters
+
+running (0h05m28.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m28.0s/1h0m0s  0/1 shared iters
+
+running (0h05m29.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m29.0s/1h0m0s  0/1 shared iters
+
+running (0h05m30.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m30.0s/1h0m0s  0/1 shared iters
+
+running (0h05m31.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m31.0s/1h0m0s  0/1 shared iters
+
+running (0h05m32.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m32.0s/1h0m0s  0/1 shared iters
+
+running (0h05m33.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m33.0s/1h0m0s  0/1 shared iters
+
+running (0h05m34.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m34.0s/1h0m0s  0/1 shared iters
+
+running (0h05m35.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m35.0s/1h0m0s  0/1 shared iters
+
+running (0h05m36.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m36.0s/1h0m0s  0/1 shared iters
+
+running (0h05m37.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m37.0s/1h0m0s  0/1 shared iters
+
+running (0h05m38.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m38.0s/1h0m0s  0/1 shared iters
+
+running (0h05m39.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m39.0s/1h0m0s  0/1 shared iters
+
+running (0h05m40.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m40.0s/1h0m0s  0/1 shared iters
+
+running (0h05m41.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m41.0s/1h0m0s  0/1 shared iters
+
+running (0h05m42.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m42.0s/1h0m0s  0/1 shared iters
+
+running (0h05m43.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m43.0s/1h0m0s  0/1 shared iters
+
+running (0h05m44.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m44.0s/1h0m0s  0/1 shared iters
+
+running (0h05m45.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m45.0s/1h0m0s  0/1 shared iters
+
+running (0h05m46.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m46.0s/1h0m0s  0/1 shared iters
+
+running (0h05m47.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m47.0s/1h0m0s  0/1 shared iters
+
+running (0h05m48.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m48.0s/1h0m0s  0/1 shared iters
+
+running (0h05m49.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m49.0s/1h0m0s  0/1 shared iters
+
+running (0h05m50.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m50.0s/1h0m0s  0/1 shared iters
+
+running (0h05m51.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m51.0s/1h0m0s  0/1 shared iters
+
+running (0h05m52.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m52.0s/1h0m0s  0/1 shared iters
+
+running (0h05m53.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m53.0s/1h0m0s  0/1 shared iters
+
+running (0h05m54.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m54.0s/1h0m0s  0/1 shared iters
+
+running (0h05m55.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m55.0s/1h0m0s  0/1 shared iters
+
+running (0h05m56.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m56.0s/1h0m0s  0/1 shared iters
+
+running (0h05m57.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m57.0s/1h0m0s  0/1 shared iters
+
+running (0h05m58.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m58.0s/1h0m0s  0/1 shared iters
+
+running (0h05m59.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h05m59.0s/1h0m0s  0/1 shared iters
+
+running (0h06m00.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m00.0s/1h0m0s  0/1 shared iters
+
+running (0h06m01.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m01.0s/1h0m0s  0/1 shared iters
+
+running (0h06m02.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m02.0s/1h0m0s  0/1 shared iters
+
+running (0h06m03.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m03.0s/1h0m0s  0/1 shared iters
+
+running (0h06m04.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m04.0s/1h0m0s  0/1 shared iters
+
+running (0h06m05.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m05.0s/1h0m0s  0/1 shared iters
+
+running (0h06m06.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m06.0s/1h0m0s  0/1 shared iters
+
+running (0h06m07.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m07.0s/1h0m0s  0/1 shared iters
+
+running (0h06m08.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m08.0s/1h0m0s  0/1 shared iters
+
+running (0h06m09.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m09.0s/1h0m0s  0/1 shared iters
+
+running (0h06m10.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m10.0s/1h0m0s  0/1 shared iters
+
+running (0h06m11.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m11.0s/1h0m0s  0/1 shared iters
+
+running (0h06m12.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m12.0s/1h0m0s  0/1 shared iters
+
+running (0h06m13.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m13.0s/1h0m0s  0/1 shared iters
+
+running (0h06m14.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m14.0s/1h0m0s  0/1 shared iters
+
+running (0h06m15.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m15.0s/1h0m0s  0/1 shared iters
+
+running (0h06m16.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m16.0s/1h0m0s  0/1 shared iters
+
+running (0h06m17.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m17.0s/1h0m0s  0/1 shared iters
+
+running (0h06m18.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m18.0s/1h0m0s  0/1 shared iters
+
+running (0h06m19.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m19.0s/1h0m0s  0/1 shared iters
+
+running (0h06m20.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m20.0s/1h0m0s  0/1 shared iters
+
+running (0h06m21.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m21.0s/1h0m0s  0/1 shared iters
+
+running (0h06m22.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m22.0s/1h0m0s  0/1 shared iters
+
+running (0h06m23.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m23.0s/1h0m0s  0/1 shared iters
+
+running (0h06m24.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m24.0s/1h0m0s  0/1 shared iters
+
+running (0h06m25.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m25.0s/1h0m0s  0/1 shared iters
+
+running (0h06m26.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m26.0s/1h0m0s  0/1 shared iters
+
+running (0h06m27.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m27.0s/1h0m0s  0/1 shared iters
+
+running (0h06m28.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m28.0s/1h0m0s  0/1 shared iters
+
+running (0h06m29.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m29.0s/1h0m0s  0/1 shared iters
+
+running (0h06m30.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m30.0s/1h0m0s  0/1 shared iters
+
+running (0h06m31.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m31.0s/1h0m0s  0/1 shared iters
+
+running (0h06m32.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m32.0s/1h0m0s  0/1 shared iters
+
+running (0h06m33.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m33.0s/1h0m0s  0/1 shared iters
+
+running (0h06m34.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m34.0s/1h0m0s  0/1 shared iters
+
+running (0h06m35.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m35.0s/1h0m0s  0/1 shared iters
+
+running (0h06m36.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m36.0s/1h0m0s  0/1 shared iters
+
+running (0h06m37.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m37.0s/1h0m0s  0/1 shared iters
+
+running (0h06m38.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m38.0s/1h0m0s  0/1 shared iters
+
+running (0h06m39.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m39.0s/1h0m0s  0/1 shared iters
+
+running (0h06m40.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m40.0s/1h0m0s  0/1 shared iters
+
+running (0h06m41.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m41.0s/1h0m0s  0/1 shared iters
+
+running (0h06m42.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m42.0s/1h0m0s  0/1 shared iters
+
+running (0h06m43.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m43.0s/1h0m0s  0/1 shared iters
+
+running (0h06m44.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m44.0s/1h0m0s  0/1 shared iters
+
+running (0h06m45.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m45.0s/1h0m0s  0/1 shared iters
+
+running (0h06m46.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m46.0s/1h0m0s  0/1 shared iters
+
+running (0h06m47.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m47.0s/1h0m0s  0/1 shared iters
+
+running (0h06m48.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m48.0s/1h0m0s  0/1 shared iters
+
+running (0h06m49.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m49.0s/1h0m0s  0/1 shared iters
+
+running (0h06m50.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m50.0s/1h0m0s  0/1 shared iters
+
+running (0h06m51.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m51.0s/1h0m0s  0/1 shared iters
+
+running (0h06m52.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m52.0s/1h0m0s  0/1 shared iters
+
+running (0h06m53.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m53.0s/1h0m0s  0/1 shared iters
+
+running (0h06m54.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m54.0s/1h0m0s  0/1 shared iters
+
+running (0h06m55.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m55.0s/1h0m0s  0/1 shared iters
+
+running (0h06m56.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m56.0s/1h0m0s  0/1 shared iters
+
+running (0h06m57.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m57.0s/1h0m0s  0/1 shared iters
+
+running (0h06m58.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m58.0s/1h0m0s  0/1 shared iters
+
+running (0h06m59.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h06m59.0s/1h0m0s  0/1 shared iters
+
+running (0h07m00.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m00.0s/1h0m0s  0/1 shared iters
+
+running (0h07m01.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m01.0s/1h0m0s  0/1 shared iters
+
+running (0h07m02.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m02.0s/1h0m0s  0/1 shared iters
+
+running (0h07m03.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m03.0s/1h0m0s  0/1 shared iters
+
+running (0h07m04.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m04.0s/1h0m0s  0/1 shared iters
+
+running (0h07m05.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m05.0s/1h0m0s  0/1 shared iters
+
+running (0h07m06.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m06.0s/1h0m0s  0/1 shared iters
+
+running (0h07m07.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m07.0s/1h0m0s  0/1 shared iters
+
+running (0h07m08.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m08.0s/1h0m0s  0/1 shared iters
+
+running (0h07m09.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m09.0s/1h0m0s  0/1 shared iters
+
+running (0h07m10.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m10.0s/1h0m0s  0/1 shared iters
+
+running (0h07m11.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m11.0s/1h0m0s  0/1 shared iters
+
+running (0h07m12.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m12.0s/1h0m0s  0/1 shared iters
+
+running (0h07m13.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m13.0s/1h0m0s  0/1 shared iters
+
+running (0h07m14.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m14.0s/1h0m0s  0/1 shared iters
+
+running (0h07m15.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m15.0s/1h0m0s  0/1 shared iters
+
+running (0h07m16.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m16.0s/1h0m0s  0/1 shared iters
+
+running (0h07m17.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m17.0s/1h0m0s  0/1 shared iters
+
+running (0h07m18.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m18.0s/1h0m0s  0/1 shared iters
+
+running (0h07m19.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m19.0s/1h0m0s  0/1 shared iters
+
+running (0h07m20.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m20.0s/1h0m0s  0/1 shared iters
+
+running (0h07m21.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m21.0s/1h0m0s  0/1 shared iters
+
+running (0h07m22.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m22.0s/1h0m0s  0/1 shared iters
+
+running (0h07m23.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m23.0s/1h0m0s  0/1 shared iters
+
+running (0h07m24.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m24.0s/1h0m0s  0/1 shared iters
+
+running (0h07m25.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m25.0s/1h0m0s  0/1 shared iters
+
+running (0h07m26.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m26.0s/1h0m0s  0/1 shared iters
+
+running (0h07m27.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m27.0s/1h0m0s  0/1 shared iters
+
+running (0h07m28.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m28.0s/1h0m0s  0/1 shared iters
+
+running (0h07m29.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m29.0s/1h0m0s  0/1 shared iters
+
+running (0h07m30.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m30.0s/1h0m0s  0/1 shared iters
+
+running (0h07m31.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m31.0s/1h0m0s  0/1 shared iters
+
+running (0h07m32.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m32.0s/1h0m0s  0/1 shared iters
+
+running (0h07m33.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m33.0s/1h0m0s  0/1 shared iters
+
+running (0h07m34.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m34.0s/1h0m0s  0/1 shared iters
+
+running (0h07m35.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m35.0s/1h0m0s  0/1 shared iters
+
+running (0h07m36.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m36.0s/1h0m0s  0/1 shared iters
+
+running (0h07m37.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m37.0s/1h0m0s  0/1 shared iters
+
+running (0h07m38.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m38.0s/1h0m0s  0/1 shared iters
+
+running (0h07m39.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m39.0s/1h0m0s  0/1 shared iters
+
+running (0h07m40.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m40.0s/1h0m0s  0/1 shared iters
+
+running (0h07m41.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m41.0s/1h0m0s  0/1 shared iters
+
+running (0h07m42.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m42.0s/1h0m0s  0/1 shared iters
+
+running (0h07m43.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m43.0s/1h0m0s  0/1 shared iters
+
+running (0h07m44.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m44.0s/1h0m0s  0/1 shared iters
+
+running (0h07m45.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m45.0s/1h0m0s  0/1 shared iters
+
+running (0h07m46.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m46.0s/1h0m0s  0/1 shared iters
+
+running (0h07m47.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m47.0s/1h0m0s  0/1 shared iters
+
+running (0h07m48.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m48.0s/1h0m0s  0/1 shared iters
+
+running (0h07m49.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m49.0s/1h0m0s  0/1 shared iters
+
+running (0h07m50.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m50.0s/1h0m0s  0/1 shared iters
+
+running (0h07m51.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m51.0s/1h0m0s  0/1 shared iters
+
+running (0h07m52.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m52.0s/1h0m0s  0/1 shared iters
+
+running (0h07m53.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m53.0s/1h0m0s  0/1 shared iters
+
+running (0h07m54.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m54.0s/1h0m0s  0/1 shared iters
+
+running (0h07m55.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m55.0s/1h0m0s  0/1 shared iters
+
+running (0h07m56.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m56.0s/1h0m0s  0/1 shared iters
+
+running (0h07m57.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m57.0s/1h0m0s  0/1 shared iters
+
+running (0h07m58.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m58.0s/1h0m0s  0/1 shared iters
+
+running (0h07m59.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h07m59.0s/1h0m0s  0/1 shared iters
+
+running (0h08m00.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m00.0s/1h0m0s  0/1 shared iters
+
+running (0h08m01.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m01.0s/1h0m0s  0/1 shared iters
+
+running (0h08m02.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m02.0s/1h0m0s  0/1 shared iters
+
+running (0h08m03.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m03.0s/1h0m0s  0/1 shared iters
+
+running (0h08m04.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m04.0s/1h0m0s  0/1 shared iters
+
+running (0h08m05.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m05.0s/1h0m0s  0/1 shared iters
+
+running (0h08m06.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m06.0s/1h0m0s  0/1 shared iters
+
+running (0h08m07.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m07.0s/1h0m0s  0/1 shared iters
+
+running (0h08m08.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m08.0s/1h0m0s  0/1 shared iters
+
+running (0h08m09.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m09.0s/1h0m0s  0/1 shared iters
+
+running (0h08m10.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m10.0s/1h0m0s  0/1 shared iters
+
+running (0h08m11.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m11.0s/1h0m0s  0/1 shared iters
+
+running (0h08m12.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m12.0s/1h0m0s  0/1 shared iters
+
+running (0h08m13.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m13.0s/1h0m0s  0/1 shared iters
+
+running (0h08m14.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m14.0s/1h0m0s  0/1 shared iters
+
+running (0h08m15.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m15.0s/1h0m0s  0/1 shared iters
+
+running (0h08m16.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m16.0s/1h0m0s  0/1 shared iters
+
+running (0h08m17.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m17.0s/1h0m0s  0/1 shared iters
+
+running (0h08m18.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m18.0s/1h0m0s  0/1 shared iters
+
+running (0h08m19.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m19.0s/1h0m0s  0/1 shared iters
+
+running (0h08m20.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m20.0s/1h0m0s  0/1 shared iters
+
+running (0h08m21.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m21.0s/1h0m0s  0/1 shared iters
+
+running (0h08m22.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m22.0s/1h0m0s  0/1 shared iters
+
+running (0h08m23.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m23.0s/1h0m0s  0/1 shared iters
+
+running (0h08m24.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m24.0s/1h0m0s  0/1 shared iters
+
+running (0h08m25.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m25.0s/1h0m0s  0/1 shared iters
+
+running (0h08m26.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m26.0s/1h0m0s  0/1 shared iters
+
+running (0h08m27.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m27.0s/1h0m0s  0/1 shared iters
+
+running (0h08m28.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m28.0s/1h0m0s  0/1 shared iters
+
+running (0h08m29.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m29.0s/1h0m0s  0/1 shared iters
+
+running (0h08m30.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m30.0s/1h0m0s  0/1 shared iters
+
+running (0h08m31.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m31.0s/1h0m0s  0/1 shared iters
+
+running (0h08m32.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m32.0s/1h0m0s  0/1 shared iters
+
+running (0h08m33.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m33.0s/1h0m0s  0/1 shared iters
+
+running (0h08m34.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m34.0s/1h0m0s  0/1 shared iters
+
+running (0h08m35.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m35.0s/1h0m0s  0/1 shared iters
+
+running (0h08m36.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m36.0s/1h0m0s  0/1 shared iters
+
+running (0h08m37.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m37.0s/1h0m0s  0/1 shared iters
+
+running (0h08m38.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m38.0s/1h0m0s  0/1 shared iters
+
+running (0h08m39.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m39.0s/1h0m0s  0/1 shared iters
+
+running (0h08m40.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m40.0s/1h0m0s  0/1 shared iters
+
+running (0h08m41.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m41.0s/1h0m0s  0/1 shared iters
+
+running (0h08m42.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m42.0s/1h0m0s  0/1 shared iters
+
+running (0h08m43.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m43.0s/1h0m0s  0/1 shared iters
+
+running (0h08m44.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m44.0s/1h0m0s  0/1 shared iters
+
+running (0h08m45.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m45.0s/1h0m0s  0/1 shared iters
+
+running (0h08m46.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m46.0s/1h0m0s  0/1 shared iters
+
+running (0h08m47.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m47.0s/1h0m0s  0/1 shared iters
+
+running (0h08m48.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m48.0s/1h0m0s  0/1 shared iters
+
+running (0h08m49.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m49.0s/1h0m0s  0/1 shared iters
+
+running (0h08m50.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m50.0s/1h0m0s  0/1 shared iters
+
+running (0h08m51.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m51.0s/1h0m0s  0/1 shared iters
+
+running (0h08m52.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m52.0s/1h0m0s  0/1 shared iters
+
+running (0h08m53.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m53.0s/1h0m0s  0/1 shared iters
+
+running (0h08m54.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m54.0s/1h0m0s  0/1 shared iters
+
+running (0h08m55.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m55.0s/1h0m0s  0/1 shared iters
+
+running (0h08m56.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m56.0s/1h0m0s  0/1 shared iters
+
+running (0h08m57.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m57.0s/1h0m0s  0/1 shared iters
+
+running (0h08m58.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m58.0s/1h0m0s  0/1 shared iters
+
+running (0h08m59.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h08m59.0s/1h0m0s  0/1 shared iters
+
+running (0h09m00.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m00.0s/1h0m0s  0/1 shared iters
+
+running (0h09m01.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m01.0s/1h0m0s  0/1 shared iters
+
+running (0h09m02.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m02.0s/1h0m0s  0/1 shared iters
+
+running (0h09m03.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m03.0s/1h0m0s  0/1 shared iters
+
+running (0h09m04.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m04.0s/1h0m0s  0/1 shared iters
+
+running (0h09m05.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m05.0s/1h0m0s  0/1 shared iters
+
+running (0h09m06.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m06.0s/1h0m0s  0/1 shared iters
+
+running (0h09m07.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m07.0s/1h0m0s  0/1 shared iters
+
+running (0h09m08.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m08.0s/1h0m0s  0/1 shared iters
+
+running (0h09m09.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m09.0s/1h0m0s  0/1 shared iters
+
+running (0h09m10.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m10.0s/1h0m0s  0/1 shared iters
+
+running (0h09m11.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m11.0s/1h0m0s  0/1 shared iters
+
+running (0h09m12.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m12.0s/1h0m0s  0/1 shared iters
+
+running (0h09m13.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m13.0s/1h0m0s  0/1 shared iters
+
+running (0h09m14.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m14.0s/1h0m0s  0/1 shared iters
+
+running (0h09m15.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m15.0s/1h0m0s  0/1 shared iters
+
+running (0h09m16.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m16.0s/1h0m0s  0/1 shared iters
+
+running (0h09m17.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m17.0s/1h0m0s  0/1 shared iters
+
+running (0h09m18.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m18.0s/1h0m0s  0/1 shared iters
+
+running (0h09m19.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m19.0s/1h0m0s  0/1 shared iters
+
+running (0h09m20.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m20.0s/1h0m0s  0/1 shared iters
+
+running (0h09m21.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m21.0s/1h0m0s  0/1 shared iters
+
+running (0h09m22.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m22.0s/1h0m0s  0/1 shared iters
+
+running (0h09m23.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m23.0s/1h0m0s  0/1 shared iters
+
+running (0h09m24.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m24.0s/1h0m0s  0/1 shared iters
+
+running (0h09m25.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m25.0s/1h0m0s  0/1 shared iters
+
+running (0h09m26.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m26.0s/1h0m0s  0/1 shared iters
+
+running (0h09m27.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m27.0s/1h0m0s  0/1 shared iters
+
+running (0h09m28.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m28.0s/1h0m0s  0/1 shared iters
+
+running (0h09m29.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m29.0s/1h0m0s  0/1 shared iters
+
+running (0h09m30.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m30.0s/1h0m0s  0/1 shared iters
+
+running (0h09m31.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m31.0s/1h0m0s  0/1 shared iters
+
+running (0h09m32.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m32.0s/1h0m0s  0/1 shared iters
+
+running (0h09m33.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m33.0s/1h0m0s  0/1 shared iters
+
+running (0h09m34.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m34.0s/1h0m0s  0/1 shared iters
+
+running (0h09m35.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m35.0s/1h0m0s  0/1 shared iters
+
+running (0h09m36.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m36.0s/1h0m0s  0/1 shared iters
+
+running (0h09m37.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m37.0s/1h0m0s  0/1 shared iters
+
+running (0h09m38.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m38.0s/1h0m0s  0/1 shared iters
+
+running (0h09m39.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m39.0s/1h0m0s  0/1 shared iters
+
+running (0h09m40.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m40.0s/1h0m0s  0/1 shared iters
+
+running (0h09m41.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m41.0s/1h0m0s  0/1 shared iters
+
+running (0h09m42.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m42.0s/1h0m0s  0/1 shared iters
+
+running (0h09m43.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m43.0s/1h0m0s  0/1 shared iters
+
+running (0h09m44.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m44.0s/1h0m0s  0/1 shared iters
+
+running (0h09m45.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m45.0s/1h0m0s  0/1 shared iters
+
+running (0h09m46.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m46.0s/1h0m0s  0/1 shared iters
+
+running (0h09m47.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m47.0s/1h0m0s  0/1 shared iters
+
+running (0h09m48.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m48.0s/1h0m0s  0/1 shared iters
+
+running (0h09m49.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m49.0s/1h0m0s  0/1 shared iters
+
+running (0h09m50.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m50.0s/1h0m0s  0/1 shared iters
+
+running (0h09m51.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m51.0s/1h0m0s  0/1 shared iters
+
+running (0h09m52.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m52.0s/1h0m0s  0/1 shared iters
+
+running (0h09m53.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m53.0s/1h0m0s  0/1 shared iters
+
+running (0h09m54.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m54.0s/1h0m0s  0/1 shared iters
+
+running (0h09m55.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m55.0s/1h0m0s  0/1 shared iters
+
+running (0h09m56.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m56.0s/1h0m0s  0/1 shared iters
+
+running (0h09m57.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m57.0s/1h0m0s  0/1 shared iters
+
+running (0h09m58.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m58.0s/1h0m0s  0/1 shared iters
+
+running (0h09m59.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h09m59.0s/1h0m0s  0/1 shared iters
+
+running (0h10m00.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m00.0s/1h0m0s  0/1 shared iters
+
+running (0h10m01.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m01.0s/1h0m0s  0/1 shared iters
+
+running (0h10m02.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m02.0s/1h0m0s  0/1 shared iters
+
+running (0h10m03.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m03.0s/1h0m0s  0/1 shared iters
+
+running (0h10m04.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m04.0s/1h0m0s  0/1 shared iters
+
+running (0h10m05.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m05.0s/1h0m0s  0/1 shared iters
+
+running (0h10m06.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m06.0s/1h0m0s  0/1 shared iters
+
+running (0h10m07.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m07.0s/1h0m0s  0/1 shared iters
+
+running (0h10m08.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m08.0s/1h0m0s  0/1 shared iters
+
+running (0h10m09.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m09.0s/1h0m0s  0/1 shared iters
+
+running (0h10m10.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m10.0s/1h0m0s  0/1 shared iters
+
+running (0h10m11.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m11.0s/1h0m0s  0/1 shared iters
+
+running (0h10m12.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m12.0s/1h0m0s  0/1 shared iters
+
+running (0h10m13.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m13.0s/1h0m0s  0/1 shared iters
+
+running (0h10m14.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m14.0s/1h0m0s  0/1 shared iters
+
+running (0h10m15.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m15.0s/1h0m0s  0/1 shared iters
+
+running (0h10m16.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m16.0s/1h0m0s  0/1 shared iters
+
+running (0h10m17.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m17.0s/1h0m0s  0/1 shared iters
+
+running (0h10m18.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m18.0s/1h0m0s  0/1 shared iters
+
+running (0h10m19.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m19.0s/1h0m0s  0/1 shared iters
+
+running (0h10m20.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m20.0s/1h0m0s  0/1 shared iters
+
+running (0h10m21.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m21.0s/1h0m0s  0/1 shared iters
+
+running (0h10m22.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m22.0s/1h0m0s  0/1 shared iters
+
+running (0h10m23.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m23.0s/1h0m0s  0/1 shared iters
+
+running (0h10m24.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m24.0s/1h0m0s  0/1 shared iters
+
+running (0h10m25.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m25.0s/1h0m0s  0/1 shared iters
+
+running (0h10m26.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m26.0s/1h0m0s  0/1 shared iters
+
+running (0h10m27.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m27.0s/1h0m0s  0/1 shared iters
+
+running (0h10m28.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m28.0s/1h0m0s  0/1 shared iters
+
+running (0h10m29.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m29.0s/1h0m0s  0/1 shared iters
+
+running (0h10m30.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m30.0s/1h0m0s  0/1 shared iters
+
+running (0h10m31.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m31.0s/1h0m0s  0/1 shared iters
+
+running (0h10m32.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m32.0s/1h0m0s  0/1 shared iters
+
+running (0h10m33.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m33.0s/1h0m0s  0/1 shared iters
+
+running (0h10m34.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m34.0s/1h0m0s  0/1 shared iters
+
+running (0h10m35.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m35.0s/1h0m0s  0/1 shared iters
+
+running (0h10m36.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m36.0s/1h0m0s  0/1 shared iters
+
+running (0h10m37.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m37.0s/1h0m0s  0/1 shared iters
+
+running (0h10m38.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m38.0s/1h0m0s  0/1 shared iters
+
+running (0h10m39.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m39.0s/1h0m0s  0/1 shared iters
+
+running (0h10m40.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m40.0s/1h0m0s  0/1 shared iters
+
+running (0h10m41.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m41.0s/1h0m0s  0/1 shared iters
+
+running (0h10m42.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m42.0s/1h0m0s  0/1 shared iters
+
+running (0h10m43.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m43.0s/1h0m0s  0/1 shared iters
+
+running (0h10m44.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m44.0s/1h0m0s  0/1 shared iters
+
+running (0h10m45.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m45.0s/1h0m0s  0/1 shared iters
+
+running (0h10m46.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m46.0s/1h0m0s  0/1 shared iters
+
+running (0h10m47.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m47.0s/1h0m0s  0/1 shared iters
+
+running (0h10m48.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m48.0s/1h0m0s  0/1 shared iters
+
+running (0h10m49.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m49.0s/1h0m0s  0/1 shared iters
+
+running (0h10m50.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m50.0s/1h0m0s  0/1 shared iters
+
+running (0h10m51.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m51.0s/1h0m0s  0/1 shared iters
+
+running (0h10m52.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m52.0s/1h0m0s  0/1 shared iters
+
+running (0h10m53.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m53.0s/1h0m0s  0/1 shared iters
+
+running (0h10m54.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m54.0s/1h0m0s  0/1 shared iters
+
+running (0h10m55.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m55.0s/1h0m0s  0/1 shared iters
+
+running (0h10m56.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m56.0s/1h0m0s  0/1 shared iters
+
+running (0h10m57.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m57.0s/1h0m0s  0/1 shared iters
+
+running (0h10m58.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m58.0s/1h0m0s  0/1 shared iters
+
+running (0h10m59.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h10m59.0s/1h0m0s  0/1 shared iters
+
+running (0h11m00.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h11m00.0s/1h0m0s  0/1 shared iters
+
+running (0h11m01.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h11m01.0s/1h0m0s  0/1 shared iters
+
+running (0h11m02.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h11m02.0s/1h0m0s  0/1 shared iters
+
+running (0h11m03.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h11m03.0s/1h0m0s  0/1 shared iters
+
+running (0h11m04.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h11m04.0s/1h0m0s  0/1 shared iters
+
+running (0h11m05.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h11m05.0s/1h0m0s  0/1 shared iters
+
+running (0h11m06.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h11m06.0s/1h0m0s  0/1 shared iters
+
+running (0h11m07.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h11m07.0s/1h0m0s  0/1 shared iters
+
+running (0h11m08.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h11m08.0s/1h0m0s  0/1 shared iters
+
+running (0h11m09.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h11m09.0s/1h0m0s  0/1 shared iters
+
+running (0h11m10.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h11m10.0s/1h0m0s  0/1 shared iters
+
+running (0h11m11.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h11m11.0s/1h0m0s  0/1 shared iters
+
+running (0h11m12.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h11m12.0s/1h0m0s  0/1 shared iters
+
+running (0h11m13.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h11m13.0s/1h0m0s  0/1 shared iters
+
+running (0h11m14.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h11m14.0s/1h0m0s  0/1 shared iters
+
+running (0h11m15.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h11m15.0s/1h0m0s  0/1 shared iters
+
+running (0h11m16.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h11m16.0s/1h0m0s  0/1 shared iters
+
+running (0h11m17.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h11m17.0s/1h0m0s  0/1 shared iters
+
+running (0h11m18.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h11m18.0s/1h0m0s  0/1 shared iters
+
+running (0h11m19.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h11m19.0s/1h0m0s  0/1 shared iters
+
+running (0h11m20.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h11m20.0s/1h0m0s  0/1 shared iters
+
+running (0h11m21.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h11m21.0s/1h0m0s  0/1 shared iters
+
+running (0h11m22.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h11m22.0s/1h0m0s  0/1 shared iters
+
+running (0h11m23.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h11m23.0s/1h0m0s  0/1 shared iters
+
+running (0h11m24.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h11m24.0s/1h0m0s  0/1 shared iters
+
+running (0h11m25.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h11m25.0s/1h0m0s  0/1 shared iters
+
+running (0h11m26.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h11m26.0s/1h0m0s  0/1 shared iters
+
+running (0h11m27.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h11m27.0s/1h0m0s  0/1 shared iters
+
+running (0h11m28.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h11m28.0s/1h0m0s  0/1 shared iters
+
+running (0h11m29.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h11m29.0s/1h0m0s  0/1 shared iters
+time="2026-11-25T22:41:14-03:00" level=info msg="G2: lote 2 com 5000 certificados em 689.3 s; contagem final {\"aguardando\":0,\"emitindo\":0,\"emitido\":5000,\"falha\":0,\"revogada\":0}" source=console
+
+g2 / perfil carga
+duração do teste: 689 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_g2_lote_ms                       689343 / 689343 / 689343 / 689343 / 689343 / 689343
+  http_req_duration                      67.91 / 1.59 / 110 / 142 / 1957 / 4156
+
+Contadores e taxas
+  checks                                 100.00 %
+  data_received                          437889 (635/s)
+  data_sent                              125701 (182/s)
+  fluxo_g2_lote_ok                       100.00 %
+  g2_falhas                              0.00 (0.00/s)
+  http_req_failed                        0.00 %
+  http_reqs                              660 (0.96/s)
+  iterations                             1.00 (0.00/s)
+
+Thresholds
+  OK     fluxo_g2_lote_ok  rate==1
+  OK     g2_falhas  count==0
+  OK     http_req_failed  rate<0.01
+
+RESULTADO: sem thresholds violados
+
+Lote de certificados (G2)
+  tamanho do lote            5000
+  tempo até a fila esvaziar  689.3 s (11.5 min)
+  vazão                      435.2 certificados/min (7.25/s)
+  falhas                     0
+  extrapolação linear p/ 730 mil (D05): 28.0 h (1.2 dias) com um único trabalhador
+  (linear: ignora que o db.json cresce e que cada gravação reescreve o arquivo inteiro; o real tende a ser pior)
+
+running (0h11m29.4s), 0/1 VUs, 1 complete and 0 interrupted iterations
+g2_lote ✓ [ 100% ] 1 VUs  0h11m29.4s/1h0m0s  1/1 shared iters
+RESULTADO g2 carga codigo=0 duracao=697s log=resultados/g2-carga-2026-11-25T22-29-39.log

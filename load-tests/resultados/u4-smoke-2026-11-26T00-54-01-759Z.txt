@@ -1,0 +1,25 @@
+u4 / perfil smoke
+duração do teste: 33.10 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_u4_pdf_ms                        485 / 462 / 557 / 571 / 577 / 578
+  fluxo_u4_validacao_ms                  166 / 155 / 195 / 209 / 232 / 238
+  http_req_duration                      135 / 77.38 / 428 / 472 / 536 / 537
+
+Contadores e taxas
+  data_received                          648331 (19588/s)
+  data_sent                              46961 (1419/s)
+  fluxo_u4_pdf_ok                        100.00 %
+  fluxo_u4_validacao_ok                  100.00 %
+  http_req_failed                        0.00 %
+  http_reqs                              91.00 (2.75/s)
+  iterations                             31.00 (0.94/s)
+
+Thresholds
+  OK     fluxo_u4_pdf_ms  p(95)<5000
+  OK     fluxo_u4_pdf_ok  rate>0.99
+  OK     fluxo_u4_validacao_ms  p(95)<1000
+  OK     fluxo_u4_validacao_ok  rate>0.99
+  OK     http_req_failed  rate<0.01
+
+RESULTADO: sem thresholds violados

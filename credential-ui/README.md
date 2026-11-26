@@ -10,53 +10,44 @@ os três microserviços Node do Sunbird RC.
 
 ## Pré-requisitos
 
-A stack precisa estar no ar. Use o script da raiz do repositório:
+O backend é o [sunbird-rc-core](https://github.com/Sunbird-RC/sunbird-rc-core),
+branch `poc-local`, clonado ao lado deste repositório (`../sunbird-rc-core`).
+Essa branch traz as alterações do `credentials-service` que estas páginas usam
+(meta `pdf-orientation`, variáveis de validação, ajudantes do Handlebars,
+`Content-Type` do PDF), o `.env.poc` e o `start-local-stack.sh`.
+
+Na primeira vez, construa as imagens locais (Docker Desktop ligado; no
+Windows, use o Git Bash):
+
+```bash
+cd ../sunbird-rc-core
+docker build -t sunbird-rc-identity:local          services/identity-service
+docker build -t sunbird-rc-credential-schema:local services/credential-schema
+docker build -t sunbird-rc-credential:local        services/credentials-service
+docker build -t sunbird-rc-oid4vc-service:local    services/oid4vc-service
+```
+
+Depois, sempre que for usar (também depois de reiniciar o computador, porque
+o script destrava o Vault):
 
 ```bash
 bash start-local-stack.sh
 ```
 
-Isso sobe (entre outros): identity (`:3332`), credential-schema (`:3333`),
-credential (`:3000`), além de db, keycloak e vault. Com `ENABLE_AUTH=false`
-(padrão do `.env`), nenhuma autenticação é necessária.
+Isso sobe só o necessário: db, vault, identity (`:3332`), credential-schema
+(`:3333`), credential (`:3000`) e oid4vc-service (`:3400`). Com
+`ENABLE_AUTH=false` (padrão do `.env`), nenhuma autenticação é necessária. As
+chaves do Vault ficam em `../sunbird-rc-core/keys.txt` (fora do git): sem esse
+arquivo não dá para destravar o Vault, e os DIDs criados se perdem.
 
-Confirme que os três respondem:
+Se mudar o código de um serviço, reconstrua a imagem dele e recrie o container
+(`docker compose up -d --force-recreate credential`, por exemplo).
 
-```bash
-curl -s localhost:3332/health
-curl -s localhost:3333/health
-curl -s localhost:3000/health
-```
-
-## Aba "Credencial + QR" (OID4VCI) — pré-requisitos adicionais
+## Aba "Credencial + QR" (OID4VCI)
 
 A aba **Credencial + QR** gera uma oferta de credencial (QR code) para uma
-carteira digital, usando o `oid4vc-service` (porta 3400). Para funcionar, além
-da stack acima:
-
-1. **Suba o `oid4vc-service`** (está num profile opcional):
-   ```bash
-   docker compose --profile oid4vc up -d oid4vc-service
-   curl -s localhost:3400/health
-   ```
-
-2. **Use imagens locais para `credential-schema` e `identity`.** As imagens
-   publicadas `v2.0.3` estão atrás do código-fonte e **não** suportam o OID4VCI:
-   - o `credential-schema` `v2.0.3` não persiste o campo `oid4vciConfig` (sem
-     ele, nenhum schema aparece em `/credential-schema/oid4vci-configs` e a
-     oferta falha com 404);
-   - o `identity` `v2.0.3` não tem o endpoint `POST /utils/sign-jwt` que o
-     `oid4vc-service` usa ao emitir o token (erro 500 "Error signing JWT").
-
-   Builde e recrie os dois a partir do código local:
-   ```bash
-   docker build -t sunbird-rc-credential-schema:local services/credential-schema
-   docker build -t sunbird-rc-identity:local services/identity-service
-
-   docker compose \
-     -f docker-compose.yml -f docker-compose.platform.yml -f docker-compose.override.yml \
-     up -d --no-deps credential-schema identity
-   ```
+carteira digital, usando o `oid4vc-service` (porta 3400), que o script acima
+já sobe.
 
 3. **O schema precisa estar `PUBLISHED` e com opt-in OID4VCI.** A aba
    "Credencial + QR" já cria assim (status `PUBLISHED` +
@@ -618,7 +609,7 @@ Sobe um servidor local que serve a UI e repassa as chamadas aos serviços na
 mesma origem, eliminando CORS. Requer apenas Node (sem instalar nada):
 
 ```bash
-cd tools/credential-ui
+cd credential-ui
 node serve.mjs
 ```
 

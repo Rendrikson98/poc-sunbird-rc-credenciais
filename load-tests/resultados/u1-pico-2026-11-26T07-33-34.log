@@ -1,0 +1,1392 @@
+[07:33:40] k6 u1 pico 
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: cenarios/u1.js
+        output: -
+
+     scenarios: (100.00%) 2 scenarios, 51 max VUs, 6m0s max duration (incl. graceful stop):
+              * totens: 16 looping VUs for 5m30s (exec: totem)
+              * u1_restaurante: Up to 3.50 iterations/s for 5m30s over 2 stages (maxVUs: 7-35, gracefulStop: 30s)
+
+
+Init             [   0% ] 00/23 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  35% ] 08/23 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  70% ] 16/23 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  83% ] 19/23 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Run              [ 100% ] setup()
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Run              [ 100% ] setup()
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Run              [ 100% ] setup()
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+running (0m03.8s), 16/23 VUs, 0 complete and 0 interrupted iterations
+totens           [   0% ] 16 VUs     0m00.6s/5m30s 
+u1_restaurante   [   0% ] 00/07 VUs  0m00.5s/5m30s  0.24 iters/s
+
+running (0m04.8s), 16/23 VUs, 0 complete and 0 interrupted iterations
+totens           [   0% ] 16 VUs     0m01.6s/5m30s 
+u1_restaurante   [   0% ] 00/07 VUs  0m01.5s/5m30s  0.24 iters/s
+
+running (0m05.8s), 16/23 VUs, 0 complete and 0 interrupted iterations
+totens           [   1% ] 16 VUs     0m02.6s/5m30s 
+u1_restaurante   [   1% ] 00/07 VUs  0m02.5s/5m30s  0.24 iters/s
+
+running (0m06.8s), 16/23 VUs, 0 complete and 0 interrupted iterations
+totens           [   1% ] 16 VUs     0m03.6s/5m30s 
+u1_restaurante   [   1% ] 00/07 VUs  0m03.5s/5m30s  0.24 iters/s
+
+running (0m07.8s), 16/23 VUs, 1 complete and 0 interrupted iterations
+totens           [   1% ] 16 VUs     0m04.6s/5m30s 
+u1_restaurante   [   1% ] 00/07 VUs  0m04.5s/5m30s  0.58 iters/s
+
+running (0m08.8s), 16/23 VUs, 1 complete and 0 interrupted iterations
+totens           [   2% ] 16 VUs     0m05.6s/5m30s 
+u1_restaurante   [   2% ] 00/07 VUs  0m05.5s/5m30s  0.58 iters/s
+
+running (0m09.8s), 16/23 VUs, 2 complete and 0 interrupted iterations
+totens           [   2% ] 16 VUs     0m06.6s/5m30s 
+u1_restaurante   [   2% ] 00/07 VUs  0m06.5s/5m30s  0.76 iters/s
+
+running (0m10.8s), 16/23 VUs, 3 complete and 0 interrupted iterations
+totens           [   2% ] 16 VUs     0m07.6s/5m30s 
+u1_restaurante   [   2% ] 00/07 VUs  0m07.5s/5m30s  0.90 iters/s
+
+running (0m11.8s), 16/23 VUs, 4 complete and 0 interrupted iterations
+totens           [   3% ] 16 VUs     0m08.6s/5m30s 
+u1_restaurante   [   3% ] 00/07 VUs  0m08.5s/5m30s  1.02 iters/s
+
+running (0m12.8s), 16/23 VUs, 5 complete and 0 interrupted iterations
+totens           [   3% ] 16 VUs     0m09.6s/5m30s 
+u1_restaurante   [   3% ] 00/07 VUs  0m09.5s/5m30s  1.13 iters/s
+
+running (0m13.8s), 16/23 VUs, 6 complete and 0 interrupted iterations
+totens           [   3% ] 16 VUs     0m10.6s/5m30s 
+u1_restaurante   [   3% ] 00/07 VUs  0m10.5s/5m30s  1.23 iters/s
+
+running (0m14.8s), 16/23 VUs, 7 complete and 0 interrupted iterations
+totens           [   4% ] 16 VUs     0m11.6s/5m30s 
+u1_restaurante   [   3% ] 00/07 VUs  0m11.5s/5m30s  1.32 iters/s
+
+running (0m15.8s), 16/23 VUs, 9 complete and 0 interrupted iterations
+totens           [   4% ] 16 VUs     0m12.6s/5m30s 
+u1_restaurante   [   4% ] 00/07 VUs  0m12.5s/5m30s  1.49 iters/s
+
+running (0m16.8s), 16/23 VUs, 10 complete and 0 interrupted iterations
+totens           [   4% ] 16 VUs     0m13.6s/5m30s 
+u1_restaurante   [   4% ] 00/07 VUs  0m13.5s/5m30s  1.56 iters/s
+
+running (0m17.8s), 16/23 VUs, 12 complete and 0 interrupted iterations
+totens           [   4% ] 16 VUs     0m14.6s/5m30s 
+u1_restaurante   [   4% ] 00/07 VUs  0m14.5s/5m30s  1.71 iters/s
+
+running (0m18.8s), 16/23 VUs, 14 complete and 0 interrupted iterations
+totens           [   5% ] 16 VUs     0m15.6s/5m30s 
+u1_restaurante   [   5% ] 00/07 VUs  0m15.5s/5m30s  1.84 iters/s
+
+running (0m19.8s), 16/23 VUs, 15 complete and 0 interrupted iterations
+totens           [   5% ] 16 VUs     0m16.6s/5m30s 
+u1_restaurante   [   5% ] 00/07 VUs  0m16.5s/5m30s  1.90 iters/s
+
+running (0m20.8s), 16/23 VUs, 17 complete and 0 interrupted iterations
+totens           [   5% ] 16 VUs     0m17.6s/5m30s 
+u1_restaurante   [   5% ] 00/07 VUs  0m17.5s/5m30s  2.02 iters/s
+
+running (0m21.8s), 16/23 VUs, 20 complete and 0 interrupted iterations
+totens           [   6% ] 16 VUs     0m18.6s/5m30s 
+u1_restaurante   [   6% ] 00/07 VUs  0m18.5s/5m30s  2.19 iters/s
+
+running (0m22.8s), 16/23 VUs, 22 complete and 0 interrupted iterations
+totens           [   6% ] 16 VUs     0m19.6s/5m30s 
+u1_restaurante   [   6% ] 00/07 VUs  0m19.5s/5m30s  2.29 iters/s
+
+running (0m23.8s), 16/23 VUs, 24 complete and 0 interrupted iterations
+totens           [   6% ] 16 VUs     0m20.6s/5m30s 
+u1_restaurante   [   6% ] 00/07 VUs  0m20.5s/5m30s  2.39 iters/s
+
+running (0m24.8s), 16/23 VUs, 27 complete and 0 interrupted iterations
+totens           [   7% ] 16 VUs     0m21.6s/5m30s 
+u1_restaurante   [   7% ] 00/07 VUs  0m21.5s/5m30s  2.53 iters/s
+
+running (0m25.8s), 16/23 VUs, 29 complete and 0 interrupted iterations
+totens           [   7% ] 16 VUs     0m22.6s/5m30s 
+u1_restaurante   [   7% ] 00/07 VUs  0m22.5s/5m30s  2.62 iters/s
+
+running (0m26.8s), 16/23 VUs, 32 complete and 0 interrupted iterations
+totens           [   7% ] 16 VUs     0m23.6s/5m30s 
+u1_restaurante   [   7% ] 00/07 VUs  0m23.5s/5m30s  2.75 iters/s
+
+running (0m27.8s), 16/23 VUs, 35 complete and 0 interrupted iterations
+totens           [   7% ] 16 VUs     0m24.6s/5m30s 
+u1_restaurante   [   7% ] 00/07 VUs  0m24.5s/5m30s  2.88 iters/s
+
+running (0m28.8s), 17/23 VUs, 37 complete and 0 interrupted iterations
+totens           [   8% ] 16 VUs     0m25.6s/5m30s 
+u1_restaurante   [   8% ] 01/07 VUs  0m25.5s/5m30s  3.00 iters/s
+
+running (0m29.8s), 16/23 VUs, 41 complete and 0 interrupted iterations
+totens           [   8% ] 16 VUs     0m26.6s/5m30s 
+u1_restaurante   [   8% ] 00/07 VUs  0m26.5s/5m30s  3.11 iters/s
+
+running (0m30.8s), 16/23 VUs, 44 complete and 0 interrupted iterations
+totens           [   8% ] 16 VUs     0m27.6s/5m30s 
+u1_restaurante   [   8% ] 00/07 VUs  0m27.5s/5m30s  3.22 iters/s
+
+running (0m31.8s), 16/23 VUs, 47 complete and 0 interrupted iterations
+totens           [   9% ] 16 VUs     0m28.6s/5m30s 
+u1_restaurante   [   9% ] 00/07 VUs  0m28.5s/5m30s  3.33 iters/s
+
+running (0m32.8s), 16/23 VUs, 50 complete and 0 interrupted iterations
+totens           [   9% ] 16 VUs     0m29.6s/5m30s 
+u1_restaurante   [   9% ] 00/07 VUs  0m29.5s/5m30s  3.43 iters/s
+
+running (0m33.8s), 16/23 VUs, 54 complete and 0 interrupted iterations
+totens           [   9% ] 16 VUs     0m30.6s/5m30s 
+u1_restaurante   [   9% ] 00/07 VUs  0m30.5s/5m30s  3.50 iters/s
+
+running (0m34.8s), 16/23 VUs, 57 complete and 0 interrupted iterations
+totens           [  10% ] 16 VUs     0m31.6s/5m30s 
+u1_restaurante   [  10% ] 00/07 VUs  0m31.5s/5m30s  3.50 iters/s
+
+running (0m35.8s), 16/23 VUs, 61 complete and 0 interrupted iterations
+totens           [  10% ] 16 VUs     0m32.6s/5m30s 
+u1_restaurante   [  10% ] 00/07 VUs  0m32.5s/5m30s  3.50 iters/s
+
+running (0m36.8s), 16/23 VUs, 64 complete and 0 interrupted iterations
+totens           [  10% ] 16 VUs     0m33.6s/5m30s 
+u1_restaurante   [  10% ] 00/07 VUs  0m33.5s/5m30s  3.50 iters/s
+
+running (0m37.8s), 16/23 VUs, 68 complete and 0 interrupted iterations
+totens           [  10% ] 16 VUs     0m34.6s/5m30s 
+u1_restaurante   [  10% ] 00/07 VUs  0m34.5s/5m30s  3.50 iters/s
+
+running (0m38.8s), 16/23 VUs, 71 complete and 0 interrupted iterations
+totens           [  11% ] 16 VUs     0m35.6s/5m30s 
+u1_restaurante   [  11% ] 00/07 VUs  0m35.5s/5m30s  3.50 iters/s
+
+running (0m39.8s), 16/23 VUs, 75 complete and 0 interrupted iterations
+totens           [  11% ] 16 VUs     0m36.6s/5m30s 
+u1_restaurante   [  11% ] 00/07 VUs  0m36.5s/5m30s  3.50 iters/s
+
+running (0m40.8s), 16/23 VUs, 78 complete and 0 interrupted iterations
+totens           [  11% ] 16 VUs     0m37.6s/5m30s 
+u1_restaurante   [  11% ] 00/07 VUs  0m37.5s/5m30s  3.50 iters/s
+
+running (0m41.8s), 16/23 VUs, 82 complete and 0 interrupted iterations
+totens           [  12% ] 16 VUs     0m38.6s/5m30s 
+u1_restaurante   [  12% ] 00/07 VUs  0m38.5s/5m30s  3.50 iters/s
+
+running (0m42.8s), 16/23 VUs, 85 complete and 0 interrupted iterations
+totens           [  12% ] 16 VUs     0m39.6s/5m30s 
+u1_restaurante   [  12% ] 00/07 VUs  0m39.5s/5m30s  3.50 iters/s
+
+running (0m43.8s), 16/23 VUs, 89 complete and 0 interrupted iterations
+totens           [  12% ] 16 VUs     0m40.6s/5m30s 
+u1_restaurante   [  12% ] 00/07 VUs  0m40.5s/5m30s  3.50 iters/s
+
+running (0m44.8s), 16/23 VUs, 92 complete and 0 interrupted iterations
+totens           [  13% ] 16 VUs     0m41.6s/5m30s 
+u1_restaurante   [  13% ] 00/07 VUs  0m41.5s/5m30s  3.50 iters/s
+
+running (0m45.8s), 16/23 VUs, 96 complete and 0 interrupted iterations
+totens           [  13% ] 16 VUs     0m42.6s/5m30s 
+u1_restaurante   [  13% ] 00/07 VUs  0m42.5s/5m30s  3.50 iters/s
+
+running (0m46.8s), 16/23 VUs, 99 complete and 0 interrupted iterations
+totens           [  13% ] 16 VUs     0m43.6s/5m30s 
+u1_restaurante   [  13% ] 00/07 VUs  0m43.5s/5m30s  3.50 iters/s
+
+running (0m47.8s), 16/23 VUs, 103 complete and 0 interrupted iterations
+totens           [  14% ] 16 VUs     0m44.6s/5m30s 
+u1_restaurante   [  13% ] 00/07 VUs  0m44.5s/5m30s  3.50 iters/s
+
+running (0m48.8s), 16/23 VUs, 106 complete and 0 interrupted iterations
+totens           [  14% ] 16 VUs     0m45.6s/5m30s 
+u1_restaurante   [  14% ] 00/07 VUs  0m45.5s/5m30s  3.50 iters/s
+
+running (0m49.8s), 16/23 VUs, 110 complete and 0 interrupted iterations
+totens           [  14% ] 16 VUs     0m46.6s/5m30s 
+u1_restaurante   [  14% ] 00/07 VUs  0m46.5s/5m30s  3.50 iters/s
+
+running (0m50.8s), 16/23 VUs, 113 complete and 0 interrupted iterations
+totens           [  14% ] 16 VUs     0m47.6s/5m30s 
+u1_restaurante   [  14% ] 00/07 VUs  0m47.5s/5m30s  3.50 iters/s
+
+running (0m51.8s), 16/23 VUs, 117 complete and 0 interrupted iterations
+totens           [  15% ] 16 VUs     0m48.6s/5m30s 
+u1_restaurante   [  15% ] 00/07 VUs  0m48.5s/5m30s  3.50 iters/s
+
+running (0m52.8s), 16/23 VUs, 120 complete and 0 interrupted iterations
+totens           [  15% ] 16 VUs     0m49.6s/5m30s 
+u1_restaurante   [  15% ] 00/07 VUs  0m49.5s/5m30s  3.50 iters/s
+
+running (0m53.8s), 16/23 VUs, 124 complete and 0 interrupted iterations
+totens           [  15% ] 16 VUs     0m50.6s/5m30s 
+u1_restaurante   [  15% ] 00/07 VUs  0m50.5s/5m30s  3.50 iters/s
+
+running (0m54.8s), 16/23 VUs, 127 complete and 0 interrupted iterations
+totens           [  16% ] 16 VUs     0m51.6s/5m30s 
+u1_restaurante   [  16% ] 00/07 VUs  0m51.5s/5m30s  3.50 iters/s
+
+running (0m55.8s), 16/23 VUs, 131 complete and 0 interrupted iterations
+totens           [  16% ] 16 VUs     0m52.6s/5m30s 
+u1_restaurante   [  16% ] 00/07 VUs  0m52.5s/5m30s  3.50 iters/s
+
+running (0m56.8s), 16/23 VUs, 134 complete and 0 interrupted iterations
+totens           [  16% ] 16 VUs     0m53.6s/5m30s 
+u1_restaurante   [  16% ] 00/07 VUs  0m53.5s/5m30s  3.50 iters/s
+
+running (0m57.8s), 16/23 VUs, 138 complete and 0 interrupted iterations
+totens           [  17% ] 16 VUs     0m54.6s/5m30s 
+u1_restaurante   [  17% ] 00/07 VUs  0m54.5s/5m30s  3.50 iters/s
+
+running (0m58.8s), 16/23 VUs, 141 complete and 0 interrupted iterations
+totens           [  17% ] 16 VUs     0m55.6s/5m30s 
+u1_restaurante   [  17% ] 00/07 VUs  0m55.5s/5m30s  3.50 iters/s
+
+running (0m59.8s), 16/23 VUs, 145 complete and 0 interrupted iterations
+totens           [  17% ] 16 VUs     0m56.6s/5m30s 
+u1_restaurante   [  17% ] 00/07 VUs  0m56.5s/5m30s  3.50 iters/s
+
+running (1m00.8s), 16/23 VUs, 148 complete and 0 interrupted iterations
+totens           [  17% ] 16 VUs     0m57.6s/5m30s 
+u1_restaurante   [  17% ] 00/07 VUs  0m57.5s/5m30s  3.50 iters/s
+
+running (1m01.8s), 16/23 VUs, 152 complete and 0 interrupted iterations
+totens           [  18% ] 16 VUs     0m58.6s/5m30s 
+u1_restaurante   [  18% ] 00/07 VUs  0m58.5s/5m30s  3.50 iters/s
+
+running (1m02.8s), 16/23 VUs, 155 complete and 0 interrupted iterations
+totens           [  18% ] 16 VUs     0m59.6s/5m30s 
+u1_restaurante   [  18% ] 00/07 VUs  0m59.5s/5m30s  3.50 iters/s
+
+running (1m03.8s), 16/23 VUs, 159 complete and 0 interrupted iterations
+totens           [  18% ] 16 VUs     1m00.6s/5m30s 
+u1_restaurante   [  18% ] 00/07 VUs  1m00.5s/5m30s  3.50 iters/s
+
+running (1m04.8s), 16/23 VUs, 162 complete and 0 interrupted iterations
+totens           [  19% ] 16 VUs     1m01.6s/5m30s 
+u1_restaurante   [  19% ] 00/07 VUs  1m01.5s/5m30s  3.50 iters/s
+
+running (1m05.8s), 16/23 VUs, 166 complete and 0 interrupted iterations
+totens           [  19% ] 16 VUs     1m02.6s/5m30s 
+u1_restaurante   [  19% ] 00/07 VUs  1m02.5s/5m30s  3.50 iters/s
+
+running (1m06.8s), 16/23 VUs, 169 complete and 0 interrupted iterations
+totens           [  19% ] 16 VUs     1m03.6s/5m30s 
+u1_restaurante   [  19% ] 00/07 VUs  1m03.5s/5m30s  3.50 iters/s
+
+running (1m07.8s), 16/23 VUs, 173 complete and 0 interrupted iterations
+totens           [  20% ] 16 VUs     1m04.6s/5m30s 
+u1_restaurante   [  20% ] 00/07 VUs  1m04.5s/5m30s  3.50 iters/s
+
+running (1m08.8s), 16/23 VUs, 176 complete and 0 interrupted iterations
+totens           [  20% ] 16 VUs     1m05.6s/5m30s 
+u1_restaurante   [  20% ] 00/07 VUs  1m05.5s/5m30s  3.50 iters/s
+
+running (1m09.8s), 16/23 VUs, 180 complete and 0 interrupted iterations
+totens           [  20% ] 16 VUs     1m06.6s/5m30s 
+u1_restaurante   [  20% ] 00/07 VUs  1m06.5s/5m30s  3.50 iters/s
+
+running (1m10.8s), 16/23 VUs, 183 complete and 0 interrupted iterations
+totens           [  20% ] 16 VUs     1m07.6s/5m30s 
+u1_restaurante   [  20% ] 00/07 VUs  1m07.5s/5m30s  3.50 iters/s
+
+running (1m11.8s), 16/23 VUs, 187 complete and 0 interrupted iterations
+totens           [  21% ] 16 VUs     1m08.6s/5m30s 
+u1_restaurante   [  21% ] 00/07 VUs  1m08.5s/5m30s  3.50 iters/s
+
+running (1m12.8s), 16/23 VUs, 190 complete and 0 interrupted iterations
+totens           [  21% ] 16 VUs     1m09.6s/5m30s 
+u1_restaurante   [  21% ] 00/07 VUs  1m09.5s/5m30s  3.50 iters/s
+
+running (1m13.8s), 16/23 VUs, 194 complete and 0 interrupted iterations
+totens           [  21% ] 16 VUs     1m10.6s/5m30s 
+u1_restaurante   [  21% ] 00/07 VUs  1m10.5s/5m30s  3.50 iters/s
+
+running (1m14.8s), 16/23 VUs, 197 complete and 0 interrupted iterations
+totens           [  22% ] 16 VUs     1m11.6s/5m30s 
+u1_restaurante   [  22% ] 00/07 VUs  1m11.5s/5m30s  3.50 iters/s
+
+running (1m15.8s), 16/23 VUs, 201 complete and 0 interrupted iterations
+totens           [  22% ] 16 VUs     1m12.6s/5m30s 
+u1_restaurante   [  22% ] 00/07 VUs  1m12.5s/5m30s  3.50 iters/s
+
+running (1m16.8s), 16/23 VUs, 204 complete and 0 interrupted iterations
+totens           [  22% ] 16 VUs     1m13.6s/5m30s 
+u1_restaurante   [  22% ] 00/07 VUs  1m13.5s/5m30s  3.50 iters/s
+
+running (1m17.8s), 16/23 VUs, 208 complete and 0 interrupted iterations
+totens           [  23% ] 16 VUs     1m14.6s/5m30s 
+u1_restaurante   [  23% ] 00/07 VUs  1m14.5s/5m30s  3.50 iters/s
+
+running (1m18.8s), 16/23 VUs, 211 complete and 0 interrupted iterations
+totens           [  23% ] 16 VUs     1m15.6s/5m30s 
+u1_restaurante   [  23% ] 00/07 VUs  1m15.5s/5m30s  3.50 iters/s
+
+running (1m19.8s), 16/23 VUs, 215 complete and 0 interrupted iterations
+totens           [  23% ] 16 VUs     1m16.6s/5m30s 
+u1_restaurante   [  23% ] 00/07 VUs  1m16.5s/5m30s  3.50 iters/s
+
+running (1m20.8s), 16/23 VUs, 218 complete and 0 interrupted iterations
+totens           [  24% ] 16 VUs     1m17.6s/5m30s 
+u1_restaurante   [  23% ] 00/07 VUs  1m17.5s/5m30s  3.50 iters/s
+
+running (1m21.8s), 16/23 VUs, 222 complete and 0 interrupted iterations
+totens           [  24% ] 16 VUs     1m18.6s/5m30s 
+u1_restaurante   [  24% ] 00/07 VUs  1m18.5s/5m30s  3.50 iters/s
+
+running (1m22.8s), 16/23 VUs, 225 complete and 0 interrupted iterations
+totens           [  24% ] 16 VUs     1m19.6s/5m30s 
+u1_restaurante   [  24% ] 00/07 VUs  1m19.5s/5m30s  3.50 iters/s
+
+running (1m23.8s), 16/23 VUs, 229 complete and 0 interrupted iterations
+totens           [  24% ] 16 VUs     1m20.6s/5m30s 
+u1_restaurante   [  24% ] 00/07 VUs  1m20.5s/5m30s  3.50 iters/s
+
+running (1m24.8s), 16/23 VUs, 232 complete and 0 interrupted iterations
+totens           [  25% ] 16 VUs     1m21.6s/5m30s 
+u1_restaurante   [  25% ] 00/07 VUs  1m21.5s/5m30s  3.50 iters/s
+
+running (1m25.8s), 16/23 VUs, 236 complete and 0 interrupted iterations
+totens           [  25% ] 16 VUs     1m22.6s/5m30s 
+u1_restaurante   [  25% ] 00/07 VUs  1m22.5s/5m30s  3.50 iters/s
+
+running (1m26.8s), 16/23 VUs, 239 complete and 0 interrupted iterations
+totens           [  25% ] 16 VUs     1m23.6s/5m30s 
+u1_restaurante   [  25% ] 00/07 VUs  1m23.5s/5m30s  3.50 iters/s
+
+running (1m27.8s), 16/23 VUs, 243 complete and 0 interrupted iterations
+totens           [  26% ] 16 VUs     1m24.6s/5m30s 
+u1_restaurante   [  26% ] 00/07 VUs  1m24.5s/5m30s  3.50 iters/s
+
+running (1m28.8s), 16/23 VUs, 246 complete and 0 interrupted iterations
+totens           [  26% ] 16 VUs     1m25.6s/5m30s 
+u1_restaurante   [  26% ] 00/07 VUs  1m25.5s/5m30s  3.50 iters/s
+
+running (1m29.8s), 16/23 VUs, 250 complete and 0 interrupted iterations
+totens           [  26% ] 16 VUs     1m26.6s/5m30s 
+u1_restaurante   [  26% ] 00/07 VUs  1m26.5s/5m30s  3.50 iters/s
+
+running (1m30.8s), 16/23 VUs, 253 complete and 0 interrupted iterations
+totens           [  27% ] 16 VUs     1m27.6s/5m30s 
+u1_restaurante   [  27% ] 00/07 VUs  1m27.5s/5m30s  3.50 iters/s
+
+running (1m31.8s), 16/23 VUs, 257 complete and 0 interrupted iterations
+totens           [  27% ] 16 VUs     1m28.6s/5m30s 
+u1_restaurante   [  27% ] 00/07 VUs  1m28.5s/5m30s  3.50 iters/s
+
+running (1m32.8s), 16/23 VUs, 260 complete and 0 interrupted iterations
+totens           [  27% ] 16 VUs     1m29.6s/5m30s 
+u1_restaurante   [  27% ] 00/07 VUs  1m29.5s/5m30s  3.50 iters/s
+
+running (1m33.8s), 16/23 VUs, 264 complete and 0 interrupted iterations
+totens           [  27% ] 16 VUs     1m30.6s/5m30s 
+u1_restaurante   [  27% ] 00/07 VUs  1m30.5s/5m30s  3.50 iters/s
+
+running (1m34.8s), 16/23 VUs, 267 complete and 0 interrupted iterations
+totens           [  28% ] 16 VUs     1m31.6s/5m30s 
+u1_restaurante   [  28% ] 00/07 VUs  1m31.5s/5m30s  3.50 iters/s
+
+running (1m35.8s), 16/23 VUs, 271 complete and 0 interrupted iterations
+totens           [  28% ] 16 VUs     1m32.6s/5m30s 
+u1_restaurante   [  28% ] 00/07 VUs  1m32.5s/5m30s  3.50 iters/s
+
+running (1m36.8s), 16/23 VUs, 274 complete and 0 interrupted iterations
+totens           [  28% ] 16 VUs     1m33.6s/5m30s 
+u1_restaurante   [  28% ] 00/07 VUs  1m33.5s/5m30s  3.50 iters/s
+
+running (1m37.8s), 16/23 VUs, 278 complete and 0 interrupted iterations
+totens           [  29% ] 16 VUs     1m34.6s/5m30s 
+u1_restaurante   [  29% ] 00/07 VUs  1m34.5s/5m30s  3.50 iters/s
+
+running (1m38.8s), 16/23 VUs, 281 complete and 0 interrupted iterations
+totens           [  29% ] 16 VUs     1m35.6s/5m30s 
+u1_restaurante   [  29% ] 00/07 VUs  1m35.5s/5m30s  3.50 iters/s
+
+running (1m39.8s), 16/23 VUs, 285 complete and 0 interrupted iterations
+totens           [  29% ] 16 VUs     1m36.6s/5m30s 
+u1_restaurante   [  29% ] 00/07 VUs  1m36.5s/5m30s  3.50 iters/s
+
+running (1m40.8s), 16/23 VUs, 288 complete and 0 interrupted iterations
+totens           [  30% ] 16 VUs     1m37.6s/5m30s 
+u1_restaurante   [  30% ] 00/07 VUs  1m37.5s/5m30s  3.50 iters/s
+
+running (1m41.8s), 16/23 VUs, 292 complete and 0 interrupted iterations
+totens           [  30% ] 16 VUs     1m38.6s/5m30s 
+u1_restaurante   [  30% ] 00/07 VUs  1m38.5s/5m30s  3.50 iters/s
+
+running (1m42.8s), 16/23 VUs, 295 complete and 0 interrupted iterations
+totens           [  30% ] 16 VUs     1m39.6s/5m30s 
+u1_restaurante   [  30% ] 00/07 VUs  1m39.5s/5m30s  3.50 iters/s
+
+running (1m43.8s), 16/23 VUs, 299 complete and 0 interrupted iterations
+totens           [  30% ] 16 VUs     1m40.6s/5m30s 
+u1_restaurante   [  30% ] 00/07 VUs  1m40.5s/5m30s  3.50 iters/s
+
+running (1m44.8s), 16/23 VUs, 302 complete and 0 interrupted iterations
+totens           [  31% ] 16 VUs     1m41.6s/5m30s 
+u1_restaurante   [  31% ] 00/07 VUs  1m41.5s/5m30s  3.50 iters/s
+
+running (1m45.8s), 16/23 VUs, 306 complete and 0 interrupted iterations
+totens           [  31% ] 16 VUs     1m42.6s/5m30s 
+u1_restaurante   [  31% ] 00/07 VUs  1m42.5s/5m30s  3.50 iters/s
+
+running (1m46.8s), 16/23 VUs, 309 complete and 0 interrupted iterations
+totens           [  31% ] 16 VUs     1m43.6s/5m30s 
+u1_restaurante   [  31% ] 00/07 VUs  1m43.5s/5m30s  3.50 iters/s
+
+running (1m47.8s), 16/23 VUs, 313 complete and 0 interrupted iterations
+totens           [  32% ] 16 VUs     1m44.6s/5m30s 
+u1_restaurante   [  32% ] 00/07 VUs  1m44.5s/5m30s  3.50 iters/s
+
+running (1m48.8s), 16/23 VUs, 316 complete and 0 interrupted iterations
+totens           [  32% ] 16 VUs     1m45.6s/5m30s 
+u1_restaurante   [  32% ] 00/07 VUs  1m45.5s/5m30s  3.50 iters/s
+
+running (1m49.8s), 16/23 VUs, 320 complete and 0 interrupted iterations
+totens           [  32% ] 16 VUs     1m46.6s/5m30s 
+u1_restaurante   [  32% ] 00/07 VUs  1m46.5s/5m30s  3.50 iters/s
+
+running (1m50.8s), 16/23 VUs, 323 complete and 0 interrupted iterations
+totens           [  33% ] 16 VUs     1m47.6s/5m30s 
+u1_restaurante   [  33% ] 00/07 VUs  1m47.5s/5m30s  3.50 iters/s
+
+running (1m51.8s), 16/23 VUs, 327 complete and 0 interrupted iterations
+totens           [  33% ] 16 VUs     1m48.6s/5m30s 
+u1_restaurante   [  33% ] 00/07 VUs  1m48.5s/5m30s  3.50 iters/s
+
+running (1m52.8s), 16/23 VUs, 330 complete and 0 interrupted iterations
+totens           [  33% ] 16 VUs     1m49.6s/5m30s 
+u1_restaurante   [  33% ] 00/07 VUs  1m49.5s/5m30s  3.50 iters/s
+
+running (1m53.8s), 16/23 VUs, 334 complete and 0 interrupted iterations
+totens           [  34% ] 16 VUs     1m50.6s/5m30s 
+u1_restaurante   [  33% ] 00/07 VUs  1m50.5s/5m30s  3.50 iters/s
+
+running (1m54.8s), 16/23 VUs, 337 complete and 0 interrupted iterations
+totens           [  34% ] 16 VUs     1m51.6s/5m30s 
+u1_restaurante   [  34% ] 00/07 VUs  1m51.5s/5m30s  3.50 iters/s
+
+running (1m55.8s), 16/23 VUs, 341 complete and 0 interrupted iterations
+totens           [  34% ] 16 VUs     1m52.6s/5m30s 
+u1_restaurante   [  34% ] 00/07 VUs  1m52.5s/5m30s  3.50 iters/s
+
+running (1m56.8s), 16/23 VUs, 344 complete and 0 interrupted iterations
+totens           [  34% ] 16 VUs     1m53.6s/5m30s 
+u1_restaurante   [  34% ] 00/07 VUs  1m53.5s/5m30s  3.50 iters/s
+
+running (1m57.8s), 16/23 VUs, 348 complete and 0 interrupted iterations
+totens           [  35% ] 16 VUs     1m54.6s/5m30s 
+u1_restaurante   [  35% ] 00/07 VUs  1m54.5s/5m30s  3.50 iters/s
+
+running (1m58.8s), 16/23 VUs, 351 complete and 0 interrupted iterations
+totens           [  35% ] 16 VUs     1m55.6s/5m30s 
+u1_restaurante   [  35% ] 00/07 VUs  1m55.5s/5m30s  3.50 iters/s
+
+running (1m59.8s), 16/23 VUs, 355 complete and 0 interrupted iterations
+totens           [  35% ] 16 VUs     1m56.6s/5m30s 
+u1_restaurante   [  35% ] 00/07 VUs  1m56.5s/5m30s  3.50 iters/s
+
+running (2m00.8s), 16/23 VUs, 358 complete and 0 interrupted iterations
+totens           [  36% ] 16 VUs     1m57.6s/5m30s 
+u1_restaurante   [  36% ] 00/07 VUs  1m57.5s/5m30s  3.50 iters/s
+
+running (2m01.8s), 16/23 VUs, 362 complete and 0 interrupted iterations
+totens           [  36% ] 16 VUs     1m58.6s/5m30s 
+u1_restaurante   [  36% ] 00/07 VUs  1m58.5s/5m30s  3.50 iters/s
+
+running (2m02.8s), 16/23 VUs, 365 complete and 0 interrupted iterations
+totens           [  36% ] 16 VUs     1m59.6s/5m30s 
+u1_restaurante   [  36% ] 00/07 VUs  1m59.5s/5m30s  3.50 iters/s
+
+running (2m03.8s), 16/23 VUs, 369 complete and 0 interrupted iterations
+totens           [  37% ] 16 VUs     2m00.6s/5m30s 
+u1_restaurante   [  37% ] 00/07 VUs  2m00.5s/5m30s  3.50 iters/s
+
+running (2m04.8s), 16/23 VUs, 372 complete and 0 interrupted iterations
+totens           [  37% ] 16 VUs     2m01.6s/5m30s 
+u1_restaurante   [  37% ] 00/07 VUs  2m01.5s/5m30s  3.50 iters/s
+
+running (2m05.8s), 16/23 VUs, 376 complete and 0 interrupted iterations
+totens           [  37% ] 16 VUs     2m02.6s/5m30s 
+u1_restaurante   [  37% ] 00/07 VUs  2m02.5s/5m30s  3.50 iters/s
+
+running (2m06.8s), 16/23 VUs, 379 complete and 0 interrupted iterations
+totens           [  37% ] 16 VUs     2m03.6s/5m30s 
+u1_restaurante   [  37% ] 00/07 VUs  2m03.5s/5m30s  3.50 iters/s
+
+running (2m07.8s), 16/23 VUs, 383 complete and 0 interrupted iterations
+totens           [  38% ] 16 VUs     2m04.6s/5m30s 
+u1_restaurante   [  38% ] 00/07 VUs  2m04.5s/5m30s  3.50 iters/s
+
+running (2m08.8s), 16/23 VUs, 386 complete and 0 interrupted iterations
+totens           [  38% ] 16 VUs     2m05.6s/5m30s 
+u1_restaurante   [  38% ] 00/07 VUs  2m05.5s/5m30s  3.50 iters/s
+
+running (2m09.8s), 16/23 VUs, 390 complete and 0 interrupted iterations
+totens           [  38% ] 16 VUs     2m06.6s/5m30s 
+u1_restaurante   [  38% ] 00/07 VUs  2m06.5s/5m30s  3.50 iters/s
+
+running (2m10.8s), 16/23 VUs, 393 complete and 0 interrupted iterations
+totens           [  39% ] 16 VUs     2m07.6s/5m30s 
+u1_restaurante   [  39% ] 00/07 VUs  2m07.5s/5m30s  3.50 iters/s
+
+running (2m11.8s), 16/23 VUs, 397 complete and 0 interrupted iterations
+totens           [  39% ] 16 VUs     2m08.6s/5m30s 
+u1_restaurante   [  39% ] 00/07 VUs  2m08.5s/5m30s  3.50 iters/s
+
+running (2m12.8s), 16/23 VUs, 400 complete and 0 interrupted iterations
+totens           [  39% ] 16 VUs     2m09.6s/5m30s 
+u1_restaurante   [  39% ] 00/07 VUs  2m09.5s/5m30s  3.50 iters/s
+
+running (2m13.8s), 16/23 VUs, 404 complete and 0 interrupted iterations
+totens           [  40% ] 16 VUs     2m10.6s/5m30s 
+u1_restaurante   [  40% ] 00/07 VUs  2m10.5s/5m30s  3.50 iters/s
+
+running (2m14.8s), 16/23 VUs, 407 complete and 0 interrupted iterations
+totens           [  40% ] 16 VUs     2m11.6s/5m30s 
+u1_restaurante   [  40% ] 00/07 VUs  2m11.5s/5m30s  3.50 iters/s
+
+running (2m15.8s), 16/23 VUs, 411 complete and 0 interrupted iterations
+totens           [  40% ] 16 VUs     2m12.6s/5m30s 
+u1_restaurante   [  40% ] 00/07 VUs  2m12.5s/5m30s  3.50 iters/s
+
+running (2m16.8s), 16/23 VUs, 414 complete and 0 interrupted iterations
+totens           [  40% ] 16 VUs     2m13.6s/5m30s 
+u1_restaurante   [  40% ] 00/07 VUs  2m13.5s/5m30s  3.50 iters/s
+
+running (2m17.8s), 16/23 VUs, 418 complete and 0 interrupted iterations
+totens           [  41% ] 16 VUs     2m14.6s/5m30s 
+u1_restaurante   [  41% ] 00/07 VUs  2m14.5s/5m30s  3.50 iters/s
+
+running (2m18.8s), 16/23 VUs, 421 complete and 0 interrupted iterations
+totens           [  41% ] 16 VUs     2m15.6s/5m30s 
+u1_restaurante   [  41% ] 00/07 VUs  2m15.5s/5m30s  3.50 iters/s
+
+running (2m19.8s), 16/23 VUs, 425 complete and 0 interrupted iterations
+totens           [  41% ] 16 VUs     2m16.6s/5m30s 
+u1_restaurante   [  41% ] 00/07 VUs  2m16.5s/5m30s  3.50 iters/s
+
+running (2m20.8s), 16/23 VUs, 428 complete and 0 interrupted iterations
+totens           [  42% ] 16 VUs     2m17.6s/5m30s 
+u1_restaurante   [  42% ] 00/07 VUs  2m17.5s/5m30s  3.50 iters/s
+
+running (2m21.8s), 16/23 VUs, 432 complete and 0 interrupted iterations
+totens           [  42% ] 16 VUs     2m18.6s/5m30s 
+u1_restaurante   [  42% ] 00/07 VUs  2m18.5s/5m30s  3.50 iters/s
+
+running (2m22.8s), 16/23 VUs, 435 complete and 0 interrupted iterations
+totens           [  42% ] 16 VUs     2m19.6s/5m30s 
+u1_restaurante   [  42% ] 00/07 VUs  2m19.5s/5m30s  3.50 iters/s
+
+running (2m23.8s), 16/23 VUs, 439 complete and 0 interrupted iterations
+totens           [  43% ] 16 VUs     2m20.6s/5m30s 
+u1_restaurante   [  43% ] 00/07 VUs  2m20.5s/5m30s  3.50 iters/s
+
+running (2m24.8s), 16/23 VUs, 442 complete and 0 interrupted iterations
+totens           [  43% ] 16 VUs     2m21.6s/5m30s 
+u1_restaurante   [  43% ] 00/07 VUs  2m21.5s/5m30s  3.50 iters/s
+
+running (2m25.8s), 16/23 VUs, 446 complete and 0 interrupted iterations
+totens           [  43% ] 16 VUs     2m22.6s/5m30s 
+u1_restaurante   [  43% ] 00/07 VUs  2m22.5s/5m30s  3.50 iters/s
+
+running (2m26.8s), 16/23 VUs, 449 complete and 0 interrupted iterations
+totens           [  44% ] 16 VUs     2m23.6s/5m30s 
+u1_restaurante   [  43% ] 00/07 VUs  2m23.5s/5m30s  3.50 iters/s
+
+running (2m27.8s), 16/23 VUs, 453 complete and 0 interrupted iterations
+totens           [  44% ] 16 VUs     2m24.6s/5m30s 
+u1_restaurante   [  44% ] 00/07 VUs  2m24.5s/5m30s  3.50 iters/s
+
+running (2m28.8s), 16/23 VUs, 456 complete and 0 interrupted iterations
+totens           [  44% ] 16 VUs     2m25.6s/5m30s 
+u1_restaurante   [  44% ] 00/07 VUs  2m25.5s/5m30s  3.50 iters/s
+
+running (2m29.8s), 16/23 VUs, 460 complete and 0 interrupted iterations
+totens           [  44% ] 16 VUs     2m26.6s/5m30s 
+u1_restaurante   [  44% ] 00/07 VUs  2m26.5s/5m30s  3.50 iters/s
+
+running (2m30.8s), 16/23 VUs, 463 complete and 0 interrupted iterations
+totens           [  45% ] 16 VUs     2m27.6s/5m30s 
+u1_restaurante   [  45% ] 00/07 VUs  2m27.5s/5m30s  3.50 iters/s
+
+running (2m31.8s), 16/23 VUs, 467 complete and 0 interrupted iterations
+totens           [  45% ] 16 VUs     2m28.6s/5m30s 
+u1_restaurante   [  45% ] 00/07 VUs  2m28.5s/5m30s  3.50 iters/s
+
+running (2m32.8s), 16/23 VUs, 470 complete and 0 interrupted iterations
+totens           [  45% ] 16 VUs     2m29.6s/5m30s 
+u1_restaurante   [  45% ] 00/07 VUs  2m29.5s/5m30s  3.50 iters/s
+
+running (2m33.8s), 16/23 VUs, 474 complete and 0 interrupted iterations
+totens           [  46% ] 16 VUs     2m30.6s/5m30s 
+u1_restaurante   [  46% ] 00/07 VUs  2m30.5s/5m30s  3.50 iters/s
+
+running (2m34.8s), 16/23 VUs, 477 complete and 0 interrupted iterations
+totens           [  46% ] 16 VUs     2m31.6s/5m30s 
+u1_restaurante   [  46% ] 00/07 VUs  2m31.5s/5m30s  3.50 iters/s
+
+running (2m35.8s), 16/23 VUs, 481 complete and 0 interrupted iterations
+totens           [  46% ] 16 VUs     2m32.6s/5m30s 
+u1_restaurante   [  46% ] 00/07 VUs  2m32.5s/5m30s  3.50 iters/s
+
+running (2m36.8s), 16/23 VUs, 484 complete and 0 interrupted iterations
+totens           [  47% ] 16 VUs     2m33.6s/5m30s 
+u1_restaurante   [  47% ] 00/07 VUs  2m33.5s/5m30s  3.50 iters/s
+
+running (2m37.8s), 16/23 VUs, 488 complete and 0 interrupted iterations
+totens           [  47% ] 16 VUs     2m34.6s/5m30s 
+u1_restaurante   [  47% ] 00/07 VUs  2m34.5s/5m30s  3.50 iters/s
+
+running (2m38.8s), 16/23 VUs, 491 complete and 0 interrupted iterations
+totens           [  47% ] 16 VUs     2m35.6s/5m30s 
+u1_restaurante   [  47% ] 00/07 VUs  2m35.5s/5m30s  3.50 iters/s
+
+running (2m39.8s), 16/23 VUs, 495 complete and 0 interrupted iterations
+totens           [  47% ] 16 VUs     2m36.6s/5m30s 
+u1_restaurante   [  47% ] 00/07 VUs  2m36.5s/5m30s  3.50 iters/s
+
+running (2m40.8s), 16/23 VUs, 498 complete and 0 interrupted iterations
+totens           [  48% ] 16 VUs     2m37.6s/5m30s 
+u1_restaurante   [  48% ] 00/07 VUs  2m37.5s/5m30s  3.50 iters/s
+
+running (2m41.8s), 16/23 VUs, 502 complete and 0 interrupted iterations
+totens           [  48% ] 16 VUs     2m38.6s/5m30s 
+u1_restaurante   [  48% ] 00/07 VUs  2m38.5s/5m30s  3.50 iters/s
+
+running (2m42.8s), 16/23 VUs, 505 complete and 0 interrupted iterations
+totens           [  48% ] 16 VUs     2m39.6s/5m30s 
+u1_restaurante   [  48% ] 00/07 VUs  2m39.5s/5m30s  3.50 iters/s
+
+running (2m43.8s), 16/23 VUs, 509 complete and 0 interrupted iterations
+totens           [  49% ] 16 VUs     2m40.6s/5m30s 
+u1_restaurante   [  49% ] 00/07 VUs  2m40.5s/5m30s  3.50 iters/s
+
+running (2m44.8s), 16/23 VUs, 512 complete and 0 interrupted iterations
+totens           [  49% ] 16 VUs     2m41.6s/5m30s 
+u1_restaurante   [  49% ] 00/07 VUs  2m41.5s/5m30s  3.50 iters/s
+
+running (2m45.8s), 16/23 VUs, 516 complete and 0 interrupted iterations
+totens           [  49% ] 16 VUs     2m42.6s/5m30s 
+u1_restaurante   [  49% ] 00/07 VUs  2m42.5s/5m30s  3.50 iters/s
+
+running (2m46.8s), 16/23 VUs, 519 complete and 0 interrupted iterations
+totens           [  50% ] 16 VUs     2m43.6s/5m30s 
+u1_restaurante   [  50% ] 00/07 VUs  2m43.5s/5m30s  3.50 iters/s
+
+running (2m47.8s), 16/23 VUs, 523 complete and 0 interrupted iterations
+totens           [  50% ] 16 VUs     2m44.6s/5m30s 
+u1_restaurante   [  50% ] 00/07 VUs  2m44.5s/5m30s  3.50 iters/s
+
+running (2m48.8s), 16/23 VUs, 526 complete and 0 interrupted iterations
+totens           [  50% ] 16 VUs     2m45.6s/5m30s 
+u1_restaurante   [  50% ] 00/07 VUs  2m45.5s/5m30s  3.50 iters/s
+
+running (2m49.8s), 16/23 VUs, 530 complete and 0 interrupted iterations
+totens           [  50% ] 16 VUs     2m46.6s/5m30s 
+u1_restaurante   [  50% ] 00/07 VUs  2m46.5s/5m30s  3.50 iters/s
+
+running (2m50.8s), 16/23 VUs, 533 complete and 0 interrupted iterations
+totens           [  51% ] 16 VUs     2m47.6s/5m30s 
+u1_restaurante   [  51% ] 00/07 VUs  2m47.5s/5m30s  3.50 iters/s
+
+running (2m51.8s), 16/23 VUs, 537 complete and 0 interrupted iterations
+totens           [  51% ] 16 VUs     2m48.6s/5m30s 
+u1_restaurante   [  51% ] 00/07 VUs  2m48.5s/5m30s  3.50 iters/s
+
+running (2m52.8s), 16/23 VUs, 540 complete and 0 interrupted iterations
+totens           [  51% ] 16 VUs     2m49.6s/5m30s 
+u1_restaurante   [  51% ] 00/07 VUs  2m49.5s/5m30s  3.50 iters/s
+
+running (2m53.8s), 16/23 VUs, 544 complete and 0 interrupted iterations
+totens           [  52% ] 16 VUs     2m50.6s/5m30s 
+u1_restaurante   [  52% ] 00/07 VUs  2m50.5s/5m30s  3.50 iters/s
+
+running (2m54.8s), 16/23 VUs, 547 complete and 0 interrupted iterations
+totens           [  52% ] 16 VUs     2m51.6s/5m30s 
+u1_restaurante   [  52% ] 00/07 VUs  2m51.5s/5m30s  3.50 iters/s
+
+running (2m55.8s), 16/23 VUs, 551 complete and 0 interrupted iterations
+totens           [  52% ] 16 VUs     2m52.6s/5m30s 
+u1_restaurante   [  52% ] 00/07 VUs  2m52.5s/5m30s  3.50 iters/s
+
+running (2m56.8s), 16/23 VUs, 554 complete and 0 interrupted iterations
+totens           [  53% ] 16 VUs     2m53.6s/5m30s 
+u1_restaurante   [  53% ] 00/07 VUs  2m53.5s/5m30s  3.50 iters/s
+
+running (2m57.8s), 16/23 VUs, 558 complete and 0 interrupted iterations
+totens           [  53% ] 16 VUs     2m54.6s/5m30s 
+u1_restaurante   [  53% ] 00/07 VUs  2m54.5s/5m30s  3.50 iters/s
+
+running (2m58.8s), 16/23 VUs, 561 complete and 0 interrupted iterations
+totens           [  53% ] 16 VUs     2m55.6s/5m30s 
+u1_restaurante   [  53% ] 00/07 VUs  2m55.5s/5m30s  3.50 iters/s
+
+running (2m59.8s), 16/23 VUs, 565 complete and 0 interrupted iterations
+totens           [  54% ] 16 VUs     2m56.6s/5m30s 
+u1_restaurante   [  53% ] 00/07 VUs  2m56.5s/5m30s  3.50 iters/s
+
+running (3m00.8s), 16/23 VUs, 568 complete and 0 interrupted iterations
+totens           [  54% ] 16 VUs     2m57.6s/5m30s 
+u1_restaurante   [  54% ] 00/07 VUs  2m57.5s/5m30s  3.50 iters/s
+
+running (3m01.8s), 16/23 VUs, 572 complete and 0 interrupted iterations
+totens           [  54% ] 16 VUs     2m58.6s/5m30s 
+u1_restaurante   [  54% ] 00/07 VUs  2m58.5s/5m30s  3.50 iters/s
+
+running (3m02.8s), 16/23 VUs, 575 complete and 0 interrupted iterations
+totens           [  54% ] 16 VUs     2m59.6s/5m30s 
+u1_restaurante   [  54% ] 00/07 VUs  2m59.5s/5m30s  3.50 iters/s
+
+running (3m03.8s), 16/23 VUs, 579 complete and 0 interrupted iterations
+totens           [  55% ] 16 VUs     3m00.6s/5m30s 
+u1_restaurante   [  55% ] 00/07 VUs  3m00.5s/5m30s  3.50 iters/s
+
+running (3m04.8s), 16/23 VUs, 582 complete and 0 interrupted iterations
+totens           [  55% ] 16 VUs     3m01.6s/5m30s 
+u1_restaurante   [  55% ] 00/07 VUs  3m01.5s/5m30s  3.50 iters/s
+
+running (3m05.8s), 16/23 VUs, 586 complete and 0 interrupted iterations
+totens           [  55% ] 16 VUs     3m02.6s/5m30s 
+u1_restaurante   [  55% ] 00/07 VUs  3m02.5s/5m30s  3.50 iters/s
+
+running (3m06.8s), 16/23 VUs, 589 complete and 0 interrupted iterations
+totens           [  56% ] 16 VUs     3m03.6s/5m30s 
+u1_restaurante   [  56% ] 00/07 VUs  3m03.5s/5m30s  3.50 iters/s
+
+running (3m07.8s), 16/23 VUs, 593 complete and 0 interrupted iterations
+totens           [  56% ] 16 VUs     3m04.6s/5m30s 
+u1_restaurante   [  56% ] 00/07 VUs  3m04.5s/5m30s  3.50 iters/s
+
+running (3m08.8s), 16/23 VUs, 596 complete and 0 interrupted iterations
+totens           [  56% ] 16 VUs     3m05.6s/5m30s 
+u1_restaurante   [  56% ] 00/07 VUs  3m05.5s/5m30s  3.50 iters/s
+
+running (3m09.8s), 16/23 VUs, 600 complete and 0 interrupted iterations
+totens           [  57% ] 16 VUs     3m06.6s/5m30s 
+u1_restaurante   [  57% ] 00/07 VUs  3m06.5s/5m30s  3.50 iters/s
+
+running (3m10.8s), 16/23 VUs, 603 complete and 0 interrupted iterations
+totens           [  57% ] 16 VUs     3m07.6s/5m30s 
+u1_restaurante   [  57% ] 00/07 VUs  3m07.5s/5m30s  3.50 iters/s
+
+running (3m11.8s), 16/23 VUs, 607 complete and 0 interrupted iterations
+totens           [  57% ] 16 VUs     3m08.6s/5m30s 
+u1_restaurante   [  57% ] 00/07 VUs  3m08.5s/5m30s  3.50 iters/s
+
+running (3m12.8s), 16/23 VUs, 610 complete and 0 interrupted iterations
+totens           [  57% ] 16 VUs     3m09.6s/5m30s 
+u1_restaurante   [  57% ] 00/07 VUs  3m09.5s/5m30s  3.50 iters/s
+
+running (3m13.8s), 16/23 VUs, 614 complete and 0 interrupted iterations
+totens           [  58% ] 16 VUs     3m10.6s/5m30s 
+u1_restaurante   [  58% ] 00/07 VUs  3m10.5s/5m30s  3.50 iters/s
+
+running (3m14.8s), 16/23 VUs, 617 complete and 0 interrupted iterations
+totens           [  58% ] 16 VUs     3m11.6s/5m30s 
+u1_restaurante   [  58% ] 00/07 VUs  3m11.5s/5m30s  3.50 iters/s
+
+running (3m15.8s), 16/23 VUs, 621 complete and 0 interrupted iterations
+totens           [  58% ] 16 VUs     3m12.6s/5m30s 
+u1_restaurante   [  58% ] 00/07 VUs  3m12.5s/5m30s  3.50 iters/s
+
+running (3m16.8s), 16/23 VUs, 624 complete and 0 interrupted iterations
+totens           [  59% ] 16 VUs     3m13.6s/5m30s 
+u1_restaurante   [  59% ] 00/07 VUs  3m13.5s/5m30s  3.50 iters/s
+
+running (3m17.8s), 16/23 VUs, 628 complete and 0 interrupted iterations
+totens           [  59% ] 16 VUs     3m14.6s/5m30s 
+u1_restaurante   [  59% ] 00/07 VUs  3m14.5s/5m30s  3.50 iters/s
+
+running (3m18.8s), 16/23 VUs, 631 complete and 0 interrupted iterations
+totens           [  59% ] 16 VUs     3m15.6s/5m30s 
+u1_restaurante   [  59% ] 00/07 VUs  3m15.5s/5m30s  3.50 iters/s
+
+running (3m19.8s), 16/23 VUs, 635 complete and 0 interrupted iterations
+totens           [  60% ] 16 VUs     3m16.6s/5m30s 
+u1_restaurante   [  60% ] 00/07 VUs  3m16.5s/5m30s  3.50 iters/s
+
+running (3m20.8s), 16/23 VUs, 638 complete and 0 interrupted iterations
+totens           [  60% ] 16 VUs     3m17.6s/5m30s 
+u1_restaurante   [  60% ] 00/07 VUs  3m17.5s/5m30s  3.50 iters/s
+
+running (3m21.8s), 16/23 VUs, 642 complete and 0 interrupted iterations
+totens           [  60% ] 16 VUs     3m18.6s/5m30s 
+u1_restaurante   [  60% ] 00/07 VUs  3m18.5s/5m30s  3.50 iters/s
+
+running (3m22.8s), 16/23 VUs, 645 complete and 0 interrupted iterations
+totens           [  60% ] 16 VUs     3m19.6s/5m30s 
+u1_restaurante   [  60% ] 00/07 VUs  3m19.5s/5m30s  3.50 iters/s
+
+running (3m23.8s), 16/23 VUs, 649 complete and 0 interrupted iterations
+totens           [  61% ] 16 VUs     3m20.6s/5m30s 
+u1_restaurante   [  61% ] 00/07 VUs  3m20.5s/5m30s  3.50 iters/s
+
+running (3m24.8s), 16/23 VUs, 652 complete and 0 interrupted iterations
+totens           [  61% ] 16 VUs     3m21.6s/5m30s 
+u1_restaurante   [  61% ] 00/07 VUs  3m21.5s/5m30s  3.50 iters/s
+
+running (3m25.8s), 16/23 VUs, 656 complete and 0 interrupted iterations
+totens           [  61% ] 16 VUs     3m22.6s/5m30s 
+u1_restaurante   [  61% ] 00/07 VUs  3m22.5s/5m30s  3.50 iters/s
+
+running (3m26.8s), 16/23 VUs, 659 complete and 0 interrupted iterations
+totens           [  62% ] 16 VUs     3m23.6s/5m30s 
+u1_restaurante   [  62% ] 00/07 VUs  3m23.5s/5m30s  3.50 iters/s
+
+running (3m27.8s), 16/23 VUs, 663 complete and 0 interrupted iterations
+totens           [  62% ] 16 VUs     3m24.6s/5m30s 
+u1_restaurante   [  62% ] 00/07 VUs  3m24.5s/5m30s  3.50 iters/s
+
+running (3m28.8s), 16/23 VUs, 666 complete and 0 interrupted iterations
+totens           [  62% ] 16 VUs     3m25.6s/5m30s 
+u1_restaurante   [  62% ] 00/07 VUs  3m25.5s/5m30s  3.50 iters/s
+
+running (3m29.8s), 16/23 VUs, 670 complete and 0 interrupted iterations
+totens           [  63% ] 16 VUs     3m26.6s/5m30s 
+u1_restaurante   [  63% ] 00/07 VUs  3m26.5s/5m30s  3.50 iters/s
+
+running (3m30.8s), 16/23 VUs, 673 complete and 0 interrupted iterations
+totens           [  63% ] 16 VUs     3m27.6s/5m30s 
+u1_restaurante   [  63% ] 00/07 VUs  3m27.5s/5m30s  3.50 iters/s
+
+running (3m31.8s), 16/23 VUs, 677 complete and 0 interrupted iterations
+totens           [  63% ] 16 VUs     3m28.6s/5m30s 
+u1_restaurante   [  63% ] 00/07 VUs  3m28.5s/5m30s  3.50 iters/s
+
+running (3m32.8s), 16/23 VUs, 680 complete and 0 interrupted iterations
+totens           [  64% ] 16 VUs     3m29.6s/5m30s 
+u1_restaurante   [  63% ] 00/07 VUs  3m29.5s/5m30s  3.50 iters/s
+
+running (3m33.8s), 16/23 VUs, 684 complete and 0 interrupted iterations
+totens           [  64% ] 16 VUs     3m30.6s/5m30s 
+u1_restaurante   [  64% ] 00/07 VUs  3m30.5s/5m30s  3.50 iters/s
+
+running (3m34.8s), 16/23 VUs, 687 complete and 0 interrupted iterations
+totens           [  64% ] 16 VUs     3m31.6s/5m30s 
+u1_restaurante   [  64% ] 00/07 VUs  3m31.5s/5m30s  3.50 iters/s
+
+running (3m35.8s), 16/23 VUs, 691 complete and 0 interrupted iterations
+totens           [  64% ] 16 VUs     3m32.6s/5m30s 
+u1_restaurante   [  64% ] 00/07 VUs  3m32.5s/5m30s  3.50 iters/s
+
+running (3m36.8s), 16/23 VUs, 694 complete and 0 interrupted iterations
+totens           [  65% ] 16 VUs     3m33.6s/5m30s 
+u1_restaurante   [  65% ] 00/07 VUs  3m33.5s/5m30s  3.50 iters/s
+
+running (3m37.8s), 16/23 VUs, 698 complete and 0 interrupted iterations
+totens           [  65% ] 16 VUs     3m34.6s/5m30s 
+u1_restaurante   [  65% ] 00/07 VUs  3m34.5s/5m30s  3.50 iters/s
+
+running (3m38.8s), 16/23 VUs, 701 complete and 0 interrupted iterations
+totens           [  65% ] 16 VUs     3m35.6s/5m30s 
+u1_restaurante   [  65% ] 00/07 VUs  3m35.5s/5m30s  3.50 iters/s
+
+running (3m39.8s), 16/23 VUs, 705 complete and 0 interrupted iterations
+totens           [  66% ] 16 VUs     3m36.6s/5m30s 
+u1_restaurante   [  66% ] 00/07 VUs  3m36.5s/5m30s  3.50 iters/s
+
+running (3m40.8s), 16/23 VUs, 708 complete and 0 interrupted iterations
+totens           [  66% ] 16 VUs     3m37.6s/5m30s 
+u1_restaurante   [  66% ] 00/07 VUs  3m37.5s/5m30s  3.50 iters/s
+
+running (3m41.8s), 16/23 VUs, 712 complete and 0 interrupted iterations
+totens           [  66% ] 16 VUs     3m38.6s/5m30s 
+u1_restaurante   [  66% ] 00/07 VUs  3m38.5s/5m30s  3.50 iters/s
+
+running (3m42.8s), 16/23 VUs, 715 complete and 0 interrupted iterations
+totens           [  67% ] 16 VUs     3m39.6s/5m30s 
+u1_restaurante   [  67% ] 00/07 VUs  3m39.5s/5m30s  3.50 iters/s
+
+running (3m43.8s), 16/23 VUs, 719 complete and 0 interrupted iterations
+totens           [  67% ] 16 VUs     3m40.6s/5m30s 
+u1_restaurante   [  67% ] 00/07 VUs  3m40.5s/5m30s  3.50 iters/s
+
+running (3m44.8s), 16/23 VUs, 722 complete and 0 interrupted iterations
+totens           [  67% ] 16 VUs     3m41.6s/5m30s 
+u1_restaurante   [  67% ] 00/07 VUs  3m41.5s/5m30s  3.50 iters/s
+
+running (3m45.8s), 16/23 VUs, 726 complete and 0 interrupted iterations
+totens           [  67% ] 16 VUs     3m42.6s/5m30s 
+u1_restaurante   [  67% ] 00/07 VUs  3m42.5s/5m30s  3.50 iters/s
+
+running (3m46.8s), 16/23 VUs, 729 complete and 0 interrupted iterations
+totens           [  68% ] 16 VUs     3m43.6s/5m30s 
+u1_restaurante   [  68% ] 00/07 VUs  3m43.5s/5m30s  3.50 iters/s
+
+running (3m47.8s), 16/23 VUs, 733 complete and 0 interrupted iterations
+totens           [  68% ] 16 VUs     3m44.6s/5m30s 
+u1_restaurante   [  68% ] 00/07 VUs  3m44.5s/5m30s  3.50 iters/s
+
+running (3m48.8s), 16/23 VUs, 736 complete and 0 interrupted iterations
+totens           [  68% ] 16 VUs     3m45.6s/5m30s 
+u1_restaurante   [  68% ] 00/07 VUs  3m45.5s/5m30s  3.50 iters/s
+
+running (3m49.8s), 16/23 VUs, 740 complete and 0 interrupted iterations
+totens           [  69% ] 16 VUs     3m46.6s/5m30s 
+u1_restaurante   [  69% ] 00/07 VUs  3m46.5s/5m30s  3.50 iters/s
+
+running (3m50.8s), 16/23 VUs, 743 complete and 0 interrupted iterations
+totens           [  69% ] 16 VUs     3m47.6s/5m30s 
+u1_restaurante   [  69% ] 00/07 VUs  3m47.5s/5m30s  3.50 iters/s
+
+running (3m51.8s), 16/23 VUs, 747 complete and 0 interrupted iterations
+totens           [  69% ] 16 VUs     3m48.6s/5m30s 
+u1_restaurante   [  69% ] 00/07 VUs  3m48.5s/5m30s  3.50 iters/s
+
+running (3m52.8s), 16/23 VUs, 750 complete and 0 interrupted iterations
+totens           [  70% ] 16 VUs     3m49.6s/5m30s 
+u1_restaurante   [  70% ] 00/07 VUs  3m49.5s/5m30s  3.50 iters/s
+
+running (3m53.8s), 16/23 VUs, 754 complete and 0 interrupted iterations
+totens           [  70% ] 16 VUs     3m50.6s/5m30s 
+u1_restaurante   [  70% ] 00/07 VUs  3m50.5s/5m30s  3.50 iters/s
+
+running (3m54.8s), 16/23 VUs, 757 complete and 0 interrupted iterations
+totens           [  70% ] 16 VUs     3m51.6s/5m30s 
+u1_restaurante   [  70% ] 00/07 VUs  3m51.5s/5m30s  3.50 iters/s
+
+running (3m55.8s), 16/23 VUs, 761 complete and 0 interrupted iterations
+totens           [  70% ] 16 VUs     3m52.6s/5m30s 
+u1_restaurante   [  70% ] 00/07 VUs  3m52.5s/5m30s  3.50 iters/s
+
+running (3m56.8s), 16/23 VUs, 764 complete and 0 interrupted iterations
+totens           [  71% ] 16 VUs     3m53.6s/5m30s 
+u1_restaurante   [  71% ] 00/07 VUs  3m53.5s/5m30s  3.50 iters/s
+
+running (3m57.8s), 16/23 VUs, 768 complete and 0 interrupted iterations
+totens           [  71% ] 16 VUs     3m54.6s/5m30s 
+u1_restaurante   [  71% ] 00/07 VUs  3m54.5s/5m30s  3.50 iters/s
+
+running (3m58.8s), 16/23 VUs, 771 complete and 0 interrupted iterations
+totens           [  71% ] 16 VUs     3m55.6s/5m30s 
+u1_restaurante   [  71% ] 00/07 VUs  3m55.5s/5m30s  3.50 iters/s
+
+running (3m59.8s), 16/23 VUs, 775 complete and 0 interrupted iterations
+totens           [  72% ] 16 VUs     3m56.6s/5m30s 
+u1_restaurante   [  72% ] 00/07 VUs  3m56.5s/5m30s  3.50 iters/s
+
+running (4m00.8s), 16/23 VUs, 778 complete and 0 interrupted iterations
+totens           [  72% ] 16 VUs     3m57.6s/5m30s 
+u1_restaurante   [  72% ] 00/07 VUs  3m57.5s/5m30s  3.50 iters/s
+
+running (4m01.8s), 16/23 VUs, 782 complete and 0 interrupted iterations
+totens           [  72% ] 16 VUs     3m58.6s/5m30s 
+u1_restaurante   [  72% ] 00/07 VUs  3m58.5s/5m30s  3.50 iters/s
+
+running (4m02.8s), 16/23 VUs, 785 complete and 0 interrupted iterations
+totens           [  73% ] 16 VUs     3m59.6s/5m30s 
+u1_restaurante   [  73% ] 00/07 VUs  3m59.5s/5m30s  3.50 iters/s
+
+running (4m03.8s), 16/23 VUs, 789 complete and 0 interrupted iterations
+totens           [  73% ] 16 VUs     4m00.6s/5m30s 
+u1_restaurante   [  73% ] 00/07 VUs  4m00.5s/5m30s  3.50 iters/s
+
+running (4m04.8s), 16/23 VUs, 792 complete and 0 interrupted iterations
+totens           [  73% ] 16 VUs     4m01.6s/5m30s 
+u1_restaurante   [  73% ] 00/07 VUs  4m01.5s/5m30s  3.50 iters/s
+
+running (4m05.8s), 16/23 VUs, 796 complete and 0 interrupted iterations
+totens           [  74% ] 16 VUs     4m02.6s/5m30s 
+u1_restaurante   [  73% ] 00/07 VUs  4m02.5s/5m30s  3.50 iters/s
+
+running (4m06.8s), 16/23 VUs, 799 complete and 0 interrupted iterations
+totens           [  74% ] 16 VUs     4m03.6s/5m30s 
+u1_restaurante   [  74% ] 00/07 VUs  4m03.5s/5m30s  3.50 iters/s
+
+running (4m07.8s), 16/23 VUs, 803 complete and 0 interrupted iterations
+totens           [  74% ] 16 VUs     4m04.6s/5m30s 
+u1_restaurante   [  74% ] 00/07 VUs  4m04.5s/5m30s  3.50 iters/s
+
+running (4m08.8s), 16/23 VUs, 806 complete and 0 interrupted iterations
+totens           [  74% ] 16 VUs     4m05.6s/5m30s 
+u1_restaurante   [  74% ] 00/07 VUs  4m05.5s/5m30s  3.50 iters/s
+
+running (4m09.8s), 16/23 VUs, 810 complete and 0 interrupted iterations
+totens           [  75% ] 16 VUs     4m06.6s/5m30s 
+u1_restaurante   [  75% ] 00/07 VUs  4m06.5s/5m30s  3.50 iters/s
+
+running (4m10.8s), 16/23 VUs, 813 complete and 0 interrupted iterations
+totens           [  75% ] 16 VUs     4m07.6s/5m30s 
+u1_restaurante   [  75% ] 00/07 VUs  4m07.5s/5m30s  3.50 iters/s
+
+running (4m11.8s), 16/23 VUs, 817 complete and 0 interrupted iterations
+totens           [  75% ] 16 VUs     4m08.6s/5m30s 
+u1_restaurante   [  75% ] 00/07 VUs  4m08.5s/5m30s  3.50 iters/s
+
+running (4m12.8s), 16/23 VUs, 820 complete and 0 interrupted iterations
+totens           [  76% ] 16 VUs     4m09.6s/5m30s 
+u1_restaurante   [  76% ] 00/07 VUs  4m09.5s/5m30s  3.50 iters/s
+
+running (4m13.8s), 16/23 VUs, 824 complete and 0 interrupted iterations
+totens           [  76% ] 16 VUs     4m10.6s/5m30s 
+u1_restaurante   [  76% ] 00/07 VUs  4m10.5s/5m30s  3.50 iters/s
+
+running (4m14.8s), 16/23 VUs, 827 complete and 0 interrupted iterations
+totens           [  76% ] 16 VUs     4m11.6s/5m30s 
+u1_restaurante   [  76% ] 00/07 VUs  4m11.5s/5m30s  3.50 iters/s
+
+running (4m15.8s), 16/23 VUs, 831 complete and 0 interrupted iterations
+totens           [  77% ] 16 VUs     4m12.6s/5m30s 
+u1_restaurante   [  77% ] 00/07 VUs  4m12.5s/5m30s  3.50 iters/s
+
+running (4m16.8s), 16/23 VUs, 834 complete and 0 interrupted iterations
+totens           [  77% ] 16 VUs     4m13.6s/5m30s 
+u1_restaurante   [  77% ] 00/07 VUs  4m13.5s/5m30s  3.50 iters/s
+
+running (4m17.8s), 16/23 VUs, 838 complete and 0 interrupted iterations
+totens           [  77% ] 16 VUs     4m14.6s/5m30s 
+u1_restaurante   [  77% ] 00/07 VUs  4m14.5s/5m30s  3.50 iters/s
+
+running (4m18.8s), 16/23 VUs, 841 complete and 0 interrupted iterations
+totens           [  77% ] 16 VUs     4m15.6s/5m30s 
+u1_restaurante   [  77% ] 00/07 VUs  4m15.5s/5m30s  3.50 iters/s
+
+running (4m19.8s), 16/23 VUs, 845 complete and 0 interrupted iterations
+totens           [  78% ] 16 VUs     4m16.6s/5m30s 
+u1_restaurante   [  78% ] 00/07 VUs  4m16.5s/5m30s  3.50 iters/s
+
+running (4m20.8s), 16/23 VUs, 848 complete and 0 interrupted iterations
+totens           [  78% ] 16 VUs     4m17.6s/5m30s 
+u1_restaurante   [  78% ] 00/07 VUs  4m17.5s/5m30s  3.50 iters/s
+
+running (4m21.8s), 16/23 VUs, 852 complete and 0 interrupted iterations
+totens           [  78% ] 16 VUs     4m18.6s/5m30s 
+u1_restaurante   [  78% ] 00/07 VUs  4m18.5s/5m30s  3.50 iters/s
+
+running (4m22.8s), 16/23 VUs, 855 complete and 0 interrupted iterations
+totens           [  79% ] 16 VUs     4m19.6s/5m30s 
+u1_restaurante   [  79% ] 00/07 VUs  4m19.5s/5m30s  3.50 iters/s
+
+running (4m23.8s), 16/23 VUs, 859 complete and 0 interrupted iterations
+totens           [  79% ] 16 VUs     4m20.6s/5m30s 
+u1_restaurante   [  79% ] 00/07 VUs  4m20.5s/5m30s  3.50 iters/s
+
+running (4m24.8s), 16/23 VUs, 862 complete and 0 interrupted iterations
+totens           [  79% ] 16 VUs     4m21.6s/5m30s 
+u1_restaurante   [  79% ] 00/07 VUs  4m21.5s/5m30s  3.50 iters/s
+
+running (4m25.8s), 16/23 VUs, 866 complete and 0 interrupted iterations
+totens           [  80% ] 16 VUs     4m22.6s/5m30s 
+u1_restaurante   [  80% ] 00/07 VUs  4m22.5s/5m30s  3.50 iters/s
+
+running (4m26.8s), 16/23 VUs, 869 complete and 0 interrupted iterations
+totens           [  80% ] 16 VUs     4m23.6s/5m30s 
+u1_restaurante   [  80% ] 00/07 VUs  4m23.5s/5m30s  3.50 iters/s
+
+running (4m27.8s), 16/23 VUs, 873 complete and 0 interrupted iterations
+totens           [  80% ] 16 VUs     4m24.6s/5m30s 
+u1_restaurante   [  80% ] 00/07 VUs  4m24.5s/5m30s  3.50 iters/s
+
+running (4m28.8s), 16/23 VUs, 876 complete and 0 interrupted iterations
+totens           [  80% ] 16 VUs     4m25.6s/5m30s 
+u1_restaurante   [  80% ] 00/07 VUs  4m25.5s/5m30s  3.50 iters/s
+
+running (4m29.8s), 16/23 VUs, 880 complete and 0 interrupted iterations
+totens           [  81% ] 16 VUs     4m26.6s/5m30s 
+u1_restaurante   [  81% ] 00/07 VUs  4m26.5s/5m30s  3.50 iters/s
+
+running (4m30.8s), 16/23 VUs, 883 complete and 0 interrupted iterations
+totens           [  81% ] 16 VUs     4m27.6s/5m30s 
+u1_restaurante   [  81% ] 00/07 VUs  4m27.5s/5m30s  3.50 iters/s
+
+running (4m31.8s), 16/23 VUs, 887 complete and 0 interrupted iterations
+totens           [  81% ] 16 VUs     4m28.6s/5m30s 
+u1_restaurante   [  81% ] 00/07 VUs  4m28.5s/5m30s  3.50 iters/s
+
+running (4m32.8s), 16/23 VUs, 890 complete and 0 interrupted iterations
+totens           [  82% ] 16 VUs     4m29.6s/5m30s 
+u1_restaurante   [  82% ] 00/07 VUs  4m29.5s/5m30s  3.50 iters/s
+
+running (4m33.8s), 16/23 VUs, 894 complete and 0 interrupted iterations
+totens           [  82% ] 16 VUs     4m30.6s/5m30s 
+u1_restaurante   [  82% ] 00/07 VUs  4m30.5s/5m30s  3.50 iters/s
+
+running (4m34.8s), 16/23 VUs, 913 complete and 0 interrupted iterations
+totens           [  82% ] 16 VUs     4m31.6s/5m30s 
+u1_restaurante   [  82% ] 00/07 VUs  4m31.5s/5m30s  3.50 iters/s
+
+running (4m35.8s), 16/23 VUs, 917 complete and 0 interrupted iterations
+totens           [  83% ] 16 VUs     4m32.6s/5m30s 
+u1_restaurante   [  83% ] 00/07 VUs  4m32.5s/5m30s  3.50 iters/s
+
+running (4m36.8s), 16/23 VUs, 920 complete and 0 interrupted iterations
+totens           [  83% ] 16 VUs     4m33.6s/5m30s 
+u1_restaurante   [  83% ] 00/07 VUs  4m33.5s/5m30s  3.50 iters/s
+
+running (4m37.8s), 16/23 VUs, 924 complete and 0 interrupted iterations
+totens           [  83% ] 16 VUs     4m34.6s/5m30s 
+u1_restaurante   [  83% ] 00/07 VUs  4m34.5s/5m30s  3.50 iters/s
+
+running (4m38.8s), 16/23 VUs, 927 complete and 0 interrupted iterations
+totens           [  84% ] 16 VUs     4m35.6s/5m30s 
+u1_restaurante   [  83% ] 00/07 VUs  4m35.5s/5m30s  3.50 iters/s
+
+running (4m39.8s), 16/23 VUs, 931 complete and 0 interrupted iterations
+totens           [  84% ] 16 VUs     4m36.6s/5m30s 
+u1_restaurante   [  84% ] 00/07 VUs  4m36.5s/5m30s  3.50 iters/s
+
+running (4m40.8s), 16/23 VUs, 934 complete and 0 interrupted iterations
+totens           [  84% ] 16 VUs     4m37.6s/5m30s 
+u1_restaurante   [  84% ] 00/07 VUs  4m37.5s/5m30s  3.50 iters/s
+
+running (4m41.8s), 16/23 VUs, 938 complete and 0 interrupted iterations
+totens           [  84% ] 16 VUs     4m38.6s/5m30s 
+u1_restaurante   [  84% ] 00/07 VUs  4m38.5s/5m30s  3.50 iters/s
+
+running (4m42.8s), 16/23 VUs, 941 complete and 0 interrupted iterations
+totens           [  85% ] 16 VUs     4m39.6s/5m30s 
+u1_restaurante   [  85% ] 00/07 VUs  4m39.5s/5m30s  3.50 iters/s
+
+running (4m43.8s), 16/23 VUs, 945 complete and 0 interrupted iterations
+totens           [  85% ] 16 VUs     4m40.6s/5m30s 
+u1_restaurante   [  85% ] 00/07 VUs  4m40.5s/5m30s  3.50 iters/s
+
+running (4m44.8s), 16/23 VUs, 948 complete and 0 interrupted iterations
+totens           [  85% ] 16 VUs     4m41.6s/5m30s 
+u1_restaurante   [  85% ] 00/07 VUs  4m41.5s/5m30s  3.50 iters/s
+
+running (4m45.8s), 16/23 VUs, 952 complete and 0 interrupted iterations
+totens           [  86% ] 16 VUs     4m42.6s/5m30s 
+u1_restaurante   [  86% ] 00/07 VUs  4m42.5s/5m30s  3.50 iters/s
+
+running (4m46.8s), 16/23 VUs, 955 complete and 0 interrupted iterations
+totens           [  86% ] 16 VUs     4m43.6s/5m30s 
+u1_restaurante   [  86% ] 00/07 VUs  4m43.5s/5m30s  3.50 iters/s
+
+running (4m47.8s), 16/23 VUs, 959 complete and 0 interrupted iterations
+totens           [  86% ] 16 VUs     4m44.6s/5m30s 
+u1_restaurante   [  86% ] 00/07 VUs  4m44.5s/5m30s  3.50 iters/s
+
+running (4m48.8s), 16/23 VUs, 962 complete and 0 interrupted iterations
+totens           [  87% ] 16 VUs     4m45.6s/5m30s 
+u1_restaurante   [  87% ] 00/07 VUs  4m45.5s/5m30s  3.50 iters/s
+
+running (4m49.8s), 16/23 VUs, 966 complete and 0 interrupted iterations
+totens           [  87% ] 16 VUs     4m46.6s/5m30s 
+u1_restaurante   [  87% ] 00/07 VUs  4m46.5s/5m30s  3.50 iters/s
+
+running (4m50.8s), 16/23 VUs, 969 complete and 0 interrupted iterations
+totens           [  87% ] 16 VUs     4m47.6s/5m30s 
+u1_restaurante   [  87% ] 00/07 VUs  4m47.5s/5m30s  3.50 iters/s
+
+running (4m51.8s), 16/23 VUs, 973 complete and 0 interrupted iterations
+totens           [  87% ] 16 VUs     4m48.6s/5m30s 
+u1_restaurante   [  87% ] 00/07 VUs  4m48.5s/5m30s  3.50 iters/s
+
+running (4m52.8s), 16/23 VUs, 976 complete and 0 interrupted iterations
+totens           [  88% ] 16 VUs     4m49.6s/5m30s 
+u1_restaurante   [  88% ] 00/07 VUs  4m49.5s/5m30s  3.50 iters/s
+
+running (4m53.8s), 16/23 VUs, 980 complete and 0 interrupted iterations
+totens           [  88% ] 16 VUs     4m50.6s/5m30s 
+u1_restaurante   [  88% ] 00/07 VUs  4m50.5s/5m30s  3.50 iters/s
+
+running (4m54.8s), 16/23 VUs, 983 complete and 0 interrupted iterations
+totens           [  88% ] 16 VUs     4m51.6s/5m30s 
+u1_restaurante   [  88% ] 00/07 VUs  4m51.5s/5m30s  3.50 iters/s
+
+running (4m55.8s), 16/23 VUs, 987 complete and 0 interrupted iterations
+totens           [  89% ] 16 VUs     4m52.6s/5m30s 
+u1_restaurante   [  89% ] 00/07 VUs  4m52.5s/5m30s  3.50 iters/s
+
+running (4m56.8s), 16/23 VUs, 990 complete and 0 interrupted iterations
+totens           [  89% ] 16 VUs     4m53.6s/5m30s 
+u1_restaurante   [  89% ] 00/07 VUs  4m53.5s/5m30s  3.50 iters/s
+
+running (4m57.8s), 16/23 VUs, 994 complete and 0 interrupted iterations
+totens           [  89% ] 16 VUs     4m54.6s/5m30s 
+u1_restaurante   [  89% ] 00/07 VUs  4m54.5s/5m30s  3.50 iters/s
+
+running (4m58.8s), 16/23 VUs, 997 complete and 0 interrupted iterations
+totens           [  90% ] 16 VUs     4m55.6s/5m30s 
+u1_restaurante   [  90% ] 00/07 VUs  4m55.5s/5m30s  3.50 iters/s
+
+running (4m59.8s), 16/23 VUs, 1001 complete and 0 interrupted iterations
+totens           [  90% ] 16 VUs     4m56.6s/5m30s 
+u1_restaurante   [  90% ] 00/07 VUs  4m56.5s/5m30s  3.50 iters/s
+
+running (5m00.8s), 16/23 VUs, 1004 complete and 0 interrupted iterations
+totens           [  90% ] 16 VUs     4m57.6s/5m30s 
+u1_restaurante   [  90% ] 00/07 VUs  4m57.5s/5m30s  3.50 iters/s
+
+running (5m01.8s), 16/23 VUs, 1008 complete and 0 interrupted iterations
+totens           [  90% ] 16 VUs     4m58.6s/5m30s 
+u1_restaurante   [  90% ] 00/07 VUs  4m58.5s/5m30s  3.50 iters/s
+
+running (5m02.8s), 16/23 VUs, 1011 complete and 0 interrupted iterations
+totens           [  91% ] 16 VUs     4m59.6s/5m30s 
+u1_restaurante   [  91% ] 00/07 VUs  4m59.5s/5m30s  3.50 iters/s
+
+running (5m03.8s), 16/23 VUs, 1015 complete and 0 interrupted iterations
+totens           [  91% ] 16 VUs     5m00.6s/5m30s 
+u1_restaurante   [  91% ] 00/07 VUs  5m00.5s/5m30s  3.50 iters/s
+
+running (5m04.8s), 16/23 VUs, 1018 complete and 0 interrupted iterations
+totens           [  91% ] 16 VUs     5m01.6s/5m30s 
+u1_restaurante   [  91% ] 00/07 VUs  5m01.5s/5m30s  3.50 iters/s
+
+running (5m05.8s), 16/23 VUs, 1022 complete and 0 interrupted iterations
+totens           [  92% ] 16 VUs     5m02.6s/5m30s 
+u1_restaurante   [  92% ] 00/07 VUs  5m02.5s/5m30s  3.50 iters/s
+
+running (5m06.8s), 16/23 VUs, 1025 complete and 0 interrupted iterations
+totens           [  92% ] 16 VUs     5m03.6s/5m30s 
+u1_restaurante   [  92% ] 00/07 VUs  5m03.5s/5m30s  3.50 iters/s
+
+running (5m07.8s), 16/23 VUs, 1029 complete and 0 interrupted iterations
+totens           [  92% ] 16 VUs     5m04.6s/5m30s 
+u1_restaurante   [  92% ] 00/07 VUs  5m04.5s/5m30s  3.50 iters/s
+
+running (5m08.8s), 16/23 VUs, 1032 complete and 0 interrupted iterations
+totens           [  93% ] 16 VUs     5m05.6s/5m30s 
+u1_restaurante   [  93% ] 00/07 VUs  5m05.5s/5m30s  3.50 iters/s
+
+running (5m09.8s), 16/23 VUs, 1036 complete and 0 interrupted iterations
+totens           [  93% ] 16 VUs     5m06.6s/5m30s 
+u1_restaurante   [  93% ] 00/07 VUs  5m06.5s/5m30s  3.50 iters/s
+
+running (5m10.8s), 16/23 VUs, 1039 complete and 0 interrupted iterations
+totens           [  93% ] 16 VUs     5m07.6s/5m30s 
+u1_restaurante   [  93% ] 00/07 VUs  5m07.5s/5m30s  3.50 iters/s
+
+running (5m11.8s), 16/23 VUs, 1043 complete and 0 interrupted iterations
+totens           [  94% ] 16 VUs     5m08.6s/5m30s 
+u1_restaurante   [  93% ] 00/07 VUs  5m08.5s/5m30s  3.50 iters/s
+
+running (5m12.8s), 16/23 VUs, 1046 complete and 0 interrupted iterations
+totens           [  94% ] 16 VUs     5m09.6s/5m30s 
+u1_restaurante   [  94% ] 00/07 VUs  5m09.5s/5m30s  3.50 iters/s
+
+running (5m13.8s), 16/23 VUs, 1050 complete and 0 interrupted iterations
+totens           [  94% ] 16 VUs     5m10.6s/5m30s 
+u1_restaurante   [  94% ] 00/07 VUs  5m10.5s/5m30s  3.50 iters/s
+
+running (5m14.8s), 16/23 VUs, 1053 complete and 0 interrupted iterations
+totens           [  94% ] 16 VUs     5m11.6s/5m30s 
+u1_restaurante   [  94% ] 00/07 VUs  5m11.5s/5m30s  3.50 iters/s
+
+running (5m15.8s), 16/23 VUs, 1057 complete and 0 interrupted iterations
+totens           [  95% ] 16 VUs     5m12.6s/5m30s 
+u1_restaurante   [  95% ] 00/07 VUs  5m12.5s/5m30s  3.50 iters/s
+
+running (5m16.8s), 16/23 VUs, 1060 complete and 0 interrupted iterations
+totens           [  95% ] 16 VUs     5m13.6s/5m30s 
+u1_restaurante   [  95% ] 00/07 VUs  5m13.5s/5m30s  3.50 iters/s
+
+running (5m17.8s), 16/23 VUs, 1064 complete and 0 interrupted iterations
+totens           [  95% ] 16 VUs     5m14.6s/5m30s 
+u1_restaurante   [  95% ] 00/07 VUs  5m14.5s/5m30s  3.50 iters/s
+
+running (5m18.8s), 16/23 VUs, 1067 complete and 0 interrupted iterations
+totens           [  96% ] 16 VUs     5m15.6s/5m30s 
+u1_restaurante   [  96% ] 00/07 VUs  5m15.5s/5m30s  3.50 iters/s
+
+running (5m19.8s), 16/23 VUs, 1071 complete and 0 interrupted iterations
+totens           [  96% ] 16 VUs     5m16.6s/5m30s 
+u1_restaurante   [  96% ] 00/07 VUs  5m16.5s/5m30s  3.50 iters/s
+
+running (5m20.8s), 16/23 VUs, 1074 complete and 0 interrupted iterations
+totens           [  96% ] 16 VUs     5m17.6s/5m30s 
+u1_restaurante   [  96% ] 00/07 VUs  5m17.5s/5m30s  3.50 iters/s
+
+running (5m21.8s), 16/23 VUs, 1078 complete and 0 interrupted iterations
+totens           [  97% ] 16 VUs     5m18.6s/5m30s 
+u1_restaurante   [  97% ] 00/07 VUs  5m18.5s/5m30s  3.50 iters/s
+
+running (5m22.8s), 16/23 VUs, 1081 complete and 0 interrupted iterations
+totens           [  97% ] 16 VUs     5m19.6s/5m30s 
+u1_restaurante   [  97% ] 00/07 VUs  5m19.5s/5m30s  3.50 iters/s
+
+running (5m23.8s), 16/23 VUs, 1085 complete and 0 interrupted iterations
+totens           [  97% ] 16 VUs     5m20.6s/5m30s 
+u1_restaurante   [  97% ] 00/07 VUs  5m20.5s/5m30s  3.50 iters/s
+
+running (5m24.8s), 16/23 VUs, 1088 complete and 0 interrupted iterations
+totens           [  97% ] 16 VUs     5m21.6s/5m30s 
+u1_restaurante   [  97% ] 00/07 VUs  5m21.5s/5m30s  3.50 iters/s
+
+running (5m25.8s), 16/23 VUs, 1092 complete and 0 interrupted iterations
+totens           [  98% ] 16 VUs     5m22.6s/5m30s 
+u1_restaurante   [  98% ] 00/07 VUs  5m22.5s/5m30s  3.50 iters/s
+
+running (5m26.8s), 16/23 VUs, 1095 complete and 0 interrupted iterations
+totens           [  98% ] 16 VUs     5m23.6s/5m30s 
+u1_restaurante   [  98% ] 00/07 VUs  5m23.5s/5m30s  3.50 iters/s
+
+running (5m27.8s), 16/23 VUs, 1099 complete and 0 interrupted iterations
+totens           [  98% ] 16 VUs     5m24.6s/5m30s 
+u1_restaurante   [  98% ] 00/07 VUs  5m24.5s/5m30s  3.50 iters/s
+
+running (5m28.8s), 16/23 VUs, 1102 complete and 0 interrupted iterations
+totens           [  99% ] 16 VUs     5m25.6s/5m30s 
+u1_restaurante   [  99% ] 00/07 VUs  5m25.5s/5m30s  3.50 iters/s
+
+running (5m29.8s), 16/23 VUs, 1106 complete and 0 interrupted iterations
+totens           [  99% ] 16 VUs     5m26.6s/5m30s 
+u1_restaurante   [  99% ] 00/07 VUs  5m26.5s/5m30s  3.50 iters/s
+
+running (5m30.8s), 16/23 VUs, 1109 complete and 0 interrupted iterations
+totens           [  99% ] 16 VUs     5m27.6s/5m30s 
+u1_restaurante   [  99% ] 00/07 VUs  5m27.5s/5m30s  3.50 iters/s
+
+running (5m31.8s), 16/23 VUs, 1113 complete and 0 interrupted iterations
+totens           [ 100% ] 16 VUs     5m28.6s/5m30s 
+u1_restaurante   [ 100% ] 00/07 VUs  5m28.5s/5m30s  3.50 iters/s
+
+running (5m32.8s), 16/23 VUs, 1116 complete and 0 interrupted iterations
+totens           [ 100% ] 16 VUs     5m29.6s/5m30s 
+u1_restaurante   [ 100% ] 00/07 VUs  5m29.5s/5m30s  3.50 iters/s
+
+u1 / perfil pico
+duração do teste: 333 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_u1_restaurante_ms                24.70 / 24.00 / 29.00 / 30.00 / 33.00 / 35.00
+  http_req_duration                      3.75 / 2.20 / 8.46 / 9.58 / 12.25 / 136
+
+Contadores e taxas
+  data_received                          3931550 (11797/s)
+  data_sent                              4169437 (12510/s)
+  fluxo_u1_restaurante_ok                100.00 %
+  http_req_failed                        0.00 %
+  http_reqs                              9162 (27.49/s)
+  iterations                             1118 (3.35/s)
+
+Thresholds
+  OK     fluxo_u1_restaurante_ms  p(95)<2000
+  OK     fluxo_u1_restaurante_ok  rate>0.99
+  OK     http_req_failed  rate<0.01
+
+RESULTADO: sem thresholds violados
+
+running (5m33.3s), 00/23 VUs, 1118 complete and 16 interrupted iterations
+totens         ✓ [ 100% ] 16 VUs     5m30s         
+u1_restaurante ✓ [ 100% ] 00/07 VUs  5m29.9s/5m30s  3.50 iters/s
+RESULTADO u1 pico codigo=0 duracao=346s log=resultados/u1-pico-2026-11-26T07-33-34.log

@@ -1,0 +1,31 @@
+g2 / perfil smoke
+duração do teste: 5.05 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_g2_lote_ms                       5037 / 5037 / 5037 / 5037 / 5037 / 5037
+  http_req_duration                      1.03 / 0.72 / 2.99 / 3.19 / 3.36 / 3.40
+
+Contadores e taxas
+  checks                                 100.00 %
+  data_received                          12125 (2402/s)
+  data_sent                              1627 (322/s)
+  fluxo_g2_lote_ok                       100.00 %
+  g2_falhas                              0.00 (0.00/s)
+  http_req_failed                        0.00 %
+  http_reqs                              10.00 (1.98/s)
+  iterations                             1.00 (0.20/s)
+
+Thresholds
+  OK     fluxo_g2_lote_ok  rate==1
+  OK     g2_falhas  count==0
+  OK     http_req_failed  rate<0.01
+
+RESULTADO: sem thresholds violados
+
+Lote de certificados (G2)
+  tamanho do lote            50
+  tempo até a fila esvaziar  5.0 s (0.1 min)
+  vazão                      598.1 certificados/min (9.97/s)
+  falhas                     0
+  extrapolação linear p/ 730 mil (D05): 20.3 h (0.8 dias) com um único trabalhador
+  (linear: ignora que o db.json cresce e que cada gravação reescreve o arquivo inteiro; o real tende a ser pior)

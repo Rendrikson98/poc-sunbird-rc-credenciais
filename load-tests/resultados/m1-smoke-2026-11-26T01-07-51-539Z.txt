@@ -1,0 +1,44 @@
+m1 / perfil smoke
+duração do teste: 32.58 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_g2_lote_ms                       5028 / 5028 / 5028 / 5028 / 5028 / 5028
+  fluxo_u1_restaurante_ms                27.80 / 27.00 / 35.00 / 38.50 / 41.30 / 42.00
+  http_req_duration                      12.20 / 3.76 / 18.53 / 80.89 / 97.76 / 107
+  m1_u1_ms                               27.87 / 27.00 / 35.00 / 38.80 / 42.16 / 43.00
+
+Contadores e taxas
+  checks                                 100.00 %
+  data_received                          274591 (8429/s)
+  data_sent                              167159 (5131/s)
+  fluxo_g2_lote_ok                       100.00 %
+  fluxo_u1_restaurante_ok                100.00 %
+  g2_falhas                              0.00 (0.00/s)
+  http_req_failed                        0.00 %
+  http_reqs                              206 (6.32/s)
+  iterations                             16.00 (0.49/s)
+
+Thresholds
+  OK     fluxo_g2_lote_ok  rate==1
+  OK     fluxo_u1_restaurante_ms  p(95)<2000
+  OK     fluxo_u1_restaurante_ok  rate>0.99
+  OK     g2_falhas  count==0
+  OK     http_req_failed  rate<0.01
+  OK     m1_u1_ms{fase:lote}  p(95)<2000
+  OK     m1_u1_ms{fase:pos}  max>=0
+
+RESULTADO: sem thresholds violados
+
+U1 durante e depois do lote (M1): comparar com o U1 pico isolado
+  lote   med 27 ms, p95 39 ms, máx 43 ms
+  pos    med 0 ms, p95 0 ms, máx 0 ms
+  (fase "lote" = primeiros 9 min; o tempo real do lote está abaixo)
+
+Lote de certificados (G2)
+  tamanho do lote            50
+  tempo até a fila esvaziar  5.0 s (0.1 min)
+  vazão                      597.7 certificados/min (9.96/s)
+  falhas                     0
+  extrapolação linear p/ 730 mil (D05): 20.4 h (0.8 dias) com um único trabalhador
+  (linear: ignora que o db.json cresce e que cada gravação reescreve o arquivo inteiro; o real tende a ser pior)
+

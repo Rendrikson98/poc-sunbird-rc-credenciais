@@ -1,0 +1,22 @@
+u4 / perfil estresse
+duração do teste: 619 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_u4_pdf_ms                        7662 / 660 / 28922 / 41797 / 60013 / 61887
+  fluxo_u4_validacao_ms                  5229 / 249 / 21642 / 29498 / 49792 / 84776
+  http_req_duration                      3116 / 146 / 7358 / 19735 / 46843 / 61160
+
+Contadores e taxas
+  data_received                          64757781 (104601/s)
+  data_sent                              1236139 (1997/s)
+  dropped_iterations                     2497 (4.03/s)
+  fluxo_u4_pdf_ok                        98.60 %
+  fluxo_u4_validacao_ok                  94.52 %
+  http_req_failed                        0.48 %
+  http_reqs                              7100 (11.47/s)
+  iterations                             3502 (5.66/s)
+
+Thresholds
+  (nenhum)
+
+RESULTADO: sem thresholds violados

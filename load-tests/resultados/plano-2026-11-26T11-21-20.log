@@ -1,0 +1,12 @@
+[2026-11-26 11:21:20] PLANO INICIO blocos: E (pausa 30s)
+[2026-11-26 11:21:20] BLOCO E INICIO
+[2026-11-26 11:21:20] SEED INICIO GE 5.000/5.000: node seed/ge-seed.mjs --alunos 5000 --concluintes 5000 --emitir-escolar
+[2026-11-26 11:21:46] SEED FIM GE 5.000/5.000 codigo=0 duracao=26s db.json=18.9MB
+[2026-11-26 11:21:46] SEED INICIO DPI 2.000 alunos: node seed/dpi-seed.mjs --alunos 2000
+[2026-11-26 11:21:47] SEED FIM DPI 2.000 alunos codigo=0 duracao=1s db.json=18.9MB
+[2026-11-26 11:21:47] EXEC INICIO m1 pico LOTE=5000
+[2026-11-26 11:35:09] EXEC FIM m1 pico LOTE=5000 codigo=0 duracao=802s (RESULTADO m1 pico codigo=0 duracao=796s log=resultados/m1-pico-2026-11-26T11-21-47.log)
+[2026-11-26 11:35:39] EXEC INICIO m2 soak 
+[2026-11-26 12:07:07] EXEC FIM m2 soak  codigo=0 duracao=1888s (RESULTADO m2 soak codigo=0 duracao=1882s log=resultados/m2-soak-2026-11-26T11-35-39.log)
+[2026-11-26 12:07:38] BLOCO E FIM duracao=46 min
+[2026-11-26 12:07:38] PLANO FIM duracao=46 min; execucoes ok: 2; problemas: 0

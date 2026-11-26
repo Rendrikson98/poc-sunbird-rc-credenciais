@@ -1,0 +1,26 @@
+g4 / perfil pico
+duração do teste: 333 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_g4_pdf_ms                        465 / 455 / 491 / 508 / 592 / 1170
+  fluxo_g4_validacao_ms                  61.06 / 27.00 / 136 / 149 / 190 / 698
+  http_req_duration                      94.14 / 8.77 / 451 / 467 / 502 / 2854
+
+Contadores e taxas
+  checks                                 100.00 %
+  data_received                          43492843 (130635/s)
+  data_sent                              780556 (2344/s)
+  fluxo_g4_pdf_ok                        100.00 %
+  fluxo_g4_validacao_ok                  100.00 %
+  http_req_failed                        0.00 %
+  http_reqs                              5670 (17.03/s)
+  iterations                             2519 (7.57/s)
+
+Thresholds
+  OK     fluxo_g4_pdf_ms  p(95)<5000
+  OK     fluxo_g4_pdf_ok  rate>0.99
+  OK     fluxo_g4_validacao_ms  p(95)<1000
+  OK     fluxo_g4_validacao_ok  rate>0.99
+  OK     http_req_failed  rate<0.01
+
+RESULTADO: sem thresholds violados

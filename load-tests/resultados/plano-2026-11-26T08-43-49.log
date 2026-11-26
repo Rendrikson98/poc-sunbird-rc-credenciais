@@ -1,0 +1,28 @@
+[2026-11-26 08:43:49] PLANO INICIO blocos: D (pausa 30s)
+[2026-11-26 08:43:49] BLOCO D INICIO
+[2026-11-26 08:43:49] SEED INICIO GE 20.000/20.000: node seed/ge-seed.mjs --alunos 20000 --concluintes 20000 --emitir-escolar
+[2026-11-26 08:48:46] SEED FIM GE 20.000/20.000 codigo=1 duracao=296s db.json=75.5MB
+[2026-11-26 08:48:46]   seed:     syscall: 'read'
+[2026-11-26 08:48:46]   seed:   }
+[2026-11-26 08:48:46]   seed: }
+[2026-11-26 08:48:46]   seed: 
+[2026-11-26 08:48:46]   seed: Node.js v22.23.5
+[2026-11-26 08:48:46] PULADO g1 pico  (seed anterior falhou)
+[2026-11-26 08:48:46] PULADO g3 pico  (seed anterior falhou)
+[2026-11-26 08:48:46] PULADO g2 pico  (seed anterior falhou)
+[2026-11-26 08:48:46] SEED INICIO GE 20.000/20.000 (para o G5): node seed/ge-seed.mjs --alunos 20000 --concluintes 20000 --emitir-escolar
+[2026-11-26 08:54:14] SEED FIM GE 20.000/20.000 (para o G5) codigo=1 duracao=328s db.json=75.5MB
+[2026-11-26 08:54:14]   seed:     syscall: 'read'
+[2026-11-26 08:54:14]   seed:   }
+[2026-11-26 08:54:14]   seed: }
+[2026-11-26 08:54:14]   seed: 
+[2026-11-26 08:54:14]   seed: Node.js v22.23.5
+[2026-11-26 08:54:14] PULADO g5 pico DURACAO=40m (seed anterior falhou)
+[2026-11-26 08:54:14] BLOCO D FIM duracao=10 min
+[2026-11-26 08:54:14] PLANO FIM duracao=10 min; execucoes ok: 0; problemas: 6
+[2026-11-26 08:54:14]   PROBLEMA: seed GE 20.000/20.000
+[2026-11-26 08:54:14]   PROBLEMA: g1 pico  (pulado)
+[2026-11-26 08:54:14]   PROBLEMA: g3 pico  (pulado)
+[2026-11-26 08:54:14]   PROBLEMA: g2 pico  (pulado)
+[2026-11-26 08:54:14]   PROBLEMA: seed GE 20.000/20.000 (para o G5)
+[2026-11-26 08:54:14]   PROBLEMA: g5 pico DURACAO=40m (pulado)

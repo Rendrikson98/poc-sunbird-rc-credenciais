@@ -1,0 +1,16 @@
+Gestão escolar em http://localhost:5070: 20000 alunos, 20000 concluintes, emitindo a Credencial Escolar
+desligar emissão automática... 0.1 s
+gerar CSVs... 0.2 s
+enviar matrículas 2026... 1.6 s
+enviar matrículas 2025... 6.5 s
+enviar frequência... 4.6 s
+enviar notas... 206.2 s
+enviar concluintes 2025... 10.6 s
+  {"matriculas":{"lidas":20000,"aceitas":20000,"rejeitadas":0},"matriculas2025":{"lidas":20000,"aceitas":20000,"rejeitadas":0},"frequencia":{"lidas":20000,"aceitas":20000,"rejeitadas":0},"notas":{"lidas":160000,"aceitas":160000,"rejeitadas":0},"concluintes":{"lidas":20000,"aceitas":20000,"rejeitadas":0}}
+disparar lote da Credencial Escolar... 2.3 s
+  lote 1: 20000 emissões na fila
+esperar a fila esvaziar... 70.7 s
+  contagem final: {"aguardando":0,"emitindo":0,"emitido":20000,"falha":0,"revogada":0}
+coletar ids das emissões... 83.2 s
+
+Total 448.9 s. db.json: 75.53 MB. Gravado .dados/ge-seed.json (20000 escolares, 20000 concluintes).

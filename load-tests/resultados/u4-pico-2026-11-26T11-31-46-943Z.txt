@@ -1,0 +1,25 @@
+u4 / perfil pico
+duração do teste: 333 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_u4_pdf_ms                        446 / 438 / 470 / 483 / 598 / 809
+  fluxo_u4_validacao_ms                  137 / 133 / 156 / 169 / 205 / 318
+  http_req_duration                      192 / 93.15 / 421 / 435 / 467 / 776
+
+Contadores e taxas
+  data_received                          20936481 (62929/s)
+  data_sent                              336586 (1012/s)
+  fluxo_u4_pdf_ok                        100.00 %
+  fluxo_u4_validacao_ok                  100.00 %
+  http_req_failed                        0.00 %
+  http_reqs                              1601 (4.81/s)
+  iterations                             943 (2.83/s)
+
+Thresholds
+  OK     fluxo_u4_pdf_ms  p(95)<5000
+  OK     fluxo_u4_pdf_ok  rate>0.99
+  OK     fluxo_u4_validacao_ms  p(95)<1000
+  OK     fluxo_u4_validacao_ok  rate>0.99
+  OK     http_req_failed  rate<0.01
+
+RESULTADO: sem thresholds violados

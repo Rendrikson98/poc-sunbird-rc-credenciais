@@ -1,0 +1,27 @@
+g5 / perfil pico
+duração do teste: 2433 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_g5_leitura_ms                    248 / 1.00 / 1.00 / 1.00 / 2.00 / 60003
+  g5_emissoes_lista_ms                   162 / 162 / 162 / 162 / 162 / 162
+  http_req_duration                      248 / 0.00 / 0.00 / 0.00 / 0.00 / 60002
+
+Contadores e taxas
+  checks                                 0.00 %
+  data_received                          795781 (327/s)
+  data_sent                              40482 (16.64/s)
+  dropped_iterations                     175 (0.07/s)
+  fluxo_g5_leitura_ok                    0.00 %
+  http_req_failed                        99.99 %
+  http_reqs                              72280 (29.71/s)
+  iterations                             72275 (29.71/s)
+
+Thresholds
+  OK     fluxo_g5_leitura_ms  p(95)<5000
+  FALHOU fluxo_g5_leitura_ok  rate>0.99
+  FALHOU http_req_failed  rate<0.01
+
+RESULTADO: REPROVADO (2 threshold(s))
+
+Lote durante as leituras (G5)
+  terminou dentro da janela  não (restavam undefined na fila)

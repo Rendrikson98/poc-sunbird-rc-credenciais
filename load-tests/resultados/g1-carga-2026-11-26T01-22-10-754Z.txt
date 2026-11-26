@@ -1,0 +1,22 @@
+g1 / perfil carga
+duração do teste: 360 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_g1_resgate_ms                    206 / 193 / 285 / 328 / 420 / 785
+  http_req_duration                      28.61 / 5.16 / 124 / 160 / 236 / 518
+
+Contadores e taxas
+  checks                                 100.00 %
+  data_received                          11405249 (31665/s)
+  data_sent                              3384304 (9396/s)
+  fluxo_g1_resgate_ok                    100.00 %
+  http_req_failed                        0.00 %
+  http_reqs                              9933 (27.58/s)
+  iterations                             1419 (3.94/s)
+
+Thresholds
+  OK     fluxo_g1_resgate_ms  p(95)<2000
+  OK     fluxo_g1_resgate_ok  rate>0.99
+  OK     http_req_failed  rate<0.01
+
+RESULTADO: sem thresholds violados

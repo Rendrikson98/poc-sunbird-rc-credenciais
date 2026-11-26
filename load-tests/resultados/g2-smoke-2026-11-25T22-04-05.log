@@ -1,0 +1,60 @@
+[22:04:11] k6 g2 smoke 
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: cenarios/g2.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 1 max VUs, 1h0m30s max duration (incl. graceful stop):
+              * g2_lote: 1 iterations shared among 1 VUs (maxDuration: 1h0m0s, gracefulStop: 30s)
+
+
+running (0h00m01.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m01.0s/1h0m0s  0/1 shared iters
+
+running (0h00m02.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m02.0s/1h0m0s  0/1 shared iters
+
+running (0h00m03.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m03.0s/1h0m0s  0/1 shared iters
+
+running (0h00m04.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m04.0s/1h0m0s  0/1 shared iters
+
+running (0h00m05.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+g2_lote   [   0% ] 1 VUs  0h00m05.0s/1h0m0s  0/1 shared iters
+time="2026-11-25T22:04:16-03:00" level=info msg="G2: lote 2 com 50 certificados em 5.0 s; contagem final {\"aguardando\":0,\"emitindo\":0,\"emitido\":50,\"falha\":0,\"revogada\":0}" source=console
+
+g2 / perfil smoke
+duração do teste: 5.04 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_g2_lote_ms                       5023 / 5023 / 5023 / 5023 / 5023 / 5023
+  http_req_duration                      1.08 / 0.91 / 1.47 / 2.26 / 2.88 / 3.04
+
+Contadores e taxas
+  checks                                 100.00 %
+  data_received                          12125 (2408/s)
+  data_sent                              1627 (323/s)
+  fluxo_g2_lote_ok                       100.00 %
+  g2_falhas                              0.00 (0.00/s)
+  http_req_failed                        0.00 %
+  http_reqs                              10.00 (1.99/s)
+  iterations                             1.00 (0.20/s)
+
+Thresholds
+  OK     fluxo_g2_lote_ok  rate==1
+  OK     g2_falhas  count==0
+  OK     http_req_failed  rate<0.01
+
+RESULTADO: sem thresholds violados
+\nLote de certificados (G2)\n  tamanho do lote            50\n  tempo até a fila esvaziar  5.0 s (0.1 min)\n  vazão                      598.4 certificados/min (9.97/s)\n  falhas                     0\n  extrapolação linear p/ 730 mil (D05): 20.3 h (0.8 dias) com um único trabalhador\n  (linear: ignora que o db.json cresce e que cada gravação reescreve o arquivo inteiro; o real tende a ser pior)\n
+running (0h00m05.0s), 0/1 VUs, 1 complete and 0 interrupted iterations
+g2_lote ✓ [ 100% ] 1 VUs  0h00m05.0s/1h0m0s  1/1 shared iters
+RESULTADO g2 smoke codigo=0 duracao=13s log=resultados/g2-smoke-2026-11-25T22-04-05.log

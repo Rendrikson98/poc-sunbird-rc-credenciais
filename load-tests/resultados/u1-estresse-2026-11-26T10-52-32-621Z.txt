@@ -1,0 +1,19 @@
+u1 / perfil estresse
+duração do teste: 634 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_u1_restaurante_ms                85.15 / 44.00 / 134 / 214 / 1146 / 4284
+  http_req_duration                      7.69 / 2.14 / 12.63 / 16.50 / 81.48 / 8197
+
+Contadores e taxas
+  data_received                          24789467 (39110/s)
+  data_sent                              24537503 (38713/s)
+  fluxo_u1_restaurante_ok                100.00 %
+  http_req_failed                        0.00 %
+  http_reqs                              67662 (107/s)
+  iterations                             6187 (9.76/s)
+
+Thresholds
+  (nenhum)
+
+RESULTADO: sem thresholds violados

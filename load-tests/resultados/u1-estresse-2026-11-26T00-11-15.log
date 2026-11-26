@@ -1,0 +1,593 @@
+[00:11:21] k6 u1 estresse 
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: cenarios/u1.js
+        output: -
+
+     scenarios: (100.00%) 2 scenarios, 294 max VUs, 10m30s max duration (incl. graceful stop):
+              * totens: 94 looping VUs for 10m0s (exec: totem)
+              * u1_restaurante: Up to 20.00 iterations/s for 10m0s over 5 stages (maxVUs: 40-200, gracefulStop: 30s)
+
+
+Init             [   0% ] 000/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [   6% ] 008/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  12% ] 016/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  17% ] 023/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  18% ] 024/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  22% ] 030/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  24% ] 032/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  25% ] 033/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  28% ] 037/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  30% ] 040/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  30% ] 040/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  30% ] 040/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  31% ] 041/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  31% ] 042/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  31% ] 042/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  31% ] 042/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  34% ] 046/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  36% ] 048/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  36% ] 048/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  36% ] 048/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  36% ] 048/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  36% ] 048/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  36% ] 048/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  36% ] 048/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  36% ] 048/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  36% ] 048/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  37% ] 050/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  40% ] 053/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  42% ] 056/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  42% ] 056/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  42% ] 056/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  42% ] 056/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  46% ] 061/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  48% ] 064/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  48% ] 064/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  51% ] 068/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  53% ] 071/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  54% ] 072/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  54% ] 072/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  54% ] 072/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  54% ] 072/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  54% ] 072/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  54% ] 073/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  57% ] 076/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  58% ] 078/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  59% ] 079/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  59% ] 079/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  59% ] 079/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  60% ] 080/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  60% ] 080/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  60% ] 080/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  60% ] 080/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  60% ] 080/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  60% ] 080/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  60% ] 080/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  60% ] 081/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  64% ] 086/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  65% ] 087/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  65% ] 087/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  65% ] 087/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  65% ] 087/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  65% ] 087/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  66% ] 089/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  66% ] 089/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  66% ] 089/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  66% ] 089/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  69% ] 092/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  70% ] 094/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  70% ] 094/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  71% ] 095/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  71% ] 095/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  71% ] 095/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  72% ] 097/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  74% ] 099/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  76% ] 102/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  76% ] 102/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  76% ] 102/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  76% ] 102/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  77% ] 103/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  80% ] 107/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  81% ] 109/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  82% ] 110/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  82% ] 110/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  82% ] 110/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  83% ] 111/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  83% ] 111/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  85% ] 114/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  86% ] 115/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  87% ] 117/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  88% ] 118/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  88% ] 118/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  88% ] 118/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  90% ] 121/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  91% ] 122/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  91% ] 122/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  92% ] 123/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  93% ] 124/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  93% ] 124/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  93% ] 124/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  93% ] 124/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  93% ] 124/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  93% ] 124/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  93% ] 125/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  93% ] 125/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  93% ] 125/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  94% ] 126/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  94% ] 126/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  94% ] 126/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  94% ] 126/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  94% ] 126/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  94% ] 126/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  94% ] 126/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  94% ] 126/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  94% ] 126/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  94% ] 126/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  94% ] 126/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  94% ] 126/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  94% ] 126/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  95% ] 127/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  95% ] 127/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  96% ] 128/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  96% ] 128/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  96% ] 128/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  96% ] 129/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  96% ] 129/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  96% ] 129/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  96% ] 129/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  97% ] 130/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  99% ] 132/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  99% ] 132/134 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Run              [ 100% ] setup()
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Run              [ 100% ] setup()
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Run              [ 100% ] setup()
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Run              [ 100% ] setup()
+totens           [   0% ]
+u1_restaurante   [   0% ]
+time="2026-11-26T00:13:39-03:00" level=warning msg="Request Failed" error="Post \"http://localhost:5050/api/oid4vc/oid4vc/offer\": dial tcp 127.0.0.1:5050: connectex: No connection could be made because the target machine actively refused it."
+
+Run              [ 100% ] setup()
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Run              [ 100% ] setup()
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Run              [ 100% ] setup()
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Run              [ 100% ] setup()
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+u1 / perfil estresse
+duração do teste: 3.95 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  http_req_duration                      0.00 / 0.00 / 0.00 / 0.00 / 0.00 / 0.00
+
+Contadores e taxas
+  data_received                          0.00 (0.00/s)
+  data_sent                              0.00 (0.00/s)
+  http_req_failed                        100.00 %
+  http_reqs                              1.00 (0.25/s)
+
+Thresholds
+  (nenhum)
+
+RESULTADO: sem thresholds violados
+
+Run              [ 100% ] setup()
+totens           [   0% ]
+u1_restaurante   [   0% ]
+time="2026-11-26T00:13:42-03:00" level=error msg="Uncaught (in promise) Error: [dpi_oferta] POST http://localhost:5050/api/oid4vc/oid4vc/offer -> HTTP 0 (dial: connection refused): \n\tat chamar (file:///C:/Users/rendr_eetxetv/OneDrive/%C3%81rea%20de%20Trabalho/poc-sunbird-rc/load-tests/lib/http.js:40:11(81))\n\tat post (file:///C:/Users/rendr_eetxetv/OneDrive/%C3%81rea%20de%20Trabalho/poc-sunbird-rc/load-tests/lib/http.js:47:49(13))\n\tat ofertaDpi (file:///C:/Users/rendr_eetxetv/OneDrive/%C3%81rea%20de%20Trabalho/poc-sunbird-rc/load-tests/lib/emissor.js:13:14(45))\n\tat setup (file:///C:/Users/rendr_eetxetv/OneDrive/%C3%81rea%20de%20Trabalho/poc-sunbird-rc/load-tests/cenarios/u1.js:35:82(23))\n" hint="unhandled script exception" source=stacktrace
+RESULTADO u1 estresse codigo=127 duracao=151s log=resultados/u1-estresse-2026-11-26T00-11-15.log

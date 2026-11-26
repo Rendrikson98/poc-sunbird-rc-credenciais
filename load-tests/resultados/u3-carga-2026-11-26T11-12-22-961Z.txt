@@ -1,0 +1,21 @@
+u3 / perfil carga
+duração do teste: 362 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_u3_candidatura_ms                28.86 / 29.00 / 34.00 / 36.00 / 38.00 / 38.00
+  http_req_duration                      7.59 / 3.18 / 10.78 / 13.35 / 77.76 / 91.03
+
+Contadores e taxas
+  data_received                          616738 (1702/s)
+  data_sent                              635559 (1754/s)
+  fluxo_u3_candidatura_ok                100.00 %
+  http_req_failed                        0.00 %
+  http_reqs                              430 (1.19/s)
+  iterations                             66.00 (0.18/s)
+
+Thresholds
+  OK     fluxo_u3_candidatura_ms  p(95)<2000
+  OK     fluxo_u3_candidatura_ok  rate>0.99
+  OK     http_req_failed  rate<0.01
+
+RESULTADO: sem thresholds violados

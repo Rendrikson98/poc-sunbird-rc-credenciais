@@ -1,0 +1,27 @@
+[2026-11-26 07:26:40] PLANO INICIO blocos: C (pausa 30s)
+[2026-11-26 07:26:40] BLOCO C INICIO
+[2026-11-26 07:26:40] SEED INICIO DPI 2.000 alunos: node seed/dpi-seed.mjs --alunos 2000
+[2026-11-26 07:26:41] SEED FIM DPI 2.000 alunos codigo=0 duracao=1s db.json=20.7MB
+[2026-11-26 07:26:41] EXEC INICIO u1 carga 
+[2026-11-26 07:33:04] EXEC FIM u1 carga  codigo=0 duracao=383s (RESULTADO u1 carga codigo=0 duracao=377s log=resultados/u1-carga-2026-11-26T07-26-41.log)
+[2026-11-26 07:33:34] EXEC INICIO u1 pico 
+[2026-11-26 07:39:26] EXEC FIM u1 pico  codigo=0 duracao=352s (RESULTADO u1 pico codigo=0 duracao=346s log=resultados/u1-pico-2026-11-26T07-33-34.log)
+[2026-11-26 07:39:56] EXEC INICIO u1 estresse 
+[2026-11-26 07:52:41] EXEC FIM u1 estresse  codigo=0 duracao=765s (RESULTADO u1 estresse codigo=0 duracao=759s log=resultados/u1-estresse-2026-11-26T07-39-56.log)
+[2026-11-26 07:53:11] EXEC INICIO u2 carga 
+[2026-11-26 07:59:27] EXEC FIM u2 carga  codigo=0 duracao=376s (RESULTADO u2 carga codigo=0 duracao=370s log=resultados/u2-carga-2026-11-26T07-53-11.log)
+[2026-11-26 07:59:57] EXEC INICIO u2 pico 
+[2026-11-26 08:05:42] EXEC FIM u2 pico  codigo=0 duracao=345s (RESULTADO u2 pico codigo=0 duracao=339s log=resultados/u2-pico-2026-11-26T07-59-57.log)
+[2026-11-26 08:06:12] EXEC INICIO u3 carga 
+[2026-11-26 08:12:30] EXEC FIM u3 carga  codigo=0 duracao=378s (RESULTADO u3 carga codigo=0 duracao=371s log=resultados/u3-carga-2026-11-26T08-06-13.log)
+[2026-11-26 08:13:00] EXEC INICIO u3 pico 
+[2026-11-26 08:18:47] EXEC FIM u3 pico  codigo=0 duracao=347s (RESULTADO u3 pico codigo=0 duracao=341s log=resultados/u3-pico-2026-11-26T08-13-00.log)
+[2026-11-26 08:19:17] EXEC INICIO u4 carga 
+[2026-11-26 08:25:36] EXEC FIM u4 carga  codigo=0 duracao=379s (RESULTADO u4 carga codigo=0 duracao=372s log=resultados/u4-carga-2026-11-26T08-19-17.log)
+[2026-11-26 08:26:06] EXEC INICIO u4 pico 
+[2026-11-26 08:31:54] EXEC FIM u4 pico  codigo=0 duracao=348s (RESULTADO u4 pico codigo=0 duracao=342s log=resultados/u4-pico-2026-11-26T08-26-06.log)
+[2026-11-26 08:32:24] EXEC INICIO u4 estresse 
+[2026-11-26 08:43:08] EXEC FIM u4 estresse  codigo=0 duracao=644s (RESULTADO u4 estresse codigo=0 duracao=638s log=resultados/u4-estresse-2026-11-26T08-32-24.log)
+[2026-11-26 08:43:38] BLOCO C FIM duracao=76 min
+[2026-11-26 08:43:38] PLANO FIM duracao=76 min; execucoes ok: 10; problemas: 0
+FIM True

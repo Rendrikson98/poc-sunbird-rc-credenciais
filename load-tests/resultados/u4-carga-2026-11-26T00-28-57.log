@@ -1,0 +1,53 @@
+[00:29:03] k6 u4 carga 
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: cenarios/u4.js
+        output: -
+
+     scenarios: (100.00%) 2 scenarios, 40 max VUs, 6m30s max duration (incl. graceful stop):
+              * u4_pdf: Up to 0.30 iterations/s for 6m0s over 2 stages (maxVUs: 2-20, exec: pdf, gracefulStop: 30s)
+              * u4_validacao: Up to 0.30 iterations/s for 6m0s over 2 stages (maxVUs: 2-20, exec: validacao, gracefulStop: 30s)
+
+
+Run            [ 100% ] setup()
+u4_pdf         [   0% ]
+u4_validacao   [   0% ]
+time="2026-11-26T00:29:05-03:00" level=warning msg="Request Failed" error="Post \"http://localhost:5050/api/credential/credentials/issue\": dial tcp 127.0.0.1:5050: connectex: No connection could be made because the target machine actively refused it."
+
+u4 / perfil carga
+duração do teste: 0.47 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_u4_pdf_ms                        0.00 / 0.00 / 0.00 / 0.00 / 0.00 / 0.00
+  fluxo_u4_validacao_ms                  0.00 / 0.00 / 0.00 / 0.00 / 0.00 / 0.00
+  http_req_duration                      0.00 / 0.00 / 0.00 / 0.00 / 0.00 / 0.00
+
+Contadores e taxas
+  data_received                          0.00 (0.00/s)
+  data_sent                              0.00 (0.00/s)
+  fluxo_u4_pdf_ok                        0.00 %
+  fluxo_u4_validacao_ok                  0.00 %
+  http_req_failed                        100.00 %
+  http_reqs                              1.00 (2.11/s)
+
+Thresholds
+  OK     fluxo_u4_pdf_ms  p(95)<5000
+  OK     fluxo_u4_pdf_ok  rate>0.99
+  OK     fluxo_u4_validacao_ms  p(95)<1000
+  OK     fluxo_u4_validacao_ok  rate>0.99
+  FALHOU http_req_failed  rate<0.01
+
+RESULTADO: REPROVADO (1 threshold(s))
+
+Run            [ 100% ] setup()
+u4_pdf         [   0% ]
+u4_validacao   [   0% ]
+time="2026-11-26T00:29:06-03:00" level=error msg="Error: [setup_dpi_diploma_emitir] POST http://localhost:5050/api/credential/credentials/issue -> HTTP 0 (dial: connection refused): \n\tat chamar (file:///C:/Users/rendr_eetxetv/OneDrive/%C3%81rea%20de%20Trabalho/poc-sunbird-rc/load-tests/lib/http.js:40:11(81))\n\tat post (file:///C:/Users/rendr_eetxetv/OneDrive/%C3%81rea%20de%20Trabalho/poc-sunbird-rc/load-tests/lib/http.js:47:49(13))\n\tat emitirDiploma (file:///C:/Users/rendr_eetxetv/OneDrive/%C3%81rea%20de%20Trabalho/poc-sunbird-rc/load-tests/lib/emissor.js:21:17(84))\n\tat file:///C:/Users/rendr_eetxetv/OneDrive/%C3%81rea%20de%20Trabalho/poc-sunbird-rc/load-tests/cenarios/u4.js:27:73(8)\n\tat map (native)\n\tat setup (file:///C:/Users/rendr_eetxetv/OneDrive/%C3%81rea%20de%20Trabalho/poc-sunbird-rc/load-tests/cenarios/u4.js:27:52(10))\n" hint="script exception" source=stacktrace
+RESULTADO u4 carga codigo=107 duracao=10s log=resultados/u4-carga-2026-11-26T00-28-57.log

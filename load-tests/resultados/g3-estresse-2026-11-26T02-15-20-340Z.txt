@@ -1,0 +1,16 @@
+g3 / perfil estresse
+duração do teste: 0.07 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  http_req_duration                      0.00 / 0.00 / 0.00 / 0.00 / 0.00 / 0.00
+
+Contadores e taxas
+  data_received                          0.00 (0.00/s)
+  data_sent                              0.00 (0.00/s)
+  http_req_failed                        100.00 %
+  http_reqs                              1.00 (14.78/s)
+
+Thresholds
+  (nenhum)
+
+RESULTADO: sem thresholds violados

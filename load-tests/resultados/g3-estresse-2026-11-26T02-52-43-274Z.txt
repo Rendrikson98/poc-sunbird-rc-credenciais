@@ -1,0 +1,20 @@
+g3 / perfil estresse
+duração do teste: 608 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_g3_validacao_ms                  25.22 / 25.00 / 29.00 / 32.00 / 37.00 / 139
+  http_req_duration                      4.48 / 2.55 / 9.33 / 10.20 / 12.54 / 273
+
+Contadores e taxas
+  checks                                 100.00 %
+  data_received                          41231650 (67808/s)
+  data_sent                              55683230 (91574/s)
+  fluxo_g3_validacao_ok                  100.00 %
+  http_req_failed                        0.00 %
+  http_reqs                              75245 (124/s)
+  iterations                             14999 (24.67/s)
+
+Thresholds
+  (nenhum)
+
+RESULTADO: sem thresholds violados

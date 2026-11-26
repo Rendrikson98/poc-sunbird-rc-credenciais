@@ -1,0 +1,20 @@
+g2 / perfil pico
+duração do teste: 3630 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  http_req_duration                      773 / 4.12 / 546 / 604 / 25752 / 34245
+
+Contadores e taxas
+  data_received                          1672673 (461/s)
+  data_sent                              395623 (109/s)
+  fluxo_g2_lote_ok                       0.00 %
+  g2_falhas                              0.00 (0.00/s)
+  http_req_failed                        0.00 %
+  http_reqs                              2081 (0.57/s)
+
+Thresholds
+  OK     fluxo_g2_lote_ok  rate==1
+  OK     g2_falhas  count==0
+  OK     http_req_failed  rate<0.01
+
+RESULTADO: sem thresholds violados

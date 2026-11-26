@@ -1,0 +1,20 @@
+u1 / perfil carga
+duração do teste: 1.28 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_u1_restaurante_ms                0.00 / 0.00 / 0.00 / 0.00 / 0.00 / 0.00
+  http_req_duration                      0.00 / 0.00 / 0.00 / 0.00 / 0.00 / 0.00
+
+Contadores e taxas
+  data_received                          0.00 (0.00/s)
+  data_sent                              0.00 (0.00/s)
+  fluxo_u1_restaurante_ok                0.00 %
+  http_req_failed                        100.00 %
+  http_reqs                              1.00 (0.78/s)
+
+Thresholds
+  OK     fluxo_u1_restaurante_ms  p(95)<2000
+  OK     fluxo_u1_restaurante_ok  rate>0.99
+  FALHOU http_req_failed  rate<0.01
+
+RESULTADO: REPROVADO (1 threshold(s))

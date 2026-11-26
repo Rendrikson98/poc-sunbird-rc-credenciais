@@ -1,0 +1,22 @@
+[2026-11-26 08:54:24] PLANO INICIO blocos: D (pausa 30s)
+[2026-11-26 08:54:24] BLOCO D INICIO
+[2026-11-26 08:54:24] SEED INICIO GE 20.000/20.000: node seed/ge-seed.mjs --alunos 20000 --concluintes 20000 --emitir-escolar
+[2026-11-26 09:01:25] SEED FIM GE 20.000/20.000 codigo=0 duracao=421s db.json=75.5MB
+[2026-11-26 09:01:25] EXEC INICIO g1 pico 
+[2026-11-26 09:07:13] EXEC FIM g1 pico  codigo=0 duracao=347s (RESULTADO g1 pico codigo=0 duracao=341s log=resultados/g1-pico-2026-11-26T09-01-26.log)
+[2026-11-26 09:07:43] EXEC INICIO g3 pico 
+[2026-11-26 09:13:38] EXEC FIM g3 pico  codigo=0 duracao=355s (RESULTADO g3 pico codigo=0 duracao=349s log=resultados/g3-pico-2026-11-26T09-07-43.log)
+[2026-11-26 09:14:09] EXEC INICIO g2 pico 
+[2026-11-26 10:14:53] EXEC FIM g2 pico  codigo=0 duracao=3644s (RESULTADO g2 pico codigo=0 duracao=3638s log=resultados/g2-pico-2026-11-26T09-14-09.log)
+[2026-11-26 10:15:23] SEED INICIO GE 20.000/20.000 (para o G5): node seed/ge-seed.mjs --alunos 20000 --concluintes 20000 --emitir-escolar
+[2026-11-26 10:20:52] SEED FIM GE 20.000/20.000 (para o G5) codigo=1 duracao=329s db.json=93.4MB
+[2026-11-26 10:20:52]   seed:     [Symbol(undici.error.UND_ERR_HEADERS_TIMEOUT)]: true
+[2026-11-26 10:20:52]   seed:   }
+[2026-11-26 10:20:52]   seed: }
+[2026-11-26 10:20:52]   seed: 
+[2026-11-26 10:20:52]   seed: Node.js v22.23.5
+[2026-11-26 10:20:52] PULADO g5 pico DURACAO=40m (seed anterior falhou)
+[2026-11-26 10:20:52] BLOCO D FIM duracao=86 min
+[2026-11-26 10:20:52] PLANO FIM duracao=86 min; execucoes ok: 3; problemas: 2
+[2026-11-26 10:20:53]   PROBLEMA: seed GE 20.000/20.000 (para o G5)
+[2026-11-26 10:20:53]   PROBLEMA: g5 pico DURACAO=40m (pulado)

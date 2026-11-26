@@ -1,0 +1,176 @@
+[22:09:07] k6 u1 smoke 
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: cenarios/u1.js
+        output: -
+
+     scenarios: (100.00%) 2 scenarios, 21 max VUs, 1m0s max duration (incl. graceful stop):
+              * totens: 1 looping VUs for 30s (exec: totem)
+              * u1_restaurante: 0.50 iterations/s for 30s (maxVUs: 2-20, gracefulStop: 30s)
+
+
+Run              [ 100% ] setup()
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Run              [ 100% ] setup()
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Run              [ 100% ] setup()
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+running (0m03.4s), 01/03 VUs, 1 complete and 0 interrupted iterations
+totens           [   3% ] 1 VUs      00.9s/30s 
+u1_restaurante   [   3% ] 00/02 VUs  00.9s/30s  0.50 iters/s
+
+running (0m04.4s), 01/03 VUs, 1 complete and 0 interrupted iterations
+totens           [   6% ] 1 VUs      01.9s/30s 
+u1_restaurante   [   6% ] 00/02 VUs  01.9s/30s  0.50 iters/s
+
+running (0m05.4s), 01/03 VUs, 2 complete and 0 interrupted iterations
+totens           [  10% ] 1 VUs      02.9s/30s 
+u1_restaurante   [  10% ] 00/02 VUs  02.9s/30s  0.50 iters/s
+
+running (0m06.4s), 01/03 VUs, 2 complete and 0 interrupted iterations
+totens           [  13% ] 1 VUs      03.9s/30s 
+u1_restaurante   [  13% ] 00/02 VUs  03.9s/30s  0.50 iters/s
+
+running (0m07.4s), 01/03 VUs, 3 complete and 0 interrupted iterations
+totens           [  16% ] 1 VUs      04.9s/30s 
+u1_restaurante   [  16% ] 00/02 VUs  04.9s/30s  0.50 iters/s
+
+running (0m08.4s), 01/03 VUs, 3 complete and 0 interrupted iterations
+totens           [  20% ] 1 VUs      05.9s/30s 
+u1_restaurante   [  20% ] 00/02 VUs  05.9s/30s  0.50 iters/s
+
+running (0m09.4s), 01/03 VUs, 4 complete and 0 interrupted iterations
+totens           [  23% ] 1 VUs      06.9s/30s 
+u1_restaurante   [  23% ] 00/02 VUs  06.9s/30s  0.50 iters/s
+
+running (0m10.4s), 01/03 VUs, 4 complete and 0 interrupted iterations
+totens           [  26% ] 1 VUs      07.9s/30s 
+u1_restaurante   [  26% ] 00/02 VUs  07.9s/30s  0.50 iters/s
+
+running (0m11.4s), 01/03 VUs, 5 complete and 0 interrupted iterations
+totens           [  30% ] 1 VUs      08.9s/30s 
+u1_restaurante   [  30% ] 00/02 VUs  08.9s/30s  0.50 iters/s
+
+running (0m12.4s), 01/03 VUs, 5 complete and 0 interrupted iterations
+totens           [  33% ] 1 VUs      09.9s/30s 
+u1_restaurante   [  33% ] 00/02 VUs  09.9s/30s  0.50 iters/s
+
+running (0m13.4s), 01/03 VUs, 6 complete and 0 interrupted iterations
+totens           [  36% ] 1 VUs      10.9s/30s 
+u1_restaurante   [  36% ] 00/02 VUs  10.9s/30s  0.50 iters/s
+
+running (0m14.4s), 01/03 VUs, 6 complete and 0 interrupted iterations
+totens           [  40% ] 1 VUs      11.9s/30s 
+u1_restaurante   [  40% ] 00/02 VUs  11.9s/30s  0.50 iters/s
+
+running (0m15.4s), 01/03 VUs, 7 complete and 0 interrupted iterations
+totens           [  43% ] 1 VUs      12.9s/30s 
+u1_restaurante   [  43% ] 00/02 VUs  12.9s/30s  0.50 iters/s
+
+running (0m16.4s), 01/03 VUs, 7 complete and 0 interrupted iterations
+totens           [  46% ] 1 VUs      13.9s/30s 
+u1_restaurante   [  46% ] 00/02 VUs  13.9s/30s  0.50 iters/s
+
+running (0m17.4s), 01/03 VUs, 8 complete and 0 interrupted iterations
+totens           [  50% ] 1 VUs      14.9s/30s 
+u1_restaurante   [  50% ] 00/02 VUs  14.9s/30s  0.50 iters/s
+
+running (0m18.4s), 01/03 VUs, 8 complete and 0 interrupted iterations
+totens           [  53% ] 1 VUs      15.9s/30s 
+u1_restaurante   [  53% ] 00/02 VUs  15.9s/30s  0.50 iters/s
+
+running (0m19.4s), 01/03 VUs, 9 complete and 0 interrupted iterations
+totens           [  56% ] 1 VUs      16.9s/30s 
+u1_restaurante   [  56% ] 00/02 VUs  16.9s/30s  0.50 iters/s
+
+running (0m20.4s), 01/03 VUs, 9 complete and 0 interrupted iterations
+totens           [  60% ] 1 VUs      17.9s/30s 
+u1_restaurante   [  60% ] 00/02 VUs  17.9s/30s  0.50 iters/s
+
+running (0m21.4s), 01/03 VUs, 10 complete and 0 interrupted iterations
+totens           [  63% ] 1 VUs      18.9s/30s 
+u1_restaurante   [  63% ] 00/02 VUs  18.9s/30s  0.50 iters/s
+
+running (0m22.4s), 01/03 VUs, 10 complete and 0 interrupted iterations
+totens           [  66% ] 1 VUs      19.9s/30s 
+u1_restaurante   [  66% ] 00/02 VUs  19.9s/30s  0.50 iters/s
+
+running (0m23.4s), 01/03 VUs, 11 complete and 0 interrupted iterations
+totens           [  70% ] 1 VUs      20.9s/30s 
+u1_restaurante   [  70% ] 00/02 VUs  20.9s/30s  0.50 iters/s
+
+running (0m24.4s), 01/03 VUs, 11 complete and 0 interrupted iterations
+totens           [  73% ] 1 VUs      21.9s/30s 
+u1_restaurante   [  73% ] 00/02 VUs  21.9s/30s  0.50 iters/s
+
+running (0m25.4s), 01/03 VUs, 12 complete and 0 interrupted iterations
+totens           [  76% ] 1 VUs      22.9s/30s 
+u1_restaurante   [  76% ] 00/02 VUs  22.9s/30s  0.50 iters/s
+
+running (0m26.4s), 01/03 VUs, 12 complete and 0 interrupted iterations
+totens           [  80% ] 1 VUs      23.9s/30s 
+u1_restaurante   [  80% ] 00/02 VUs  23.9s/30s  0.50 iters/s
+
+running (0m27.4s), 01/03 VUs, 13 complete and 0 interrupted iterations
+totens           [  83% ] 1 VUs      24.9s/30s 
+u1_restaurante   [  83% ] 00/02 VUs  24.9s/30s  0.50 iters/s
+
+running (0m28.4s), 01/03 VUs, 13 complete and 0 interrupted iterations
+totens           [  86% ] 1 VUs      25.9s/30s 
+u1_restaurante   [  86% ] 00/02 VUs  25.9s/30s  0.50 iters/s
+
+running (0m29.4s), 01/03 VUs, 14 complete and 0 interrupted iterations
+totens           [  90% ] 1 VUs      26.9s/30s 
+u1_restaurante   [  90% ] 00/02 VUs  26.9s/30s  0.50 iters/s
+
+running (0m30.4s), 01/03 VUs, 14 complete and 0 interrupted iterations
+totens           [  93% ] 1 VUs      27.9s/30s 
+u1_restaurante   [  93% ] 00/02 VUs  27.9s/30s  0.50 iters/s
+
+running (0m31.4s), 01/03 VUs, 15 complete and 0 interrupted iterations
+totens           [  96% ] 1 VUs      28.9s/30s 
+u1_restaurante   [  96% ] 00/02 VUs  28.9s/30s  0.50 iters/s
+
+running (0m32.4s), 01/03 VUs, 15 complete and 0 interrupted iterations
+totens           [ 100% ] 1 VUs      29.9s/30s 
+u1_restaurante   [ 100% ] 00/02 VUs  29.9s/30s  0.50 iters/s
+
+u1 / perfil smoke
+duração do teste: 32.57 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_u1_restaurante_ms                26.13 / 27.00 / 29.60 / 30.00 / 30.00 / 30.00
+  http_req_duration                      12.54 / 3.90 / 40.94 / 80.59 / 102 / 126
+
+Contadores e taxas
+  data_received                          262466 (8059/s)
+  data_sent                              165532 (5083/s)
+  fluxo_u1_restaurante_ok                100.00 %
+  http_req_failed                        0.00 %
+  http_reqs                              196 (6.02/s)
+  iterations                             15.00 (0.46/s)
+
+Thresholds
+  OK     fluxo_u1_restaurante_ms  p(95)<2000
+  OK     fluxo_u1_restaurante_ok  rate>0.99
+  OK     http_req_failed  rate<0.01
+
+RESULTADO: sem thresholds violados
+
+running (0m32.6s), 00/03 VUs, 15 complete and 1 interrupted iterations
+totens         ✓ [ 100% ] 1 VUs      30s 
+u1_restaurante ✓ [ 100% ] 00/02 VUs  30s  0.50 iters/s
+RESULTADO u1 smoke codigo=0 duracao=41s log=resultados/u1-smoke-2026-11-25T22-09-01.log

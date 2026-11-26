@@ -1,0 +1,26 @@
+g5 / perfil smoke
+duração do teste: 30.03 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_g5_leitura_ms                    9.88 / 6.00 / 12.50 / 25.25 / 54.65 / 62.00
+  g5_aluno_detalhe_ms                    1.00 / 1.00 / 1.60 / 1.80 / 1.96 / 2.00
+  g5_alunos_lista_ms                     16.14 / 10.00 / 31.00 / 46.00 / 58.00 / 61.00
+  g5_config_ms                           0.43 / 0.00 / 1.00 / 1.00 / 1.00 / 1.00
+  g5_emissoes_lista_ms                   3.89 / 4.00 / 6.00 / 6.00 / 6.00 / 6.00
+  http_req_duration                      3.31 / 0.78 / 5.91 / 9.04 / 40.08 / 57.47
+
+Contadores e taxas
+  checks                                 100.00 %
+  data_received                          231710 (7717/s)
+  data_sent                              4817 (160/s)
+  fluxo_g5_leitura_ok                    100.00 %
+  http_req_failed                        0.00 %
+  http_reqs                              38.00 (1.27/s)
+  iterations                             17.00 (0.57/s)
+
+Thresholds
+  OK     fluxo_g5_leitura_ms  p(95)<2000
+  OK     fluxo_g5_leitura_ok  rate>0.99
+  OK     http_req_failed  rate<0.01
+
+RESULTADO: sem thresholds violados

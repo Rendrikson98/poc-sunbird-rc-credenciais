@@ -1,0 +1,26 @@
+g4 / perfil smoke
+duração do teste: 31.05 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_g4_pdf_ms                        437 / 434 / 444 / 464 / 498 / 507
+  fluxo_g4_validacao_ms                  133 / 135 / 160 / 174 / 204 / 211
+  http_req_duration                      99.41 / 6.41 / 428 / 437 / 454 / 506
+
+Contadores e taxas
+  checks                                 100.00 %
+  data_received                          629072 (20258/s)
+  data_sent                              12449 (401/s)
+  fluxo_g4_pdf_ok                        100.00 %
+  fluxo_g4_validacao_ok                  100.00 %
+  http_req_failed                        0.00 %
+  http_reqs                              87.00 (2.80/s)
+  iterations                             31.00 (1.00/s)
+
+Thresholds
+  OK     fluxo_g4_pdf_ms  p(95)<5000
+  OK     fluxo_g4_pdf_ok  rate>0.99
+  OK     fluxo_g4_validacao_ms  p(95)<1000
+  OK     fluxo_g4_validacao_ok  rate>0.99
+  OK     http_req_failed  rate<0.01
+
+RESULTADO: sem thresholds violados

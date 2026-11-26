@@ -1,0 +1,21 @@
+u2 / perfil pico
+duração do teste: 330 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_u2_resgate_ms                    131 / 129 / 141 / 151 / 169 / 228
+  http_req_duration                      17.26 / 7.44 / 75.28 / 80.46 / 91.60 / 161
+
+Contadores e taxas
+  data_received                          9345226 (28325/s)
+  data_sent                              4684562 (14199/s)
+  fluxo_u2_resgate_ok                    100.00 %
+  http_req_failed                        0.00 %
+  http_reqs                              5509 (16.70/s)
+  iterations                             787 (2.39/s)
+
+Thresholds
+  OK     fluxo_u2_resgate_ms  p(95)<5000
+  OK     fluxo_u2_resgate_ok  rate>0.99
+  OK     http_req_failed  rate<0.01
+
+RESULTADO: sem thresholds violados

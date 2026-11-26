@@ -1,0 +1,23 @@
+g1 / perfil pico
+duração do teste: 333 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_g1_resgate_ms                    2040 / 1871 / 3125 / 3595 / 4497 / 6657
+  http_req_duration                      290 / 60.59 / 959 / 1632 / 2204 / 4334
+
+Contadores e taxas
+  checks                                 100.00 %
+  data_received                          32597944 (97906/s)
+  data_sent                              9673523 (29054/s)
+  dropped_iterations                     38.00 (0.11/s)
+  fluxo_g1_resgate_ok                    100.00 %
+  http_req_failed                        0.00 %
+  http_reqs                              28392 (85.27/s)
+  iterations                             4056 (12.18/s)
+
+Thresholds
+  OK     fluxo_g1_resgate_ms  p(95)<5000
+  OK     fluxo_g1_resgate_ok  rate>0.99
+  OK     http_req_failed  rate<0.01
+
+RESULTADO: sem thresholds violados

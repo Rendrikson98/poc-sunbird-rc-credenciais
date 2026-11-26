@@ -1,0 +1,23 @@
+g4 / perfil estresse
+duração do teste: 633 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_g4_pdf_ms                        7803 / 2733 / 17612 / 19915 / 45011 / 57779
+  fluxo_g4_validacao_ms                  5878 / 2424 / 9212 / 22691 / 60008 / 63708
+  http_req_duration                      2747 / 132 / 5845 / 15076 / 50310 / 60006
+
+Contadores e taxas
+  checks                                 95.69 %
+  data_received                          120824998 (190916/s)
+  data_sent                              2519737 (3981/s)
+  dropped_iterations                     1210 (1.91/s)
+  fluxo_g4_pdf_ok                        97.17 %
+  fluxo_g4_validacao_ok                  95.02 %
+  http_req_failed                        1.55 %
+  http_reqs                              18345 (28.99/s)
+  iterations                             7788 (12.31/s)
+
+Thresholds
+  (nenhum)
+
+RESULTADO: sem thresholds violados

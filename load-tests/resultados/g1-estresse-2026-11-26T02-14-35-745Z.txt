@@ -1,0 +1,20 @@
+g1 / perfil estresse
+duração do teste: 600 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_g1_resgate_ms                    1.06 / 1.00 / 2.00 / 2.00 / 2.00 / 28.00
+  http_req_duration                      0.00 / 0.00 / 0.00 / 0.00 / 0.00 / 0.00
+
+Contadores e taxas
+  checks                                 0.00 %
+  data_received                          0.00 (0.00/s)
+  data_sent                              0.00 (0.00/s)
+  fluxo_g1_resgate_ok                    0.00 %
+  http_req_failed                        100.00 %
+  http_reqs                              13500 (22.50/s)
+  iterations                             13500 (22.50/s)
+
+Thresholds
+  (nenhum)
+
+RESULTADO: sem thresholds violados

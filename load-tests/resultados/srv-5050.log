@@ -1,0 +1,12 @@
+
+  Console de Credenciais (POC) rodando em:
+    http://localhost:5050
+
+  Proxy de API:
+    /api/identity/*  ->  http://localhost:3332
+    /api/schema/*  ->  http://localhost:3333
+    /api/credential/*  ->  http://localhost:3000
+    /api/oid4vc/*  ->  http://localhost:3400
+
+  Na UI, abra "Configurações" e clique em "Usar proxy (/api/*)".
+

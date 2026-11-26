@@ -1,0 +1,21 @@
+u1 / perfil pico
+duração do teste: 333 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_u1_restaurante_ms                24.70 / 24.00 / 29.00 / 30.00 / 33.00 / 35.00
+  http_req_duration                      3.75 / 2.20 / 8.46 / 9.58 / 12.25 / 136
+
+Contadores e taxas
+  data_received                          3931550 (11797/s)
+  data_sent                              4169437 (12510/s)
+  fluxo_u1_restaurante_ok                100.00 %
+  http_req_failed                        0.00 %
+  http_reqs                              9162 (27.49/s)
+  iterations                             1118 (3.35/s)
+
+Thresholds
+  OK     fluxo_u1_restaurante_ms  p(95)<2000
+  OK     fluxo_u1_restaurante_ok  rate>0.99
+  OK     http_req_failed  rate<0.01
+
+RESULTADO: sem thresholds violados

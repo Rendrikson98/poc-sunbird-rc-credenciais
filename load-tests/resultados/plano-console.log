@@ -1,0 +1,114 @@
+[2026-11-25 22:15:37] PLANO INICIO blocos: A B C D E (pausa 30s)
+[2026-11-25 22:15:37] BLOCO A INICIO
+[2026-11-25 22:15:38] SEED INICIO GE 5.000/5.000: node seed/ge-seed.mjs --alunos 5000 --concluintes 5000 --emitir-escolar
+[2026-11-25 22:16:04] SEED FIM GE 5.000/5.000 codigo=0 duracao=25s db.json=18.9MB
+[2026-11-25 22:16:04] EXEC INICIO g1 carga 
+[2026-11-25 22:22:18] EXEC FIM g1 carga  codigo=0 duracao=374s (RESULTADO g1 carga codigo=0 duracao=368s log=resultados/g1-carga-2026-11-25T22-16-04.log)
+[2026-11-25 22:22:48] EXEC INICIO g3 carga 
+[2026-11-25 22:29:08] EXEC FIM g3 carga  codigo=0 duracao=380s (RESULTADO g3 carga codigo=0 duracao=374s log=resultados/g3-carga-2026-11-25T22-22-48.log)
+[2026-11-25 22:29:39] EXEC INICIO g2 carga 
+[2026-11-25 22:41:22] EXEC FIM g2 carga  codigo=0 duracao=703s (RESULTADO g2 carga codigo=0 duracao=697s log=resultados/g2-carga-2026-11-25T22-29-39.log)
+[2026-11-25 22:41:52] EXEC INICIO g4 carga 
+[2026-11-25 22:48:10] EXEC FIM g4 carga  codigo=0 duracao=377s (RESULTADO g4 carga codigo=0 duracao=371s log=resultados/g4-carga-2026-11-25T22-41-52.log)
+[2026-11-25 22:48:40] EXEC INICIO g4 pico 
+[2026-11-25 22:54:27] EXEC FIM g4 pico  codigo=0 duracao=347s (RESULTADO g4 pico codigo=0 duracao=341s log=resultados/g4-pico-2026-11-25T22-48-40.log)
+[2026-11-25 22:54:57] EXEC INICIO g4 estresse 
+[2026-11-25 23:03:58] EXEC FIM g4 estresse  codigo=1 duracao=541s (RESULTADO g4 estresse codigo=1 duracao=535s log=resultados/g4-estresse-2026-11-25T22-54-57.log)
+[2026-11-25 23:04:29] EXEC INICIO g1 estresse 
+[2026-11-25 23:14:43] EXEC FIM g1 estresse  codigo=0 duracao=614s (RESULTADO g1 estresse codigo=0 duracao=608s log=resultados/g1-estresse-2026-11-25T23-04-29.log)
+[2026-11-25 23:15:13] EXEC INICIO g3 estresse 
+[2026-11-25 23:15:28] EXEC FIM g3 estresse  codigo=127 duracao=14s (RESULTADO g3 estresse codigo=127 duracao=7s log=resultados/g3-estresse-2026-11-25T23-15-13.log)
+[2026-11-25 23:15:58] BLOCO A FIM duracao=60 min
+[2026-11-25 23:15:58] BLOCO B INICIO
+[2026-11-25 23:15:58] SEED INICIO GE 5.000/5.000 (G5 consome os concluintes): node seed/ge-seed.mjs --alunos 5000 --concluintes 5000 --emitir-escolar
+[2026-11-25 23:15:58] SEED FIM GE 5.000/5.000 (G5 consome os concluintes) codigo=1 duracao=0s db.json=26.4MB
+[2026-11-25 23:15:59]   seed:     ]
+[2026-11-25 23:15:59]   seed:   }
+[2026-11-25 23:15:59]   seed: }
+[2026-11-25 23:15:59]   seed: 
+[2026-11-25 23:15:59]   seed: Node.js v22.23.5
+[2026-11-25 23:15:59] PULADO g5 carga DURACAO=10m (seed anterior falhou)
+[2026-11-25 23:15:59] BLOCO B FIM duracao=0 min
+[2026-11-25 23:15:59] BLOCO C INICIO
+[2026-11-25 23:15:59] SEED INICIO DPI 2.000 alunos: node seed/dpi-seed.mjs --alunos 2000
+[2026-11-25 23:16:00] SEED FIM DPI 2.000 alunos codigo=1 duracao=1s db.json=26.4MB
+[2026-11-25 23:16:00]   seed:     ]
+[2026-11-25 23:16:00]   seed:   }
+[2026-11-25 23:16:00]   seed: }
+[2026-11-25 23:16:00]   seed: 
+[2026-11-25 23:16:00]   seed: Node.js v22.23.5
+[2026-11-25 23:16:01] PULADO u1 carga  (seed anterior falhou)
+[2026-11-25 23:16:01] PULADO u1 pico  (seed anterior falhou)
+[2026-11-25 23:16:01] PULADO u1 estresse  (seed anterior falhou)
+[2026-11-25 23:16:01] PULADO u2 carga  (seed anterior falhou)
+[2026-11-25 23:16:01] PULADO u2 pico  (seed anterior falhou)
+[2026-11-25 23:16:01] PULADO u3 carga  (seed anterior falhou)
+[2026-11-25 23:16:01] PULADO u3 pico  (seed anterior falhou)
+[2026-11-25 23:16:01] PULADO u4 carga  (seed anterior falhou)
+[2026-11-25 23:16:01] PULADO u4 pico  (seed anterior falhou)
+[2026-11-25 23:16:01] PULADO u4 estresse  (seed anterior falhou)
+[2026-11-25 23:16:01] BLOCO C FIM duracao=0 min
+[2026-11-25 23:16:01] BLOCO D INICIO
+[2026-11-25 23:16:02] SEED INICIO GE 20.000/20.000: node seed/ge-seed.mjs --alunos 20000 --concluintes 20000 --emitir-escolar
+[2026-11-25 23:16:02] SEED FIM GE 20.000/20.000 codigo=1 duracao=0s db.json=26.4MB
+[2026-11-25 23:16:02]   seed:     ]
+[2026-11-25 23:16:02]   seed:   }
+[2026-11-25 23:16:02]   seed: }
+[2026-11-25 23:16:02]   seed: 
+[2026-11-25 23:16:02]   seed: Node.js v22.23.5
+[2026-11-25 23:16:03] PULADO g1 pico  (seed anterior falhou)
+[2026-11-25 23:16:03] PULADO g3 pico  (seed anterior falhou)
+[2026-11-25 23:16:03] PULADO g2 pico  (seed anterior falhou)
+[2026-11-25 23:16:03] SEED INICIO GE 20.000/20.000 (para o G5): node seed/ge-seed.mjs --alunos 20000 --concluintes 20000 --emitir-escolar
+[2026-11-25 23:16:03] SEED FIM GE 20.000/20.000 (para o G5) codigo=1 duracao=0s db.json=26.4MB
+[2026-11-25 23:16:04]   seed:     ]
+[2026-11-25 23:16:04]   seed:   }
+[2026-11-25 23:16:04]   seed: }
+[2026-11-25 23:16:04]   seed: 
+[2026-11-25 23:16:04]   seed: Node.js v22.23.5
+[2026-11-25 23:16:04] PULADO g5 pico DURACAO=40m (seed anterior falhou)
+[2026-11-25 23:16:04] BLOCO D FIM duracao=0 min
+[2026-11-25 23:16:04] BLOCO E INICIO
+[2026-11-25 23:16:04] SEED INICIO GE 5.000/5.000: node seed/ge-seed.mjs --alunos 5000 --concluintes 5000 --emitir-escolar
+[2026-11-25 23:16:05] SEED FIM GE 5.000/5.000 codigo=1 duracao=1s db.json=26.4MB
+[2026-11-25 23:16:05]   seed:     ]
+[2026-11-25 23:16:05]   seed:   }
+[2026-11-25 23:16:05]   seed: }
+[2026-11-25 23:16:05]   seed: 
+[2026-11-25 23:16:05]   seed: Node.js v22.23.5
+[2026-11-25 23:16:05] SEED INICIO DPI 2.000 alunos: node seed/dpi-seed.mjs --alunos 2000
+[2026-11-25 23:16:06] SEED FIM DPI 2.000 alunos codigo=1 duracao=0s db.json=26.4MB
+[2026-11-25 23:16:06]   seed:     ]
+[2026-11-25 23:16:06]   seed:   }
+[2026-11-25 23:16:06]   seed: }
+[2026-11-25 23:16:06]   seed: 
+[2026-11-25 23:16:06]   seed: Node.js v22.23.5
+[2026-11-25 23:16:07] PULADO m1 pico LOTE=5000 (seed anterior falhou)
+[2026-11-25 23:16:07] PULADO m2 soak  (seed anterior falhou)
+[2026-11-25 23:16:07] BLOCO E FIM duracao=0 min
+[2026-11-25 23:16:07] PLANO FIM duracao=60 min; execucoes ok: 6; problemas: 25
+[2026-11-25 23:16:07]   PROBLEMA: g4 estresse  codigo=1
+[2026-11-25 23:16:07]   PROBLEMA: g3 estresse  codigo=127
+[2026-11-25 23:16:07]   PROBLEMA: seed GE 5.000/5.000 (G5 consome os concluintes)
+[2026-11-25 23:16:07]   PROBLEMA: g5 carga DURACAO=10m (pulado)
+[2026-11-25 23:16:07]   PROBLEMA: seed DPI 2.000 alunos
+[2026-11-25 23:16:07]   PROBLEMA: u1 carga  (pulado)
+[2026-11-25 23:16:07]   PROBLEMA: u1 pico  (pulado)
+[2026-11-25 23:16:08]   PROBLEMA: u1 estresse  (pulado)
+[2026-11-25 23:16:08]   PROBLEMA: u2 carga  (pulado)
+[2026-11-25 23:16:08]   PROBLEMA: u2 pico  (pulado)
+[2026-11-25 23:16:08]   PROBLEMA: u3 carga  (pulado)
+[2026-11-25 23:16:08]   PROBLEMA: u3 pico  (pulado)
+[2026-11-25 23:16:08]   PROBLEMA: u4 carga  (pulado)
+[2026-11-25 23:16:08]   PROBLEMA: u4 pico  (pulado)
+[2026-11-25 23:16:08]   PROBLEMA: u4 estresse  (pulado)
+[2026-11-25 23:16:08]   PROBLEMA: seed GE 20.000/20.000
+[2026-11-25 23:16:08]   PROBLEMA: g1 pico  (pulado)
+[2026-11-25 23:16:08]   PROBLEMA: g3 pico  (pulado)
+[2026-11-25 23:16:08]   PROBLEMA: g2 pico  (pulado)
+[2026-11-25 23:16:08]   PROBLEMA: seed GE 20.000/20.000 (para o G5)
+[2026-11-25 23:16:08]   PROBLEMA: g5 pico DURACAO=40m (pulado)
+[2026-11-25 23:16:09]   PROBLEMA: seed GE 5.000/5.000
+[2026-11-25 23:16:09]   PROBLEMA: seed DPI 2.000 alunos
+[2026-11-25 23:16:09]   PROBLEMA: m1 pico LOTE=5000 (pulado)
+[2026-11-25 23:16:09]   PROBLEMA: m2 soak  (pulado)

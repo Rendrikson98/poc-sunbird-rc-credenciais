@@ -1,0 +1,30 @@
+g5 / perfil carga
+duração do teste: 690 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_g5_leitura_ms                    5296 / 1.00 / 2.00 / 60000 / 60001 / 116167
+  g5_aluno_detalhe_ms                    2673 / 2673 / 4665 / 4914 / 5113 / 5163
+  g5_alunos_lista_ms                     30605 / 30218 / 52193 / 54414 / 55816 / 56167
+  g5_config_ms                           154 / 154 / 154 / 154 / 154 / 154
+  g5_emissoes_lista_ms                   28304 / 34501 / 51615 / 52283 / 52817 / 52951
+  http_req_duration                      5238 / 0.00 / 0.00 / 59999 / 60000 / 60007
+
+Contadores e taxas
+  checks                                 0.24 %
+  data_received                          506942 (734/s)
+  data_sent                              70349 (102/s)
+  dropped_iterations                     1284 (1.86/s)
+  fluxo_g5_leitura_ok                    0.24 %
+  http_req_failed                        99.28 %
+  http_reqs                              4976 (7.21/s)
+  iterations                             4952 (7.17/s)
+
+Thresholds
+  FALHOU fluxo_g5_leitura_ms  p(95)<2000
+  FALHOU fluxo_g5_leitura_ok  rate>0.99
+  FALHOU http_req_failed  rate<0.01
+
+RESULTADO: REPROVADO (3 threshold(s))
+
+Lote durante as leituras (G5)
+  terminou dentro da janela  não (restavam undefined na fila)

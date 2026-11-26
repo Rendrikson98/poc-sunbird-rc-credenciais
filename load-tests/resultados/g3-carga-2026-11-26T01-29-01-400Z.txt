@@ -1,0 +1,22 @@
+g3 / perfil carga
+duração do teste: 367 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_g3_validacao_ms                  25.14 / 25.00 / 30.00 / 31.00 / 33.00 / 42.00
+  http_req_duration                      4.58 / 2.69 / 8.85 / 10.10 / 13.16 / 162
+
+Contadores e taxas
+  checks                                 100.00 %
+  data_received                          4856066 (13249/s)
+  data_sent                              6208965 (16940/s)
+  fluxo_g3_validacao_ok                  100.00 %
+  http_req_failed                        0.00 %
+  http_reqs                              8495 (23.18/s)
+  iterations                             1649 (4.50/s)
+
+Thresholds
+  OK     fluxo_g3_validacao_ms  p(95)<2000
+  OK     fluxo_g3_validacao_ok  rate>0.99
+  OK     http_req_failed  rate<0.01
+
+RESULTADO: sem thresholds violados

@@ -1,0 +1,39 @@
+[23:15:20] k6 g3 estresse 
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: cenarios/g3.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 500 max VUs, 10m30s max duration (incl. graceful stop):
+              * g3_validacao: Up to 50.00 iterations/s for 10m0s over 5 stages (maxVUs: 100-500, gracefulStop: 30s)
+
+time="2026-11-25T23:15:20-03:00" level=warning msg="Request Failed" error="Post \"http://localhost:5070/dados/jornada/resgates/17b9b535-2cc2-4a7b-8eaa-ada40e07b7c1/oferta\": dial tcp 127.0.0.1:5070: connectex: No connection could be made because the target machine actively refused it."
+
+g3 / perfil estresse
+duração do teste: 0.07 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  http_req_duration                      0.00 / 0.00 / 0.00 / 0.00 / 0.00 / 0.00
+
+Contadores e taxas
+  data_received                          0.00 (0.00/s)
+  data_sent                              0.00 (0.00/s)
+  http_req_failed                        100.00 %
+  http_reqs                              1.00 (14.78/s)
+
+Thresholds
+  (nenhum)
+
+RESULTADO: sem thresholds violados
+
+Run            [ 100% ] setup()
+g3_validacao   [   0% ]
+time="2026-11-25T23:15:20-03:00" level=error msg="Uncaught (in promise) Error: [setup_ge_oferta] POST http://localhost:5070/dados/jornada/resgates/17b9b535-2cc2-4a7b-8eaa-ada40e07b7c1/oferta -> HTTP 0 (dial: connection refused): \n\tat chamar (file:///C:/Users/rendr_eetxetv/OneDrive/%C3%81rea%20de%20Trabalho/poc-sunbird-rc/load-tests/lib/http.js:40:11(81))\n\tat post (file:///C:/Users/rendr_eetxetv/OneDrive/%C3%81rea%20de%20Trabalho/poc-sunbird-rc/load-tests/lib/http.js:47:49(13))\n\tat ofertaGe (file:///C:/Users/rendr_eetxetv/OneDrive/%C3%81rea%20de%20Trabalho/poc-sunbird-rc/load-tests/lib/emissor.js:54:7(28))\n\tat setup (file:///C:/Users/rendr_eetxetv/OneDrive/%C3%81rea%20de%20Trabalho/poc-sunbird-rc/load-tests/cenarios/g3.js:38:42(70))\n" hint="unhandled script exception" source=stacktrace
+RESULTADO g3 estresse codigo=127 duracao=7s log=resultados/g3-estresse-2026-11-25T23-15-13.log

@@ -1,0 +1,69 @@
+[00:09:39] k6 u1 carga 
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: cenarios/u1.js
+        output: -
+
+     scenarios: (100.00%) 2 scenarios, 28 max VUs, 6m30s max duration (incl. graceful stop):
+              * totens: 8 looping VUs for 6m0s (exec: totem)
+              * u1_restaurante: Up to 1.70 iterations/s for 6m0s over 2 stages (maxVUs: 4-20, gracefulStop: 30s)
+
+
+Init             [   0% ] 00/12 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [   0% ] 00/12 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  67% ] 08/12 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Init             [  67% ] 08/12 VUs initialized
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+Run              [ 100% ] setup()
+totens           [   0% ]
+u1_restaurante   [   0% ]
+time="2026-11-26T00:09:45-03:00" level=warning msg="Request Failed" error="Post \"http://localhost:5050/api/oid4vc/oid4vc/offer\": dial tcp 127.0.0.1:5050: connectex: No connection could be made because the target machine actively refused it."
+
+Run              [ 100% ] setup()
+totens           [   0% ]
+u1_restaurante   [   0% ]
+
+u1 / perfil carga
+duração do teste: 1.28 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_u1_restaurante_ms                0.00 / 0.00 / 0.00 / 0.00 / 0.00 / 0.00
+  http_req_duration                      0.00 / 0.00 / 0.00 / 0.00 / 0.00 / 0.00
+
+Contadores e taxas
+  data_received                          0.00 (0.00/s)
+  data_sent                              0.00 (0.00/s)
+  fluxo_u1_restaurante_ok                0.00 %
+  http_req_failed                        100.00 %
+  http_reqs                              1.00 (0.78/s)
+
+Thresholds
+  OK     fluxo_u1_restaurante_ms  p(95)<2000
+  OK     fluxo_u1_restaurante_ok  rate>0.99
+  FALHOU http_req_failed  rate<0.01
+
+RESULTADO: REPROVADO (1 threshold(s))
+
+Run              [ 100% ] setup()
+totens           [   0% ]
+u1_restaurante   [   0% ]
+time="2026-11-26T00:09:46-03:00" level=error msg="Uncaught (in promise) Error: [dpi_oferta] POST http://localhost:5050/api/oid4vc/oid4vc/offer -> HTTP 0 (dial: connection refused): \n\tat chamar (file:///C:/Users/rendr_eetxetv/OneDrive/%C3%81rea%20de%20Trabalho/poc-sunbird-rc/load-tests/lib/http.js:40:11(81))\n\tat post (file:///C:/Users/rendr_eetxetv/OneDrive/%C3%81rea%20de%20Trabalho/poc-sunbird-rc/load-tests/lib/http.js:47:49(13))\n\tat ofertaDpi (file:///C:/Users/rendr_eetxetv/OneDrive/%C3%81rea%20de%20Trabalho/poc-sunbird-rc/load-tests/lib/emissor.js:13:14(45))\n\tat setup (file:///C:/Users/rendr_eetxetv/OneDrive/%C3%81rea%20de%20Trabalho/poc-sunbird-rc/load-tests/cenarios/u1.js:35:82(23))\n" hint="unhandled script exception" source=stacktrace
+RESULTADO u1 carga codigo=127 duracao=15s log=resultados/u1-carga-2026-11-26T00-09-33.log

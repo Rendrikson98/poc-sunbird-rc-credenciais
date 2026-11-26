@@ -1,0 +1,2713 @@
+[08:32:30] k6 u4 estresse 
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: cenarios/u4.js
+        output: -
+
+     scenarios: (100.00%) 2 scenarios, 200 max VUs, 10m30s max duration (incl. graceful stop):
+              * u4_pdf: Up to 10.00 iterations/s for 10m0s over 5 stages (maxVUs: 20-100, exec: pdf, gracefulStop: 30s)
+              * u4_validacao: Up to 10.00 iterations/s for 10m0s over 5 stages (maxVUs: 20-100, exec: validacao, gracefulStop: 30s)
+
+
+Init           [   0% ] 00/40 VUs initialized
+u4_pdf         [   0% ]
+u4_validacao   [   0% ]
+
+Init           [  20% ] 08/40 VUs initialized
+u4_pdf         [   0% ]
+u4_validacao   [   0% ]
+
+Init           [  40% ] 16/40 VUs initialized
+u4_pdf         [   0% ]
+u4_validacao   [   0% ]
+
+Init           [  60% ] 24/40 VUs initialized
+u4_pdf         [   0% ]
+u4_validacao   [   0% ]
+
+Init           [  65% ] 26/40 VUs initialized
+u4_pdf         [   0% ]
+u4_validacao   [   0% ]
+
+Init           [  80% ] 32/40 VUs initialized
+u4_pdf         [   0% ]
+u4_validacao   [   0% ]
+
+Run            [ 100% ] setup()
+u4_pdf         [   0% ]
+u4_validacao   [   0% ]
+
+Run            [ 100% ] setup()
+u4_pdf         [   0% ]
+u4_validacao   [   0% ]
+
+Run            [ 100% ] setup()
+u4_pdf         [   0% ]
+u4_validacao   [   0% ]
+
+running (00m03.1s), 000/040 VUs, 0 complete and 0 interrupted iterations
+u4_pdf         [   0% ] 000/020 VUs  00m00.3s/10m0s  00.09 iters/s
+u4_validacao   [   0% ] 000/020 VUs  00m00.3s/10m0s  00.09 iters/s
+
+running (00m04.1s), 000/040 VUs, 0 complete and 0 interrupted iterations
+u4_pdf         [   0% ] 000/020 VUs  00m01.3s/10m0s  00.09 iters/s
+u4_validacao   [   0% ] 000/020 VUs  00m01.3s/10m0s  00.09 iters/s
+
+running (00m05.1s), 000/040 VUs, 0 complete and 0 interrupted iterations
+u4_pdf         [   0% ] 000/020 VUs  00m02.3s/10m0s  00.09 iters/s
+u4_validacao   [   0% ] 000/020 VUs  00m02.3s/10m0s  00.09 iters/s
+
+running (00m06.1s), 000/040 VUs, 0 complete and 0 interrupted iterations
+u4_pdf         [   1% ] 000/020 VUs  00m03.3s/10m0s  00.09 iters/s
+u4_validacao   [   1% ] 000/020 VUs  00m03.3s/10m0s  00.09 iters/s
+
+running (00m07.1s), 000/040 VUs, 0 complete and 0 interrupted iterations
+u4_pdf         [   1% ] 000/020 VUs  00m04.3s/10m0s  00.09 iters/s
+u4_validacao   [   1% ] 000/020 VUs  00m04.3s/10m0s  00.09 iters/s
+
+running (00m08.1s), 000/040 VUs, 0 complete and 0 interrupted iterations
+u4_pdf         [   1% ] 000/020 VUs  00m05.3s/10m0s  00.09 iters/s
+u4_validacao   [   1% ] 000/020 VUs  00m05.3s/10m0s  00.09 iters/s
+
+running (00m09.1s), 000/040 VUs, 0 complete and 0 interrupted iterations
+u4_pdf         [   1% ] 000/020 VUs  00m06.3s/10m0s  00.09 iters/s
+u4_validacao   [   1% ] 000/020 VUs  00m06.3s/10m0s  00.09 iters/s
+
+running (00m10.1s), 000/040 VUs, 0 complete and 0 interrupted iterations
+u4_pdf         [   1% ] 000/020 VUs  00m07.3s/10m0s  00.09 iters/s
+u4_validacao   [   1% ] 000/020 VUs  00m07.3s/10m0s  00.09 iters/s
+
+running (00m11.1s), 000/040 VUs, 0 complete and 0 interrupted iterations
+u4_pdf         [   1% ] 000/020 VUs  00m08.3s/10m0s  00.09 iters/s
+u4_validacao   [   1% ] 000/020 VUs  00m08.3s/10m0s  00.09 iters/s
+
+running (00m12.1s), 000/040 VUs, 0 complete and 0 interrupted iterations
+u4_pdf         [   2% ] 000/020 VUs  00m09.3s/10m0s  00.09 iters/s
+u4_validacao   [   2% ] 000/020 VUs  00m09.3s/10m0s  00.09 iters/s
+
+running (00m13.1s), 000/040 VUs, 0 complete and 0 interrupted iterations
+u4_pdf         [   2% ] 000/020 VUs  00m10.3s/10m0s  00.09 iters/s
+u4_validacao   [   2% ] 000/020 VUs  00m10.3s/10m0s  00.09 iters/s
+
+running (00m14.1s), 001/040 VUs, 1 complete and 0 interrupted iterations
+u4_pdf         [   2% ] 001/020 VUs  00m11.3s/10m0s  00.22 iters/s
+u4_validacao   [   2% ] 000/020 VUs  00m11.3s/10m0s  00.22 iters/s
+
+running (00m15.1s), 000/040 VUs, 2 complete and 0 interrupted iterations
+u4_pdf         [   2% ] 000/020 VUs  00m12.3s/10m0s  00.22 iters/s
+u4_validacao   [   2% ] 000/020 VUs  00m12.3s/10m0s  00.22 iters/s
+
+running (00m16.1s), 000/040 VUs, 2 complete and 0 interrupted iterations
+u4_pdf         [   2% ] 000/020 VUs  00m13.3s/10m0s  00.22 iters/s
+u4_validacao   [   2% ] 000/020 VUs  00m13.3s/10m0s  00.22 iters/s
+
+running (00m17.1s), 000/040 VUs, 2 complete and 0 interrupted iterations
+u4_pdf         [   2% ] 000/020 VUs  00m14.3s/10m0s  00.22 iters/s
+u4_validacao   [   2% ] 000/020 VUs  00m14.3s/10m0s  00.22 iters/s
+
+running (00m18.1s), 000/040 VUs, 2 complete and 0 interrupted iterations
+u4_pdf         [   3% ] 000/020 VUs  00m15.3s/10m0s  00.22 iters/s
+u4_validacao   [   3% ] 000/020 VUs  00m15.3s/10m0s  00.22 iters/s
+
+running (00m19.1s), 000/040 VUs, 4 complete and 0 interrupted iterations
+u4_pdf         [   3% ] 000/020 VUs  00m16.3s/10m0s  00.29 iters/s
+u4_validacao   [   3% ] 000/020 VUs  00m16.3s/10m0s  00.29 iters/s
+
+running (00m20.1s), 000/040 VUs, 4 complete and 0 interrupted iterations
+u4_pdf         [   3% ] 000/020 VUs  00m17.3s/10m0s  00.29 iters/s
+u4_validacao   [   3% ] 000/020 VUs  00m17.3s/10m0s  00.29 iters/s
+
+running (00m21.1s), 000/040 VUs, 4 complete and 0 interrupted iterations
+u4_pdf         [   3% ] 000/020 VUs  00m18.3s/10m0s  00.29 iters/s
+u4_validacao   [   3% ] 000/020 VUs  00m18.3s/10m0s  00.29 iters/s
+
+running (00m22.1s), 001/040 VUs, 5 complete and 0 interrupted iterations
+u4_pdf         [   3% ] 001/020 VUs  00m19.3s/10m0s  00.34 iters/s
+u4_validacao   [   3% ] 000/020 VUs  00m19.3s/10m0s  00.34 iters/s
+
+running (00m23.1s), 000/040 VUs, 6 complete and 0 interrupted iterations
+u4_pdf         [   3% ] 000/020 VUs  00m20.3s/10m0s  00.34 iters/s
+u4_validacao   [   3% ] 000/020 VUs  00m20.3s/10m0s  00.34 iters/s
+
+running (00m24.1s), 000/040 VUs, 6 complete and 0 interrupted iterations
+u4_pdf         [   4% ] 000/020 VUs  00m21.3s/10m0s  00.34 iters/s
+u4_validacao   [   4% ] 000/020 VUs  00m21.3s/10m0s  00.34 iters/s
+
+running (00m25.1s), 001/040 VUs, 7 complete and 0 interrupted iterations
+u4_pdf         [   4% ] 001/020 VUs  00m22.3s/10m0s  00.39 iters/s
+u4_validacao   [   4% ] 000/020 VUs  00m22.3s/10m0s  00.39 iters/s
+
+running (00m26.1s), 000/040 VUs, 8 complete and 0 interrupted iterations
+u4_pdf         [   4% ] 000/020 VUs  00m23.3s/10m0s  00.39 iters/s
+u4_validacao   [   4% ] 000/020 VUs  00m23.3s/10m0s  00.39 iters/s
+
+running (00m27.1s), 000/040 VUs, 8 complete and 0 interrupted iterations
+u4_pdf         [   4% ] 000/020 VUs  00m24.3s/10m0s  00.39 iters/s
+u4_validacao   [   4% ] 000/020 VUs  00m24.3s/10m0s  00.39 iters/s
+
+running (00m28.1s), 000/040 VUs, 10 complete and 0 interrupted iterations
+u4_pdf         [   4% ] 000/020 VUs  00m25.3s/10m0s  00.43 iters/s
+u4_validacao   [   4% ] 000/020 VUs  00m25.3s/10m0s  00.43 iters/s
+
+running (00m29.1s), 000/040 VUs, 10 complete and 0 interrupted iterations
+u4_pdf         [   4% ] 000/020 VUs  00m26.3s/10m0s  00.43 iters/s
+u4_validacao   [   4% ] 000/020 VUs  00m26.3s/10m0s  00.43 iters/s
+
+running (00m30.1s), 000/040 VUs, 12 complete and 0 interrupted iterations
+u4_pdf         [   5% ] 000/020 VUs  00m27.3s/10m0s  00.47 iters/s
+u4_validacao   [   5% ] 000/020 VUs  00m27.3s/10m0s  00.47 iters/s
+
+running (00m31.1s), 000/040 VUs, 12 complete and 0 interrupted iterations
+u4_pdf         [   5% ] 000/020 VUs  00m28.3s/10m0s  00.47 iters/s
+u4_validacao   [   5% ] 000/020 VUs  00m28.3s/10m0s  00.47 iters/s
+
+running (00m32.1s), 001/040 VUs, 13 complete and 0 interrupted iterations
+u4_pdf         [   5% ] 001/020 VUs  00m29.3s/10m0s  00.50 iters/s
+u4_validacao   [   5% ] 000/020 VUs  00m29.3s/10m0s  00.50 iters/s
+
+running (00m33.1s), 000/040 VUs, 14 complete and 0 interrupted iterations
+u4_pdf         [   5% ] 000/020 VUs  00m30.3s/10m0s  00.50 iters/s
+u4_validacao   [   5% ] 000/020 VUs  00m30.3s/10m0s  00.50 iters/s
+
+running (00m34.1s), 001/040 VUs, 15 complete and 0 interrupted iterations
+u4_pdf         [   5% ] 001/020 VUs  00m31.3s/10m0s  00.53 iters/s
+u4_validacao   [   5% ] 000/020 VUs  00m31.3s/10m0s  00.53 iters/s
+
+running (00m35.1s), 000/040 VUs, 16 complete and 0 interrupted iterations
+u4_pdf         [   5% ] 000/020 VUs  00m32.3s/10m0s  00.53 iters/s
+u4_validacao   [   5% ] 000/020 VUs  00m32.3s/10m0s  00.53 iters/s
+
+running (00m36.1s), 000/040 VUs, 18 complete and 0 interrupted iterations
+u4_pdf         [   6% ] 000/020 VUs  00m33.3s/10m0s  00.56 iters/s
+u4_validacao   [   6% ] 000/020 VUs  00m33.3s/10m0s  00.56 iters/s
+
+running (00m37.1s), 000/040 VUs, 18 complete and 0 interrupted iterations
+u4_pdf         [   6% ] 000/020 VUs  00m34.3s/10m0s  00.56 iters/s
+u4_validacao   [   6% ] 000/020 VUs  00m34.3s/10m0s  00.56 iters/s
+
+running (00m38.1s), 000/040 VUs, 20 complete and 0 interrupted iterations
+u4_pdf         [   6% ] 000/020 VUs  00m35.3s/10m0s  00.59 iters/s
+u4_validacao   [   6% ] 000/020 VUs  00m35.3s/10m0s  00.59 iters/s
+
+running (00m39.1s), 000/040 VUs, 20 complete and 0 interrupted iterations
+u4_pdf         [   6% ] 000/020 VUs  00m36.3s/10m0s  00.59 iters/s
+u4_validacao   [   6% ] 000/020 VUs  00m36.3s/10m0s  00.59 iters/s
+
+running (00m40.1s), 000/040 VUs, 22 complete and 0 interrupted iterations
+u4_pdf         [   6% ] 000/020 VUs  00m37.3s/10m0s  00.62 iters/s
+u4_validacao   [   6% ] 000/020 VUs  00m37.3s/10m0s  00.62 iters/s
+
+running (00m41.1s), 001/040 VUs, 23 complete and 0 interrupted iterations
+u4_pdf         [   6% ] 001/020 VUs  00m38.3s/10m0s  00.65 iters/s
+u4_validacao   [   6% ] 000/020 VUs  00m38.3s/10m0s  00.65 iters/s
+
+running (00m42.1s), 000/040 VUs, 24 complete and 0 interrupted iterations
+u4_pdf         [   7% ] 000/020 VUs  00m39.3s/10m0s  00.65 iters/s
+u4_validacao   [   7% ] 000/020 VUs  00m39.3s/10m0s  00.65 iters/s
+
+running (00m43.1s), 000/040 VUs, 26 complete and 0 interrupted iterations
+u4_pdf         [   7% ] 000/020 VUs  00m40.3s/10m0s  00.67 iters/s
+u4_validacao   [   7% ] 000/020 VUs  00m40.3s/10m0s  00.67 iters/s
+
+running (00m44.1s), 001/040 VUs, 27 complete and 0 interrupted iterations
+u4_pdf         [   7% ] 001/020 VUs  00m41.3s/10m0s  00.70 iters/s
+u4_validacao   [   7% ] 000/020 VUs  00m41.3s/10m0s  00.70 iters/s
+
+running (00m45.1s), 000/040 VUs, 28 complete and 0 interrupted iterations
+u4_pdf         [   7% ] 000/020 VUs  00m42.3s/10m0s  00.70 iters/s
+u4_validacao   [   7% ] 000/020 VUs  00m42.3s/10m0s  00.70 iters/s
+
+running (00m46.1s), 000/040 VUs, 30 complete and 0 interrupted iterations
+u4_pdf         [   7% ] 000/020 VUs  00m43.3s/10m0s  00.72 iters/s
+u4_validacao   [   7% ] 000/020 VUs  00m43.3s/10m0s  00.72 iters/s
+
+running (00m47.1s), 000/040 VUs, 32 complete and 0 interrupted iterations
+u4_pdf         [   7% ] 000/020 VUs  00m44.3s/10m0s  00.74 iters/s
+u4_validacao   [   7% ] 000/020 VUs  00m44.3s/10m0s  00.74 iters/s
+
+running (00m48.1s), 001/040 VUs, 33 complete and 0 interrupted iterations
+u4_pdf         [   8% ] 001/020 VUs  00m45.3s/10m0s  00.76 iters/s
+u4_validacao   [   8% ] 000/020 VUs  00m45.3s/10m0s  00.76 iters/s
+
+running (00m49.1s), 000/040 VUs, 34 complete and 0 interrupted iterations
+u4_pdf         [   8% ] 000/020 VUs  00m46.3s/10m0s  00.76 iters/s
+u4_validacao   [   8% ] 000/020 VUs  00m46.3s/10m0s  00.76 iters/s
+
+running (00m50.1s), 000/040 VUs, 36 complete and 0 interrupted iterations
+u4_pdf         [   8% ] 000/020 VUs  00m47.3s/10m0s  00.79 iters/s
+u4_validacao   [   8% ] 000/020 VUs  00m47.3s/10m0s  00.79 iters/s
+
+running (00m51.1s), 000/040 VUs, 38 complete and 0 interrupted iterations
+u4_pdf         [   8% ] 000/020 VUs  00m48.3s/10m0s  00.81 iters/s
+u4_validacao   [   8% ] 000/020 VUs  00m48.3s/10m0s  00.81 iters/s
+
+running (00m52.1s), 001/040 VUs, 39 complete and 0 interrupted iterations
+u4_pdf         [   8% ] 001/020 VUs  00m49.3s/10m0s  00.83 iters/s
+u4_validacao   [   8% ] 000/020 VUs  00m49.3s/10m0s  00.83 iters/s
+
+running (00m53.1s), 002/040 VUs, 40 complete and 0 interrupted iterations
+u4_pdf         [   8% ] 001/020 VUs  00m50.3s/10m0s  00.85 iters/s
+u4_validacao   [   8% ] 001/020 VUs  00m50.3s/10m0s  00.85 iters/s
+
+running (00m54.1s), 000/040 VUs, 42 complete and 0 interrupted iterations
+u4_pdf         [   9% ] 000/020 VUs  00m51.3s/10m0s  00.85 iters/s
+u4_validacao   [   9% ] 000/020 VUs  00m51.3s/10m0s  00.85 iters/s
+
+running (00m55.1s), 000/040 VUs, 44 complete and 0 interrupted iterations
+u4_pdf         [   9% ] 000/020 VUs  00m52.3s/10m0s  00.87 iters/s
+u4_validacao   [   9% ] 000/020 VUs  00m52.3s/10m0s  00.87 iters/s
+
+running (00m56.1s), 000/040 VUs, 46 complete and 0 interrupted iterations
+u4_pdf         [   9% ] 000/020 VUs  00m53.3s/10m0s  00.89 iters/s
+u4_validacao   [   9% ] 000/020 VUs  00m53.3s/10m0s  00.89 iters/s
+
+running (00m57.1s), 000/040 VUs, 48 complete and 0 interrupted iterations
+u4_pdf         [   9% ] 000/020 VUs  00m54.3s/10m0s  00.90 iters/s
+u4_validacao   [   9% ] 000/020 VUs  00m54.3s/10m0s  00.90 iters/s
+
+running (00m58.1s), 000/040 VUs, 50 complete and 0 interrupted iterations
+u4_pdf         [   9% ] 000/020 VUs  00m55.3s/10m0s  00.92 iters/s
+u4_validacao   [   9% ] 000/020 VUs  00m55.3s/10m0s  00.92 iters/s
+
+running (00m59.1s), 000/040 VUs, 52 complete and 0 interrupted iterations
+u4_pdf         [   9% ] 000/020 VUs  00m56.3s/10m0s  00.94 iters/s
+u4_validacao   [   9% ] 000/020 VUs  00m56.3s/10m0s  00.94 iters/s
+
+running (01m00.1s), 001/040 VUs, 53 complete and 0 interrupted iterations
+u4_pdf         [  10% ] 001/020 VUs  00m57.3s/10m0s  00.96 iters/s
+u4_validacao   [  10% ] 000/020 VUs  00m57.3s/10m0s  00.96 iters/s
+
+running (01m01.1s), 001/040 VUs, 55 complete and 0 interrupted iterations
+u4_pdf         [  10% ] 001/020 VUs  00m58.3s/10m0s  00.97 iters/s
+u4_validacao   [  10% ] 000/020 VUs  00m58.3s/10m0s  00.97 iters/s
+
+running (01m02.1s), 001/040 VUs, 57 complete and 0 interrupted iterations
+u4_pdf         [  10% ] 001/020 VUs  00m59.3s/10m0s  00.99 iters/s
+u4_validacao   [  10% ] 000/020 VUs  00m59.3s/10m0s  00.99 iters/s
+
+running (01m03.1s), 001/040 VUs, 59 complete and 0 interrupted iterations
+u4_pdf         [  10% ] 001/020 VUs  01m00.3s/10m0s  01.01 iters/s
+u4_validacao   [  10% ] 000/020 VUs  01m00.3s/10m0s  01.01 iters/s
+
+running (01m04.1s), 001/040 VUs, 61 complete and 0 interrupted iterations
+u4_pdf         [  10% ] 001/020 VUs  01m01.3s/10m0s  01.02 iters/s
+u4_validacao   [  10% ] 000/020 VUs  01m01.3s/10m0s  01.02 iters/s
+
+running (01m05.1s), 001/040 VUs, 63 complete and 0 interrupted iterations
+u4_pdf         [  10% ] 001/020 VUs  01m02.3s/10m0s  01.04 iters/s
+u4_validacao   [  10% ] 000/020 VUs  01m02.3s/10m0s  01.04 iters/s
+
+running (01m06.1s), 001/040 VUs, 65 complete and 0 interrupted iterations
+u4_pdf         [  11% ] 001/020 VUs  01m03.3s/10m0s  01.06 iters/s
+u4_validacao   [  11% ] 000/020 VUs  01m03.3s/10m0s  01.06 iters/s
+
+running (01m07.1s), 001/040 VUs, 67 complete and 0 interrupted iterations
+u4_pdf         [  11% ] 001/020 VUs  01m04.3s/10m0s  01.07 iters/s
+u4_validacao   [  11% ] 000/020 VUs  01m04.3s/10m0s  01.07 iters/s
+
+running (01m08.1s), 000/040 VUs, 70 complete and 0 interrupted iterations
+u4_pdf         [  11% ] 000/020 VUs  01m05.3s/10m0s  01.09 iters/s
+u4_validacao   [  11% ] 000/020 VUs  01m05.3s/10m0s  01.09 iters/s
+
+running (01m09.1s), 000/040 VUs, 72 complete and 0 interrupted iterations
+u4_pdf         [  11% ] 000/020 VUs  01m06.3s/10m0s  01.10 iters/s
+u4_validacao   [  11% ] 000/020 VUs  01m06.3s/10m0s  01.10 iters/s
+
+running (01m10.1s), 000/040 VUs, 74 complete and 0 interrupted iterations
+u4_pdf         [  11% ] 000/020 VUs  01m07.3s/10m0s  01.12 iters/s
+u4_validacao   [  11% ] 000/020 VUs  01m07.3s/10m0s  01.12 iters/s
+
+running (01m11.1s), 000/040 VUs, 76 complete and 0 interrupted iterations
+u4_pdf         [  11% ] 000/020 VUs  01m08.3s/10m0s  01.13 iters/s
+u4_validacao   [  11% ] 000/020 VUs  01m08.3s/10m0s  01.13 iters/s
+
+running (01m12.1s), 002/040 VUs, 78 complete and 0 interrupted iterations
+u4_pdf         [  12% ] 001/020 VUs  01m09.3s/10m0s  01.16 iters/s
+u4_validacao   [  12% ] 001/020 VUs  01m09.3s/10m0s  01.16 iters/s
+
+running (01m13.1s), 001/040 VUs, 81 complete and 0 interrupted iterations
+u4_pdf         [  12% ] 001/020 VUs  01m10.3s/10m0s  01.18 iters/s
+u4_validacao   [  12% ] 000/020 VUs  01m10.3s/10m0s  01.18 iters/s
+
+running (01m14.1s), 001/040 VUs, 83 complete and 0 interrupted iterations
+u4_pdf         [  12% ] 001/020 VUs  01m11.3s/10m0s  01.19 iters/s
+u4_validacao   [  12% ] 000/020 VUs  01m11.3s/10m0s  01.19 iters/s
+
+running (01m15.1s), 000/040 VUs, 86 complete and 0 interrupted iterations
+u4_pdf         [  12% ] 000/020 VUs  01m12.3s/10m0s  01.20 iters/s
+u4_validacao   [  12% ] 000/020 VUs  01m12.3s/10m0s  01.20 iters/s
+
+running (01m16.1s), 000/040 VUs, 88 complete and 0 interrupted iterations
+u4_pdf         [  12% ] 000/020 VUs  01m13.3s/10m0s  01.22 iters/s
+u4_validacao   [  12% ] 000/020 VUs  01m13.3s/10m0s  01.22 iters/s
+
+running (01m17.1s), 002/040 VUs, 90 complete and 0 interrupted iterations
+u4_pdf         [  12% ] 001/020 VUs  01m14.3s/10m0s  01.24 iters/s
+u4_validacao   [  12% ] 001/020 VUs  01m14.3s/10m0s  01.24 iters/s
+
+running (01m18.1s), 001/040 VUs, 93 complete and 0 interrupted iterations
+u4_pdf         [  13% ] 001/020 VUs  01m15.3s/10m0s  01.26 iters/s
+u4_validacao   [  13% ] 000/020 VUs  01m15.3s/10m0s  01.26 iters/s
+
+running (01m19.1s), 001/040 VUs, 95 complete and 0 interrupted iterations
+u4_pdf         [  13% ] 001/020 VUs  01m16.3s/10m0s  01.27 iters/s
+u4_validacao   [  13% ] 000/020 VUs  01m16.3s/10m0s  01.27 iters/s
+
+running (01m20.1s), 000/040 VUs, 98 complete and 0 interrupted iterations
+u4_pdf         [  13% ] 000/020 VUs  01m17.3s/10m0s  01.28 iters/s
+u4_validacao   [  13% ] 000/020 VUs  01m17.3s/10m0s  01.28 iters/s
+
+running (01m21.1s), 002/040 VUs, 100 complete and 0 interrupted iterations
+u4_pdf         [  13% ] 001/020 VUs  01m18.3s/10m0s  01.31 iters/s
+u4_validacao   [  13% ] 001/020 VUs  01m18.3s/10m0s  01.31 iters/s
+
+running (01m22.1s), 001/040 VUs, 103 complete and 0 interrupted iterations
+u4_pdf         [  13% ] 001/020 VUs  01m19.3s/10m0s  01.32 iters/s
+u4_validacao   [  13% ] 000/020 VUs  01m19.3s/10m0s  01.32 iters/s
+
+running (01m23.1s), 000/040 VUs, 106 complete and 0 interrupted iterations
+u4_pdf         [  13% ] 000/020 VUs  01m20.3s/10m0s  01.34 iters/s
+u4_validacao   [  13% ] 000/020 VUs  01m20.3s/10m0s  01.34 iters/s
+
+running (01m24.1s), 002/040 VUs, 108 complete and 0 interrupted iterations
+u4_pdf         [  14% ] 001/020 VUs  01m21.3s/10m0s  01.36 iters/s
+u4_validacao   [  14% ] 001/020 VUs  01m21.3s/10m0s  01.36 iters/s
+
+running (01m25.1s), 001/040 VUs, 111 complete and 0 interrupted iterations
+u4_pdf         [  14% ] 001/020 VUs  01m22.3s/10m0s  01.37 iters/s
+u4_validacao   [  14% ] 000/020 VUs  01m22.3s/10m0s  01.37 iters/s
+
+running (01m26.1s), 000/040 VUs, 114 complete and 0 interrupted iterations
+u4_pdf         [  14% ] 000/020 VUs  01m23.3s/10m0s  01.38 iters/s
+u4_validacao   [  14% ] 000/020 VUs  01m23.3s/10m0s  01.38 iters/s
+
+running (01m27.1s), 001/040 VUs, 117 complete and 0 interrupted iterations
+u4_pdf         [  14% ] 001/020 VUs  01m24.3s/10m0s  01.41 iters/s
+u4_validacao   [  14% ] 000/020 VUs  01m24.3s/10m0s  01.41 iters/s
+
+running (01m28.1s), 000/040 VUs, 120 complete and 0 interrupted iterations
+u4_pdf         [  14% ] 000/020 VUs  01m25.3s/10m0s  01.42 iters/s
+u4_validacao   [  14% ] 000/020 VUs  01m25.3s/10m0s  01.42 iters/s
+
+running (01m29.1s), 002/040 VUs, 122 complete and 0 interrupted iterations
+u4_pdf         [  14% ] 001/020 VUs  01m26.3s/10m0s  01.44 iters/s
+u4_validacao   [  14% ] 001/020 VUs  01m26.3s/10m0s  01.44 iters/s
+
+running (01m30.1s), 001/040 VUs, 125 complete and 0 interrupted iterations
+u4_pdf         [  15% ] 001/020 VUs  01m27.3s/10m0s  01.45 iters/s
+u4_validacao   [  15% ] 000/020 VUs  01m27.3s/10m0s  01.45 iters/s
+
+running (01m31.1s), 000/040 VUs, 128 complete and 0 interrupted iterations
+u4_pdf         [  15% ] 000/020 VUs  01m28.3s/10m0s  01.47 iters/s
+u4_validacao   [  15% ] 000/020 VUs  01m28.3s/10m0s  01.47 iters/s
+
+running (01m32.1s), 001/040 VUs, 131 complete and 0 interrupted iterations
+u4_pdf         [  15% ] 001/020 VUs  01m29.3s/10m0s  01.49 iters/s
+u4_validacao   [  15% ] 000/020 VUs  01m29.3s/10m0s  01.49 iters/s
+
+running (01m33.1s), 000/040 VUs, 134 complete and 0 interrupted iterations
+u4_pdf         [  15% ] 000/020 VUs  01m30.3s/10m0s  01.50 iters/s
+u4_validacao   [  15% ] 000/020 VUs  01m30.3s/10m0s  01.50 iters/s
+
+running (01m34.1s), 001/040 VUs, 137 complete and 0 interrupted iterations
+u4_pdf         [  15% ] 001/020 VUs  01m31.3s/10m0s  01.52 iters/s
+u4_validacao   [  15% ] 000/020 VUs  01m31.3s/10m0s  01.52 iters/s
+
+running (01m35.1s), 002/040 VUs, 140 complete and 0 interrupted iterations
+u4_pdf         [  15% ] 001/020 VUs  01m32.3s/10m0s  01.54 iters/s
+u4_validacao   [  15% ] 001/020 VUs  01m32.3s/10m0s  01.54 iters/s
+
+running (01m36.1s), 001/040 VUs, 143 complete and 0 interrupted iterations
+u4_pdf         [  16% ] 001/020 VUs  01m33.3s/10m0s  01.55 iters/s
+u4_validacao   [  16% ] 000/020 VUs  01m33.3s/10m0s  01.55 iters/s
+
+running (01m37.1s), 002/040 VUs, 146 complete and 0 interrupted iterations
+u4_pdf         [  16% ] 001/020 VUs  01m34.3s/10m0s  01.58 iters/s
+u4_validacao   [  16% ] 001/020 VUs  01m34.3s/10m0s  01.58 iters/s
+
+running (01m38.1s), 001/040 VUs, 149 complete and 0 interrupted iterations
+u4_pdf         [  16% ] 001/020 VUs  01m35.3s/10m0s  01.59 iters/s
+u4_validacao   [  16% ] 000/020 VUs  01m35.3s/10m0s  01.59 iters/s
+
+running (01m39.1s), 001/040 VUs, 153 complete and 0 interrupted iterations
+u4_pdf         [  16% ] 001/020 VUs  01m36.3s/10m0s  01.61 iters/s
+u4_validacao   [  16% ] 000/020 VUs  01m36.3s/10m0s  01.61 iters/s
+
+running (01m40.1s), 000/040 VUs, 156 complete and 0 interrupted iterations
+u4_pdf         [  16% ] 000/020 VUs  01m37.3s/10m0s  01.62 iters/s
+u4_validacao   [  16% ] 000/020 VUs  01m37.3s/10m0s  01.62 iters/s
+
+running (01m41.1s), 001/040 VUs, 159 complete and 0 interrupted iterations
+u4_pdf         [  16% ] 001/020 VUs  01m38.3s/10m0s  01.64 iters/s
+u4_validacao   [  16% ] 000/020 VUs  01m38.3s/10m0s  01.64 iters/s
+
+running (01m42.1s), 002/040 VUs, 162 complete and 0 interrupted iterations
+u4_pdf         [  17% ] 001/020 VUs  01m39.3s/10m0s  01.66 iters/s
+u4_validacao   [  17% ] 001/020 VUs  01m39.3s/10m0s  01.66 iters/s
+
+running (01m43.1s), 000/040 VUs, 166 complete and 0 interrupted iterations
+u4_pdf         [  17% ] 000/020 VUs  01m40.3s/10m0s  01.67 iters/s
+u4_validacao   [  17% ] 000/020 VUs  01m40.3s/10m0s  01.67 iters/s
+
+running (01m44.1s), 001/040 VUs, 169 complete and 0 interrupted iterations
+u4_pdf         [  17% ] 001/020 VUs  01m41.3s/10m0s  01.69 iters/s
+u4_validacao   [  17% ] 000/020 VUs  01m41.3s/10m0s  01.69 iters/s
+
+running (01m45.1s), 001/040 VUs, 173 complete and 0 interrupted iterations
+u4_pdf         [  17% ] 001/020 VUs  01m42.3s/10m0s  01.71 iters/s
+u4_validacao   [  17% ] 000/020 VUs  01m42.3s/10m0s  01.71 iters/s
+
+running (01m46.1s), 000/040 VUs, 176 complete and 0 interrupted iterations
+u4_pdf         [  17% ] 000/020 VUs  01m43.3s/10m0s  01.72 iters/s
+u4_validacao   [  17% ] 000/020 VUs  01m43.3s/10m0s  01.72 iters/s
+
+running (01m47.1s), 001/040 VUs, 179 complete and 0 interrupted iterations
+u4_pdf         [  17% ] 001/020 VUs  01m44.3s/10m0s  01.74 iters/s
+u4_validacao   [  17% ] 000/020 VUs  01m44.3s/10m0s  01.74 iters/s
+
+running (01m48.1s), 001/040 VUs, 183 complete and 0 interrupted iterations
+u4_pdf         [  18% ] 001/020 VUs  01m45.3s/10m0s  01.76 iters/s
+u4_validacao   [  18% ] 000/020 VUs  01m45.3s/10m0s  01.76 iters/s
+
+running (01m49.1s), 002/040 VUs, 186 complete and 0 interrupted iterations
+u4_pdf         [  18% ] 001/020 VUs  01m46.3s/10m0s  01.77 iters/s
+u4_validacao   [  18% ] 001/020 VUs  01m46.3s/10m0s  01.77 iters/s
+
+running (01m50.1s), 000/040 VUs, 190 complete and 0 interrupted iterations
+u4_pdf         [  18% ] 000/020 VUs  01m47.3s/10m0s  01.78 iters/s
+u4_validacao   [  18% ] 000/020 VUs  01m47.3s/10m0s  01.78 iters/s
+
+running (01m51.1s), 001/040 VUs, 193 complete and 0 interrupted iterations
+u4_pdf         [  18% ] 001/020 VUs  01m48.3s/10m0s  01.80 iters/s
+u4_validacao   [  18% ] 000/020 VUs  01m48.3s/10m0s  01.80 iters/s
+
+running (01m52.1s), 001/040 VUs, 197 complete and 0 interrupted iterations
+u4_pdf         [  18% ] 001/020 VUs  01m49.3s/10m0s  01.82 iters/s
+u4_validacao   [  18% ] 000/020 VUs  01m49.3s/10m0s  01.82 iters/s
+
+running (01m53.1s), 001/040 VUs, 201 complete and 0 interrupted iterations
+u4_pdf         [  18% ] 001/020 VUs  01m50.3s/10m0s  01.84 iters/s
+u4_validacao   [  18% ] 000/020 VUs  01m50.3s/10m0s  01.84 iters/s
+
+running (01m54.1s), 001/040 VUs, 205 complete and 0 interrupted iterations
+u4_pdf         [  19% ] 001/020 VUs  01m51.3s/10m0s  01.86 iters/s
+u4_validacao   [  19% ] 000/020 VUs  01m51.3s/10m0s  01.86 iters/s
+
+running (01m55.1s), 002/040 VUs, 208 complete and 0 interrupted iterations
+u4_pdf         [  19% ] 001/020 VUs  01m52.3s/10m0s  01.88 iters/s
+u4_validacao   [  19% ] 001/020 VUs  01m52.3s/10m0s  01.88 iters/s
+
+running (01m56.1s), 000/040 VUs, 212 complete and 0 interrupted iterations
+u4_pdf         [  19% ] 000/020 VUs  01m53.3s/10m0s  01.88 iters/s
+u4_validacao   [  19% ] 000/020 VUs  01m53.3s/10m0s  01.88 iters/s
+
+running (01m57.1s), 000/040 VUs, 216 complete and 0 interrupted iterations
+u4_pdf         [  19% ] 000/020 VUs  01m54.3s/10m0s  01.90 iters/s
+u4_validacao   [  19% ] 000/020 VUs  01m54.3s/10m0s  01.90 iters/s
+
+running (01m58.1s), 001/040 VUs, 219 complete and 0 interrupted iterations
+u4_pdf         [  19% ] 001/020 VUs  01m55.3s/10m0s  01.92 iters/s
+u4_validacao   [  19% ] 000/020 VUs  01m55.3s/10m0s  01.92 iters/s
+
+running (01m59.1s), 001/040 VUs, 223 complete and 0 interrupted iterations
+u4_pdf         [  19% ] 001/020 VUs  01m56.3s/10m0s  01.94 iters/s
+u4_validacao   [  19% ] 000/020 VUs  01m56.3s/10m0s  01.94 iters/s
+
+running (02m00.1s), 001/040 VUs, 227 complete and 0 interrupted iterations
+u4_pdf         [  20% ] 001/020 VUs  01m57.3s/10m0s  01.95 iters/s
+u4_validacao   [  20% ] 000/020 VUs  01m57.3s/10m0s  01.95 iters/s
+
+running (02m01.1s), 001/040 VUs, 231 complete and 0 interrupted iterations
+u4_pdf         [  20% ] 001/020 VUs  01m58.3s/10m0s  01.97 iters/s
+u4_validacao   [  20% ] 000/020 VUs  01m58.3s/10m0s  01.97 iters/s
+
+running (02m02.1s), 001/040 VUs, 235 complete and 0 interrupted iterations
+u4_pdf         [  20% ] 001/020 VUs  01m59.3s/10m0s  01.99 iters/s
+u4_validacao   [  20% ] 000/020 VUs  01m59.3s/10m0s  01.99 iters/s
+
+running (02m03.1s), 001/040 VUs, 239 complete and 0 interrupted iterations
+u4_pdf         [  20% ] 001/020 VUs  02m00.3s/10m0s  02.00 iters/s
+u4_validacao   [  20% ] 000/020 VUs  02m00.3s/10m0s  02.00 iters/s
+
+running (02m04.1s), 001/040 VUs, 243 complete and 0 interrupted iterations
+u4_pdf         [  20% ] 001/020 VUs  02m01.3s/10m0s  02.02 iters/s
+u4_validacao   [  20% ] 000/020 VUs  02m01.3s/10m0s  02.02 iters/s
+
+running (02m05.1s), 001/040 VUs, 247 complete and 0 interrupted iterations
+u4_pdf         [  20% ] 001/020 VUs  02m02.3s/10m0s  02.04 iters/s
+u4_validacao   [  20% ] 000/020 VUs  02m02.3s/10m0s  02.04 iters/s
+
+running (02m06.1s), 001/040 VUs, 251 complete and 0 interrupted iterations
+u4_pdf         [  21% ] 001/020 VUs  02m03.3s/10m0s  02.05 iters/s
+u4_validacao   [  21% ] 000/020 VUs  02m03.3s/10m0s  02.05 iters/s
+
+running (02m07.1s), 001/040 VUs, 255 complete and 0 interrupted iterations
+u4_pdf         [  21% ] 001/020 VUs  02m04.3s/10m0s  02.07 iters/s
+u4_validacao   [  21% ] 000/020 VUs  02m04.3s/10m0s  02.07 iters/s
+
+running (02m08.1s), 001/040 VUs, 259 complete and 0 interrupted iterations
+u4_pdf         [  21% ] 001/020 VUs  02m05.3s/10m0s  02.09 iters/s
+u4_validacao   [  21% ] 000/020 VUs  02m05.3s/10m0s  02.09 iters/s
+
+running (02m09.1s), 000/040 VUs, 264 complete and 0 interrupted iterations
+u4_pdf         [  21% ] 000/020 VUs  02m06.3s/10m0s  02.10 iters/s
+u4_validacao   [  21% ] 000/020 VUs  02m06.3s/10m0s  02.10 iters/s
+
+running (02m10.1s), 002/040 VUs, 268 complete and 0 interrupted iterations
+u4_pdf         [  21% ] 001/020 VUs  02m07.3s/10m0s  02.13 iters/s
+u4_validacao   [  21% ] 001/020 VUs  02m07.3s/10m0s  02.13 iters/s
+
+running (02m11.1s), 002/040 VUs, 272 complete and 0 interrupted iterations
+u4_pdf         [  21% ] 001/020 VUs  02m08.3s/10m0s  02.14 iters/s
+u4_validacao   [  21% ] 001/020 VUs  02m08.3s/10m0s  02.14 iters/s
+
+running (02m12.1s), 001/040 VUs, 277 complete and 0 interrupted iterations
+u4_pdf         [  22% ] 001/020 VUs  02m09.3s/10m0s  02.16 iters/s
+u4_validacao   [  22% ] 000/020 VUs  02m09.3s/10m0s  02.16 iters/s
+
+running (02m13.1s), 001/040 VUs, 281 complete and 0 interrupted iterations
+u4_pdf         [  22% ] 001/020 VUs  02m10.3s/10m0s  02.17 iters/s
+u4_validacao   [  22% ] 000/020 VUs  02m10.3s/10m0s  02.17 iters/s
+
+running (02m14.1s), 001/040 VUs, 285 complete and 0 interrupted iterations
+u4_pdf         [  22% ] 001/020 VUs  02m11.3s/10m0s  02.19 iters/s
+u4_validacao   [  22% ] 000/020 VUs  02m11.3s/10m0s  02.19 iters/s
+
+running (02m15.1s), 001/040 VUs, 289 complete and 0 interrupted iterations
+u4_pdf         [  22% ] 001/020 VUs  02m12.3s/10m0s  02.20 iters/s
+u4_validacao   [  22% ] 000/020 VUs  02m12.3s/10m0s  02.20 iters/s
+
+running (02m16.1s), 002/040 VUs, 294 complete and 0 interrupted iterations
+u4_pdf         [  22% ] 001/020 VUs  02m13.3s/10m0s  02.22 iters/s
+u4_validacao   [  22% ] 001/020 VUs  02m13.3s/10m0s  02.22 iters/s
+
+running (02m17.1s), 001/040 VUs, 299 complete and 0 interrupted iterations
+u4_pdf         [  22% ] 001/020 VUs  02m14.3s/10m0s  02.24 iters/s
+u4_validacao   [  22% ] 000/020 VUs  02m14.3s/10m0s  02.24 iters/s
+
+running (02m18.1s), 001/040 VUs, 303 complete and 0 interrupted iterations
+u4_pdf         [  23% ] 001/020 VUs  02m15.3s/10m0s  02.25 iters/s
+u4_validacao   [  23% ] 000/020 VUs  02m15.3s/10m0s  02.25 iters/s
+
+running (02m19.1s), 001/040 VUs, 307 complete and 0 interrupted iterations
+u4_pdf         [  23% ] 001/020 VUs  02m16.3s/10m0s  02.27 iters/s
+u4_validacao   [  23% ] 000/020 VUs  02m16.3s/10m0s  02.27 iters/s
+
+running (02m20.1s), 002/040 VUs, 312 complete and 0 interrupted iterations
+u4_pdf         [  23% ] 001/020 VUs  02m17.3s/10m0s  02.29 iters/s
+u4_validacao   [  23% ] 001/020 VUs  02m17.3s/10m0s  02.29 iters/s
+
+running (02m21.1s), 001/040 VUs, 317 complete and 0 interrupted iterations
+u4_pdf         [  23% ] 001/020 VUs  02m18.3s/10m0s  02.31 iters/s
+u4_validacao   [  23% ] 000/020 VUs  02m18.3s/10m0s  02.31 iters/s
+
+running (02m22.1s), 001/040 VUs, 321 complete and 0 interrupted iterations
+u4_pdf         [  23% ] 001/020 VUs  02m19.3s/10m0s  02.32 iters/s
+u4_validacao   [  23% ] 000/020 VUs  02m19.3s/10m0s  02.32 iters/s
+
+running (02m23.1s), 002/040 VUs, 326 complete and 0 interrupted iterations
+u4_pdf         [  23% ] 001/020 VUs  02m20.3s/10m0s  02.34 iters/s
+u4_validacao   [  23% ] 001/020 VUs  02m20.3s/10m0s  02.34 iters/s
+
+running (02m24.1s), 001/040 VUs, 331 complete and 0 interrupted iterations
+u4_pdf         [  24% ] 001/020 VUs  02m21.3s/10m0s  02.36 iters/s
+u4_validacao   [  24% ] 000/020 VUs  02m21.3s/10m0s  02.36 iters/s
+
+running (02m25.1s), 001/040 VUs, 335 complete and 0 interrupted iterations
+u4_pdf         [  24% ] 001/020 VUs  02m22.3s/10m0s  02.37 iters/s
+u4_validacao   [  24% ] 000/020 VUs  02m22.3s/10m0s  02.37 iters/s
+
+running (02m26.1s), 002/040 VUs, 340 complete and 0 interrupted iterations
+u4_pdf         [  24% ] 001/020 VUs  02m23.3s/10m0s  02.39 iters/s
+u4_validacao   [  24% ] 001/020 VUs  02m23.3s/10m0s  02.39 iters/s
+
+running (02m27.1s), 001/040 VUs, 345 complete and 0 interrupted iterations
+u4_pdf         [  24% ] 001/020 VUs  02m24.3s/10m0s  02.40 iters/s
+u4_validacao   [  24% ] 000/020 VUs  02m24.3s/10m0s  02.40 iters/s
+
+running (02m28.1s), 001/040 VUs, 349 complete and 0 interrupted iterations
+u4_pdf         [  24% ] 001/020 VUs  02m25.3s/10m0s  02.42 iters/s
+u4_validacao   [  24% ] 000/020 VUs  02m25.3s/10m0s  02.42 iters/s
+
+running (02m29.1s), 001/040 VUs, 355 complete and 0 interrupted iterations
+u4_pdf         [  24% ] 001/020 VUs  02m26.3s/10m0s  02.44 iters/s
+u4_validacao   [  24% ] 000/020 VUs  02m26.3s/10m0s  02.44 iters/s
+
+running (02m30.1s), 001/040 VUs, 359 complete and 0 interrupted iterations
+u4_pdf         [  25% ] 001/020 VUs  02m27.3s/10m0s  02.45 iters/s
+u4_validacao   [  25% ] 000/020 VUs  02m27.3s/10m0s  02.45 iters/s
+
+running (02m31.1s), 001/040 VUs, 365 complete and 0 interrupted iterations
+u4_pdf         [  25% ] 001/020 VUs  02m28.3s/10m0s  02.47 iters/s
+u4_validacao   [  25% ] 000/020 VUs  02m28.3s/10m0s  02.47 iters/s
+
+running (02m32.1s), 001/040 VUs, 369 complete and 0 interrupted iterations
+u4_pdf         [  25% ] 001/020 VUs  02m29.3s/10m0s  02.49 iters/s
+u4_validacao   [  25% ] 000/020 VUs  02m29.3s/10m0s  02.49 iters/s
+
+running (02m33.1s), 003/040 VUs, 373 complete and 0 interrupted iterations
+u4_pdf         [  25% ] 002/020 VUs  02m30.3s/10m0s  02.51 iters/s
+u4_validacao   [  25% ] 001/020 VUs  02m30.3s/10m0s  02.51 iters/s
+
+running (02m34.1s), 001/040 VUs, 379 complete and 0 interrupted iterations
+u4_pdf         [  25% ] 001/020 VUs  02m31.3s/10m0s  02.52 iters/s
+u4_validacao   [  25% ] 000/020 VUs  02m31.3s/10m0s  02.52 iters/s
+
+running (02m35.1s), 002/040 VUs, 384 complete and 0 interrupted iterations
+u4_pdf         [  25% ] 001/020 VUs  02m32.3s/10m0s  02.54 iters/s
+u4_validacao   [  25% ] 001/020 VUs  02m32.3s/10m0s  02.54 iters/s
+
+running (02m36.1s), 001/040 VUs, 389 complete and 0 interrupted iterations
+u4_pdf         [  26% ] 001/020 VUs  02m33.3s/10m0s  02.55 iters/s
+u4_validacao   [  26% ] 000/020 VUs  02m33.3s/10m0s  02.55 iters/s
+
+running (02m37.1s), 001/040 VUs, 395 complete and 0 interrupted iterations
+u4_pdf         [  26% ] 001/020 VUs  02m34.3s/10m0s  02.57 iters/s
+u4_validacao   [  26% ] 000/020 VUs  02m34.3s/10m0s  02.57 iters/s
+
+running (02m38.1s), 003/040 VUs, 399 complete and 0 interrupted iterations
+u4_pdf         [  26% ] 002/020 VUs  02m35.3s/10m0s  02.59 iters/s
+u4_validacao   [  26% ] 001/020 VUs  02m35.3s/10m0s  02.59 iters/s
+
+running (02m39.1s), 001/040 VUs, 405 complete and 0 interrupted iterations
+u4_pdf         [  26% ] 001/020 VUs  02m36.3s/10m0s  02.60 iters/s
+u4_validacao   [  26% ] 000/020 VUs  02m36.3s/10m0s  02.60 iters/s
+
+running (02m40.1s), 003/040 VUs, 409 complete and 0 interrupted iterations
+u4_pdf         [  26% ] 002/020 VUs  02m37.3s/10m0s  02.62 iters/s
+u4_validacao   [  26% ] 001/020 VUs  02m37.3s/10m0s  02.62 iters/s
+
+running (02m41.1s), 001/040 VUs, 415 complete and 0 interrupted iterations
+u4_pdf         [  26% ] 001/020 VUs  02m38.3s/10m0s  02.64 iters/s
+u4_validacao   [  26% ] 000/020 VUs  02m38.3s/10m0s  02.64 iters/s
+
+running (02m42.1s), 001/040 VUs, 421 complete and 0 interrupted iterations
+u4_pdf         [  27% ] 001/020 VUs  02m39.3s/10m0s  02.66 iters/s
+u4_validacao   [  27% ] 000/020 VUs  02m39.3s/10m0s  02.66 iters/s
+
+running (02m43.1s), 003/040 VUs, 425 complete and 0 interrupted iterations
+u4_pdf         [  27% ] 002/020 VUs  02m40.3s/10m0s  02.67 iters/s
+u4_validacao   [  27% ] 001/020 VUs  02m40.3s/10m0s  02.67 iters/s
+
+running (02m44.1s), 001/040 VUs, 431 complete and 0 interrupted iterations
+u4_pdf         [  27% ] 001/020 VUs  02m41.3s/10m0s  02.69 iters/s
+u4_validacao   [  27% ] 000/020 VUs  02m41.3s/10m0s  02.69 iters/s
+
+running (02m45.1s), 001/040 VUs, 437 complete and 0 interrupted iterations
+u4_pdf         [  27% ] 001/020 VUs  02m42.3s/10m0s  02.70 iters/s
+u4_validacao   [  27% ] 000/020 VUs  02m42.3s/10m0s  02.70 iters/s
+
+running (02m46.1s), 003/040 VUs, 441 complete and 0 interrupted iterations
+u4_pdf         [  27% ] 002/020 VUs  02m43.3s/10m0s  02.72 iters/s
+u4_validacao   [  27% ] 001/020 VUs  02m43.3s/10m0s  02.72 iters/s
+
+running (02m47.1s), 001/040 VUs, 447 complete and 0 interrupted iterations
+u4_pdf         [  27% ] 001/020 VUs  02m44.3s/10m0s  02.74 iters/s
+u4_validacao   [  27% ] 000/020 VUs  02m44.3s/10m0s  02.74 iters/s
+
+running (02m48.1s), 001/040 VUs, 453 complete and 0 interrupted iterations
+u4_pdf         [  28% ] 001/020 VUs  02m45.3s/10m0s  02.75 iters/s
+u4_validacao   [  28% ] 000/020 VUs  02m45.3s/10m0s  02.75 iters/s
+
+running (02m49.1s), 001/040 VUs, 459 complete and 0 interrupted iterations
+u4_pdf         [  28% ] 001/020 VUs  02m46.3s/10m0s  02.77 iters/s
+u4_validacao   [  28% ] 000/020 VUs  02m46.3s/10m0s  02.77 iters/s
+
+running (02m50.1s), 003/040 VUs, 463 complete and 0 interrupted iterations
+u4_pdf         [  28% ] 002/020 VUs  02m47.3s/10m0s  02.79 iters/s
+u4_validacao   [  28% ] 001/020 VUs  02m47.3s/10m0s  02.79 iters/s
+
+running (02m51.1s), 003/040 VUs, 469 complete and 0 interrupted iterations
+u4_pdf         [  28% ] 002/020 VUs  02m48.3s/10m0s  02.81 iters/s
+u4_validacao   [  28% ] 001/020 VUs  02m48.3s/10m0s  02.81 iters/s
+
+running (02m52.1s), 001/040 VUs, 475 complete and 0 interrupted iterations
+u4_pdf         [  28% ] 001/020 VUs  02m49.3s/10m0s  02.82 iters/s
+u4_validacao   [  28% ] 000/020 VUs  02m49.3s/10m0s  02.82 iters/s
+
+running (02m53.1s), 001/040 VUs, 481 complete and 0 interrupted iterations
+u4_pdf         [  28% ] 001/020 VUs  02m50.3s/10m0s  02.84 iters/s
+u4_validacao   [  28% ] 000/020 VUs  02m50.3s/10m0s  02.84 iters/s
+
+running (02m54.1s), 001/040 VUs, 487 complete and 0 interrupted iterations
+u4_pdf         [  29% ] 001/020 VUs  02m51.3s/10m0s  02.85 iters/s
+u4_validacao   [  29% ] 000/020 VUs  02m51.3s/10m0s  02.85 iters/s
+
+running (02m55.1s), 001/040 VUs, 493 complete and 0 interrupted iterations
+u4_pdf         [  29% ] 001/020 VUs  02m52.3s/10m0s  02.87 iters/s
+u4_validacao   [  29% ] 000/020 VUs  02m52.3s/10m0s  02.87 iters/s
+
+running (02m56.1s), 003/040 VUs, 497 complete and 0 interrupted iterations
+u4_pdf         [  29% ] 002/020 VUs  02m53.3s/10m0s  02.89 iters/s
+u4_validacao   [  29% ] 001/020 VUs  02m53.3s/10m0s  02.89 iters/s
+
+running (02m57.1s), 003/040 VUs, 503 complete and 0 interrupted iterations
+u4_pdf         [  29% ] 002/020 VUs  02m54.3s/10m0s  02.91 iters/s
+u4_validacao   [  29% ] 001/020 VUs  02m54.3s/10m0s  02.91 iters/s
+
+running (02m58.1s), 003/040 VUs, 509 complete and 0 interrupted iterations
+u4_pdf         [  29% ] 002/020 VUs  02m55.3s/10m0s  02.92 iters/s
+u4_validacao   [  29% ] 001/020 VUs  02m55.3s/10m0s  02.92 iters/s
+
+running (02m59.1s), 003/040 VUs, 515 complete and 0 interrupted iterations
+u4_pdf         [  29% ] 002/020 VUs  02m56.3s/10m0s  02.94 iters/s
+u4_validacao   [  29% ] 001/020 VUs  02m56.3s/10m0s  02.94 iters/s
+
+running (03m00.1s), 001/040 VUs, 521 complete and 0 interrupted iterations
+u4_pdf         [  30% ] 001/020 VUs  02m57.3s/10m0s  02.95 iters/s
+u4_validacao   [  30% ] 000/020 VUs  02m57.3s/10m0s  02.95 iters/s
+
+running (03m01.1s), 001/040 VUs, 527 complete and 0 interrupted iterations
+u4_pdf         [  30% ] 001/020 VUs  02m58.3s/10m0s  02.97 iters/s
+u4_validacao   [  30% ] 000/020 VUs  02m58.3s/10m0s  02.97 iters/s
+
+running (03m02.1s), 001/040 VUs, 533 complete and 0 interrupted iterations
+u4_pdf         [  30% ] 001/020 VUs  02m59.3s/10m0s  02.99 iters/s
+u4_validacao   [  30% ] 000/020 VUs  02m59.3s/10m0s  02.99 iters/s
+
+running (03m03.1s), 001/040 VUs, 539 complete and 0 interrupted iterations
+u4_pdf         [  30% ] 001/020 VUs  03m00.3s/10m0s  03.00 iters/s
+u4_validacao   [  30% ] 000/020 VUs  03m00.3s/10m0s  03.00 iters/s
+
+running (03m04.1s), 001/040 VUs, 545 complete and 0 interrupted iterations
+u4_pdf         [  30% ] 001/020 VUs  03m01.3s/10m0s  03.02 iters/s
+u4_validacao   [  30% ] 000/020 VUs  03m01.3s/10m0s  03.02 iters/s
+
+running (03m05.1s), 001/040 VUs, 551 complete and 0 interrupted iterations
+u4_pdf         [  30% ] 001/020 VUs  03m02.3s/10m0s  03.04 iters/s
+u4_validacao   [  30% ] 000/020 VUs  03m02.3s/10m0s  03.04 iters/s
+
+running (03m06.1s), 003/040 VUs, 557 complete and 0 interrupted iterations
+u4_pdf         [  31% ] 002/020 VUs  03m03.3s/10m0s  03.06 iters/s
+u4_validacao   [  31% ] 001/020 VUs  03m03.3s/10m0s  03.06 iters/s
+
+running (03m07.1s), 003/040 VUs, 563 complete and 0 interrupted iterations
+u4_pdf         [  31% ] 002/020 VUs  03m04.3s/10m0s  03.07 iters/s
+u4_validacao   [  31% ] 001/020 VUs  03m04.3s/10m0s  03.07 iters/s
+
+running (03m08.1s), 003/040 VUs, 569 complete and 0 interrupted iterations
+u4_pdf         [  31% ] 002/020 VUs  03m05.3s/10m0s  03.09 iters/s
+u4_validacao   [  31% ] 001/020 VUs  03m05.3s/10m0s  03.09 iters/s
+
+running (03m09.1s), 003/040 VUs, 575 complete and 0 interrupted iterations
+u4_pdf         [  31% ] 002/020 VUs  03m06.3s/10m0s  03.11 iters/s
+u4_validacao   [  31% ] 001/020 VUs  03m06.3s/10m0s  03.11 iters/s
+
+running (03m10.1s), 003/040 VUs, 581 complete and 0 interrupted iterations
+u4_pdf         [  31% ] 002/020 VUs  03m07.3s/10m0s  03.12 iters/s
+u4_validacao   [  31% ] 001/020 VUs  03m07.3s/10m0s  03.12 iters/s
+
+running (03m11.1s), 001/040 VUs, 589 complete and 0 interrupted iterations
+u4_pdf         [  31% ] 001/020 VUs  03m08.3s/10m0s  03.14 iters/s
+u4_validacao   [  31% ] 000/020 VUs  03m08.3s/10m0s  03.14 iters/s
+
+running (03m12.1s), 001/040 VUs, 595 complete and 0 interrupted iterations
+u4_pdf         [  32% ] 001/020 VUs  03m09.3s/10m0s  03.15 iters/s
+u4_validacao   [  32% ] 000/020 VUs  03m09.3s/10m0s  03.15 iters/s
+
+running (03m13.1s), 001/040 VUs, 601 complete and 0 interrupted iterations
+u4_pdf         [  32% ] 001/020 VUs  03m10.3s/10m0s  03.17 iters/s
+u4_validacao   [  32% ] 000/020 VUs  03m10.3s/10m0s  03.17 iters/s
+
+running (03m14.1s), 003/040 VUs, 607 complete and 0 interrupted iterations
+u4_pdf         [  32% ] 002/020 VUs  03m11.3s/10m0s  03.19 iters/s
+u4_validacao   [  32% ] 001/020 VUs  03m11.3s/10m0s  03.19 iters/s
+
+running (03m15.1s), 003/040 VUs, 613 complete and 0 interrupted iterations
+u4_pdf         [  32% ] 002/020 VUs  03m12.3s/10m0s  03.21 iters/s
+u4_validacao   [  32% ] 001/020 VUs  03m12.3s/10m0s  03.21 iters/s
+
+running (03m16.1s), 003/040 VUs, 619 complete and 0 interrupted iterations
+u4_pdf         [  32% ] 002/020 VUs  03m13.3s/10m0s  03.22 iters/s
+u4_validacao   [  32% ] 001/020 VUs  03m13.3s/10m0s  03.22 iters/s
+
+running (03m17.1s), 003/040 VUs, 625 complete and 0 interrupted iterations
+u4_pdf         [  32% ] 002/020 VUs  03m14.3s/10m0s  03.24 iters/s
+u4_validacao   [  32% ] 001/020 VUs  03m14.3s/10m0s  03.24 iters/s
+
+running (03m18.1s), 001/040 VUs, 633 complete and 0 interrupted iterations
+u4_pdf         [  33% ] 001/020 VUs  03m15.3s/10m0s  03.25 iters/s
+u4_validacao   [  33% ] 000/020 VUs  03m15.3s/10m0s  03.25 iters/s
+
+running (03m19.1s), 003/040 VUs, 639 complete and 0 interrupted iterations
+u4_pdf         [  33% ] 002/020 VUs  03m16.3s/10m0s  03.27 iters/s
+u4_validacao   [  33% ] 001/020 VUs  03m16.3s/10m0s  03.27 iters/s
+
+running (03m20.1s), 003/040 VUs, 645 complete and 0 interrupted iterations
+u4_pdf         [  33% ] 002/020 VUs  03m17.3s/10m0s  03.29 iters/s
+u4_validacao   [  33% ] 001/020 VUs  03m17.3s/10m0s  03.29 iters/s
+
+running (03m21.1s), 001/040 VUs, 653 complete and 0 interrupted iterations
+u4_pdf         [  33% ] 001/020 VUs  03m18.3s/10m0s  03.30 iters/s
+u4_validacao   [  33% ] 000/020 VUs  03m18.3s/10m0s  03.30 iters/s
+
+running (03m22.1s), 003/040 VUs, 659 complete and 0 interrupted iterations
+u4_pdf         [  33% ] 002/020 VUs  03m19.3s/10m0s  03.32 iters/s
+u4_validacao   [  33% ] 001/020 VUs  03m19.3s/10m0s  03.32 iters/s
+
+running (03m23.1s), 003/040 VUs, 665 complete and 0 interrupted iterations
+u4_pdf         [  33% ] 002/020 VUs  03m20.3s/10m0s  03.34 iters/s
+u4_validacao   [  33% ] 001/020 VUs  03m20.3s/10m0s  03.34 iters/s
+
+running (03m24.1s), 001/040 VUs, 673 complete and 0 interrupted iterations
+u4_pdf         [  34% ] 001/020 VUs  03m21.3s/10m0s  03.35 iters/s
+u4_validacao   [  34% ] 000/020 VUs  03m21.3s/10m0s  03.35 iters/s
+
+running (03m25.1s), 003/040 VUs, 679 complete and 0 interrupted iterations
+u4_pdf         [  34% ] 002/020 VUs  03m22.3s/10m0s  03.37 iters/s
+u4_validacao   [  34% ] 001/020 VUs  03m22.3s/10m0s  03.37 iters/s
+
+running (03m26.1s), 002/040 VUs, 686 complete and 0 interrupted iterations
+u4_pdf         [  34% ] 002/020 VUs  03m23.3s/10m0s  03.39 iters/s
+u4_validacao   [  34% ] 000/020 VUs  03m23.3s/10m0s  03.39 iters/s
+
+running (03m27.1s), 001/040 VUs, 693 complete and 0 interrupted iterations
+u4_pdf         [  34% ] 001/020 VUs  03m24.3s/10m0s  03.40 iters/s
+u4_validacao   [  34% ] 000/020 VUs  03m24.3s/10m0s  03.40 iters/s
+
+running (03m28.1s), 003/040 VUs, 699 complete and 0 interrupted iterations
+u4_pdf         [  34% ] 002/020 VUs  03m25.3s/10m0s  03.42 iters/s
+u4_validacao   [  34% ] 001/020 VUs  03m25.3s/10m0s  03.42 iters/s
+
+running (03m29.1s), 005/040 VUs, 703 complete and 0 interrupted iterations
+u4_pdf         [  34% ] 003/020 VUs  03m26.3s/10m0s  03.44 iters/s
+u4_validacao   [  34% ] 002/020 VUs  03m26.3s/10m0s  03.44 iters/s
+
+running (03m30.1s), 003/040 VUs, 713 complete and 0 interrupted iterations
+u4_pdf         [  35% ] 002/020 VUs  03m27.3s/10m0s  03.46 iters/s
+u4_validacao   [  35% ] 001/020 VUs  03m27.3s/10m0s  03.46 iters/s
+
+running (03m31.1s), 001/040 VUs, 721 complete and 0 interrupted iterations
+u4_pdf         [  35% ] 001/020 VUs  03m28.3s/10m0s  03.47 iters/s
+u4_validacao   [  35% ] 000/020 VUs  03m28.3s/10m0s  03.47 iters/s
+
+running (03m32.1s), 003/040 VUs, 727 complete and 0 interrupted iterations
+u4_pdf         [  35% ] 002/020 VUs  03m29.3s/10m0s  03.49 iters/s
+u4_validacao   [  35% ] 001/020 VUs  03m29.3s/10m0s  03.49 iters/s
+
+running (03m33.1s), 002/040 VUs, 734 complete and 0 interrupted iterations
+u4_pdf         [  35% ] 002/020 VUs  03m30.3s/10m0s  03.50 iters/s
+u4_validacao   [  35% ] 000/020 VUs  03m30.3s/10m0s  03.50 iters/s
+
+running (03m34.1s), 003/040 VUs, 741 complete and 0 interrupted iterations
+u4_pdf         [  35% ] 002/020 VUs  03m31.3s/10m0s  03.52 iters/s
+u4_validacao   [  35% ] 001/020 VUs  03m31.3s/10m0s  03.52 iters/s
+
+running (03m35.1s), 002/040 VUs, 748 complete and 0 interrupted iterations
+u4_pdf         [  35% ] 002/020 VUs  03m32.3s/10m0s  03.54 iters/s
+u4_validacao   [  35% ] 000/020 VUs  03m32.3s/10m0s  03.54 iters/s
+
+running (03m36.1s), 003/040 VUs, 755 complete and 0 interrupted iterations
+u4_pdf         [  36% ] 002/020 VUs  03m33.3s/10m0s  03.56 iters/s
+u4_validacao   [  36% ] 001/020 VUs  03m33.3s/10m0s  03.56 iters/s
+
+running (03m37.1s), 002/040 VUs, 762 complete and 0 interrupted iterations
+u4_pdf         [  36% ] 002/020 VUs  03m34.3s/10m0s  03.57 iters/s
+u4_validacao   [  36% ] 000/020 VUs  03m34.3s/10m0s  03.57 iters/s
+
+running (03m38.1s), 003/040 VUs, 769 complete and 0 interrupted iterations
+u4_pdf         [  36% ] 002/020 VUs  03m35.3s/10m0s  03.59 iters/s
+u4_validacao   [  36% ] 001/020 VUs  03m35.3s/10m0s  03.59 iters/s
+
+running (03m39.1s), 001/040 VUs, 777 complete and 0 interrupted iterations
+u4_pdf         [  36% ] 001/020 VUs  03m36.3s/10m0s  03.60 iters/s
+u4_validacao   [  36% ] 000/020 VUs  03m36.3s/10m0s  03.60 iters/s
+
+running (03m40.1s), 003/040 VUs, 783 complete and 0 interrupted iterations
+u4_pdf         [  36% ] 002/020 VUs  03m37.3s/10m0s  03.62 iters/s
+u4_validacao   [  36% ] 001/020 VUs  03m37.3s/10m0s  03.62 iters/s
+
+running (03m41.1s), 003/040 VUs, 791 complete and 0 interrupted iterations
+u4_pdf         [  36% ] 002/020 VUs  03m38.3s/10m0s  03.64 iters/s
+u4_validacao   [  36% ] 001/020 VUs  03m38.3s/10m0s  03.64 iters/s
+
+running (03m42.1s), 001/040 VUs, 799 complete and 0 interrupted iterations
+u4_pdf         [  37% ] 001/020 VUs  03m39.3s/10m0s  03.65 iters/s
+u4_validacao   [  37% ] 000/020 VUs  03m39.3s/10m0s  03.65 iters/s
+
+running (03m43.1s), 003/040 VUs, 805 complete and 0 interrupted iterations
+u4_pdf         [  37% ] 002/020 VUs  03m40.3s/10m0s  03.67 iters/s
+u4_validacao   [  37% ] 001/020 VUs  03m40.3s/10m0s  03.67 iters/s
+
+running (03m44.1s), 003/040 VUs, 813 complete and 0 interrupted iterations
+u4_pdf         [  37% ] 002/020 VUs  03m41.3s/10m0s  03.69 iters/s
+u4_validacao   [  37% ] 001/020 VUs  03m41.3s/10m0s  03.69 iters/s
+
+running (03m45.1s), 001/040 VUs, 821 complete and 0 interrupted iterations
+u4_pdf         [  37% ] 001/020 VUs  03m42.3s/10m0s  03.70 iters/s
+u4_validacao   [  37% ] 000/020 VUs  03m42.3s/10m0s  03.70 iters/s
+
+running (03m46.1s), 002/040 VUs, 828 complete and 0 interrupted iterations
+u4_pdf         [  37% ] 002/020 VUs  03m43.3s/10m0s  03.72 iters/s
+u4_validacao   [  37% ] 000/020 VUs  03m43.3s/10m0s  03.72 iters/s
+
+running (03m47.1s), 003/040 VUs, 835 complete and 0 interrupted iterations
+u4_pdf         [  37% ] 002/020 VUs  03m44.3s/10m0s  03.74 iters/s
+u4_validacao   [  37% ] 001/020 VUs  03m44.3s/10m0s  03.74 iters/s
+
+running (03m48.1s), 003/040 VUs, 843 complete and 0 interrupted iterations
+u4_pdf         [  38% ] 002/020 VUs  03m45.3s/10m0s  03.76 iters/s
+u4_validacao   [  38% ] 001/020 VUs  03m45.3s/10m0s  03.76 iters/s
+
+running (03m49.1s), 002/040 VUs, 850 complete and 0 interrupted iterations
+u4_pdf         [  38% ] 002/020 VUs  03m46.3s/10m0s  03.77 iters/s
+u4_validacao   [  38% ] 000/020 VUs  03m46.3s/10m0s  03.77 iters/s
+
+running (03m50.1s), 002/040 VUs, 858 complete and 0 interrupted iterations
+u4_pdf         [  38% ] 002/020 VUs  03m47.3s/10m0s  03.79 iters/s
+u4_validacao   [  38% ] 000/020 VUs  03m47.3s/10m0s  03.79 iters/s
+
+running (03m51.1s), 003/040 VUs, 865 complete and 0 interrupted iterations
+u4_pdf         [  38% ] 002/020 VUs  03m48.3s/10m0s  03.81 iters/s
+u4_validacao   [  38% ] 001/020 VUs  03m48.3s/10m0s  03.81 iters/s
+
+running (03m52.1s), 003/040 VUs, 873 complete and 0 interrupted iterations
+u4_pdf         [  38% ] 002/020 VUs  03m49.3s/10m0s  03.82 iters/s
+u4_validacao   [  38% ] 001/020 VUs  03m49.3s/10m0s  03.82 iters/s
+
+running (03m53.1s), 003/040 VUs, 881 complete and 0 interrupted iterations
+u4_pdf         [  38% ] 002/020 VUs  03m50.3s/10m0s  03.84 iters/s
+u4_validacao   [  38% ] 001/020 VUs  03m50.3s/10m0s  03.84 iters/s
+
+running (03m54.1s), 001/040 VUs, 889 complete and 0 interrupted iterations
+u4_pdf         [  39% ] 001/020 VUs  03m51.3s/10m0s  03.85 iters/s
+u4_validacao   [  39% ] 000/020 VUs  03m51.3s/10m0s  03.85 iters/s
+
+running (03m55.1s), 002/040 VUs, 896 complete and 0 interrupted iterations
+u4_pdf         [  39% ] 002/020 VUs  03m52.3s/10m0s  03.87 iters/s
+u4_validacao   [  39% ] 000/020 VUs  03m52.3s/10m0s  03.87 iters/s
+
+running (03m56.1s), 002/040 VUs, 904 complete and 0 interrupted iterations
+u4_pdf         [  39% ] 002/020 VUs  03m53.3s/10m0s  03.89 iters/s
+u4_validacao   [  39% ] 000/020 VUs  03m53.3s/10m0s  03.89 iters/s
+
+running (03m57.1s), 003/040 VUs, 911 complete and 0 interrupted iterations
+u4_pdf         [  39% ] 002/020 VUs  03m54.3s/10m0s  03.91 iters/s
+u4_validacao   [  39% ] 001/020 VUs  03m54.3s/10m0s  03.91 iters/s
+
+running (03m58.1s), 003/040 VUs, 919 complete and 0 interrupted iterations
+u4_pdf         [  39% ] 002/020 VUs  03m55.3s/10m0s  03.92 iters/s
+u4_validacao   [  39% ] 001/020 VUs  03m55.3s/10m0s  03.92 iters/s
+
+running (03m59.1s), 003/040 VUs, 927 complete and 0 interrupted iterations
+u4_pdf         [  39% ] 002/020 VUs  03m56.3s/10m0s  03.94 iters/s
+u4_validacao   [  39% ] 001/020 VUs  03m56.3s/10m0s  03.94 iters/s
+
+running (04m00.1s), 003/040 VUs, 935 complete and 0 interrupted iterations
+u4_pdf         [  40% ] 002/020 VUs  03m57.3s/10m0s  03.96 iters/s
+u4_validacao   [  40% ] 001/020 VUs  03m57.3s/10m0s  03.96 iters/s
+
+running (04m01.1s), 003/040 VUs, 943 complete and 0 interrupted iterations
+u4_pdf         [  40% ] 002/020 VUs  03m58.3s/10m0s  03.97 iters/s
+u4_validacao   [  40% ] 001/020 VUs  03m58.3s/10m0s  03.97 iters/s
+
+running (04m02.1s), 003/040 VUs, 951 complete and 0 interrupted iterations
+u4_pdf         [  40% ] 002/020 VUs  03m59.3s/10m0s  03.99 iters/s
+u4_validacao   [  40% ] 001/020 VUs  03m59.3s/10m0s  03.99 iters/s
+
+running (04m03.1s), 003/040 VUs, 959 complete and 0 interrupted iterations
+u4_pdf         [  40% ] 002/020 VUs  04m00.3s/10m0s  04.01 iters/s
+u4_validacao   [  40% ] 001/020 VUs  04m00.3s/10m0s  04.01 iters/s
+
+running (04m04.1s), 003/040 VUs, 967 complete and 0 interrupted iterations
+u4_pdf         [  40% ] 002/020 VUs  04m01.3s/10m0s  04.02 iters/s
+u4_validacao   [  40% ] 001/020 VUs  04m01.3s/10m0s  04.02 iters/s
+
+running (04m05.1s), 003/040 VUs, 975 complete and 0 interrupted iterations
+u4_pdf         [  40% ] 002/020 VUs  04m02.3s/10m0s  04.04 iters/s
+u4_validacao   [  40% ] 001/020 VUs  04m02.3s/10m0s  04.04 iters/s
+
+running (04m06.1s), 003/040 VUs, 983 complete and 0 interrupted iterations
+u4_pdf         [  41% ] 002/020 VUs  04m03.3s/10m0s  04.06 iters/s
+u4_validacao   [  41% ] 001/020 VUs  04m03.3s/10m0s  04.06 iters/s
+
+running (04m07.1s), 003/040 VUs, 991 complete and 0 interrupted iterations
+u4_pdf         [  41% ] 002/020 VUs  04m04.3s/10m0s  04.07 iters/s
+u4_validacao   [  41% ] 001/020 VUs  04m04.3s/10m0s  04.07 iters/s
+
+running (04m08.1s), 003/040 VUs, 999 complete and 0 interrupted iterations
+u4_pdf         [  41% ] 002/020 VUs  04m05.3s/10m0s  04.09 iters/s
+u4_validacao   [  41% ] 001/020 VUs  04m05.3s/10m0s  04.09 iters/s
+
+running (04m09.1s), 003/040 VUs, 1007 complete and 0 interrupted iterations
+u4_pdf         [  41% ] 002/020 VUs  04m06.3s/10m0s  04.10 iters/s
+u4_validacao   [  41% ] 001/020 VUs  04m06.3s/10m0s  04.10 iters/s
+
+running (04m10.1s), 002/040 VUs, 1016 complete and 0 interrupted iterations
+u4_pdf         [  41% ] 002/020 VUs  04m07.3s/10m0s  04.12 iters/s
+u4_validacao   [  41% ] 000/020 VUs  04m07.3s/10m0s  04.12 iters/s
+
+running (04m11.1s), 001/040 VUs, 1025 complete and 0 interrupted iterations
+u4_pdf         [  41% ] 001/020 VUs  04m08.3s/10m0s  04.14 iters/s
+u4_validacao   [  41% ] 000/020 VUs  04m08.3s/10m0s  04.14 iters/s
+
+running (04m12.1s), 002/040 VUs, 1032 complete and 0 interrupted iterations
+u4_pdf         [  42% ] 002/020 VUs  04m09.3s/10m0s  04.15 iters/s
+u4_validacao   [  42% ] 000/020 VUs  04m09.3s/10m0s  04.15 iters/s
+
+running (04m13.1s), 004/040 VUs, 1040 complete and 0 interrupted iterations
+u4_pdf         [  42% ] 003/020 VUs  04m10.3s/10m0s  04.17 iters/s
+u4_validacao   [  42% ] 001/020 VUs  04m10.3s/10m0s  04.17 iters/s
+
+running (04m14.1s), 003/040 VUs, 1049 complete and 0 interrupted iterations
+u4_pdf         [  42% ] 002/020 VUs  04m11.3s/10m0s  04.19 iters/s
+u4_validacao   [  42% ] 001/020 VUs  04m11.3s/10m0s  04.19 iters/s
+
+running (04m15.1s), 003/040 VUs, 1057 complete and 0 interrupted iterations
+u4_pdf         [  42% ] 002/020 VUs  04m12.3s/10m0s  04.21 iters/s
+u4_validacao   [  42% ] 001/020 VUs  04m12.3s/10m0s  04.21 iters/s
+
+running (04m16.1s), 002/040 VUs, 1066 complete and 0 interrupted iterations
+u4_pdf         [  42% ] 002/020 VUs  04m13.3s/10m0s  04.22 iters/s
+u4_validacao   [  42% ] 000/020 VUs  04m13.3s/10m0s  04.22 iters/s
+
+running (04m17.1s), 002/040 VUs, 1074 complete and 0 interrupted iterations
+u4_pdf         [  42% ] 002/020 VUs  04m14.3s/10m0s  04.24 iters/s
+u4_validacao   [  42% ] 000/020 VUs  04m14.3s/10m0s  04.24 iters/s
+
+running (04m18.1s), 004/040 VUs, 1082 complete and 0 interrupted iterations
+u4_pdf         [  43% ] 003/020 VUs  04m15.3s/10m0s  04.26 iters/s
+u4_validacao   [  43% ] 001/020 VUs  04m15.3s/10m0s  04.26 iters/s
+
+running (04m19.1s), 003/040 VUs, 1091 complete and 0 interrupted iterations
+u4_pdf         [  43% ] 002/020 VUs  04m16.3s/10m0s  04.27 iters/s
+u4_validacao   [  43% ] 001/020 VUs  04m16.3s/10m0s  04.27 iters/s
+
+running (04m20.1s), 002/040 VUs, 1100 complete and 0 interrupted iterations
+u4_pdf         [  43% ] 002/020 VUs  04m17.3s/10m0s  04.29 iters/s
+u4_validacao   [  43% ] 000/020 VUs  04m17.3s/10m0s  04.29 iters/s
+
+running (04m21.1s), 003/040 VUs, 1109 complete and 0 interrupted iterations
+u4_pdf         [  43% ] 002/020 VUs  04m18.3s/10m0s  04.31 iters/s
+u4_validacao   [  43% ] 001/020 VUs  04m18.3s/10m0s  04.31 iters/s
+
+running (04m22.1s), 003/040 VUs, 1117 complete and 0 interrupted iterations
+u4_pdf         [  43% ] 002/020 VUs  04m19.3s/10m0s  04.32 iters/s
+u4_validacao   [  43% ] 001/020 VUs  04m19.3s/10m0s  04.32 iters/s
+
+running (04m23.1s), 002/040 VUs, 1126 complete and 0 interrupted iterations
+u4_pdf         [  43% ] 002/020 VUs  04m20.3s/10m0s  04.34 iters/s
+u4_validacao   [  43% ] 000/020 VUs  04m20.3s/10m0s  04.34 iters/s
+
+running (04m24.1s), 004/040 VUs, 1134 complete and 0 interrupted iterations
+u4_pdf         [  44% ] 003/020 VUs  04m21.3s/10m0s  04.36 iters/s
+u4_validacao   [  44% ] 001/020 VUs  04m21.3s/10m0s  04.36 iters/s
+
+running (04m25.1s), 003/040 VUs, 1143 complete and 0 interrupted iterations
+u4_pdf         [  44% ] 002/020 VUs  04m22.3s/10m0s  04.37 iters/s
+u4_validacao   [  44% ] 001/020 VUs  04m22.3s/10m0s  04.37 iters/s
+
+running (04m26.1s), 002/040 VUs, 1152 complete and 0 interrupted iterations
+u4_pdf         [  44% ] 002/020 VUs  04m23.3s/10m0s  04.39 iters/s
+u4_validacao   [  44% ] 000/020 VUs  04m23.3s/10m0s  04.39 iters/s
+
+running (04m27.1s), 003/040 VUs, 1161 complete and 0 interrupted iterations
+u4_pdf         [  44% ] 002/020 VUs  04m24.3s/10m0s  04.41 iters/s
+u4_validacao   [  44% ] 001/020 VUs  04m24.3s/10m0s  04.41 iters/s
+
+running (04m28.1s), 004/040 VUs, 1168 complete and 0 interrupted iterations
+u4_pdf         [  44% ] 003/020 VUs  04m25.3s/10m0s  04.42 iters/s
+u4_validacao   [  44% ] 001/020 VUs  04m25.3s/10m0s  04.42 iters/s
+
+running (04m29.1s), 005/040 VUs, 1177 complete and 0 interrupted iterations
+u4_pdf         [  44% ] 003/020 VUs  04m26.3s/10m0s  04.44 iters/s
+u4_validacao   [  44% ] 002/020 VUs  04m26.3s/10m0s  04.44 iters/s
+
+running (04m30.1s), 010/040 VUs, 1180 complete and 0 interrupted iterations
+u4_pdf         [  45% ] 006/020 VUs  04m27.3s/10m0s  04.46 iters/s
+u4_validacao   [  45% ] 004/020 VUs  04m27.3s/10m0s  04.46 iters/s
+
+running (04m31.1s), 010/040 VUs, 1188 complete and 0 interrupted iterations
+u4_pdf         [  45% ] 007/020 VUs  04m28.3s/10m0s  04.47 iters/s
+u4_validacao   [  45% ] 003/020 VUs  04m28.3s/10m0s  04.47 iters/s
+
+running (04m32.1s), 005/040 VUs, 1203 complete and 0 interrupted iterations
+u4_pdf         [  45% ] 004/020 VUs  04m29.3s/10m0s  04.49 iters/s
+u4_validacao   [  45% ] 001/020 VUs  04m29.3s/10m0s  04.49 iters/s
+
+running (04m33.1s), 002/040 VUs, 1214 complete and 0 interrupted iterations
+u4_pdf         [  45% ] 002/020 VUs  04m30.3s/10m0s  04.50 iters/s
+u4_validacao   [  45% ] 000/020 VUs  04m30.3s/10m0s  04.50 iters/s
+
+running (04m34.1s), 003/040 VUs, 1223 complete and 0 interrupted iterations
+u4_pdf         [  45% ] 002/020 VUs  04m31.3s/10m0s  04.52 iters/s
+u4_validacao   [  45% ] 001/020 VUs  04m31.3s/10m0s  04.52 iters/s
+
+running (04m35.1s), 002/040 VUs, 1232 complete and 0 interrupted iterations
+u4_pdf         [  45% ] 002/020 VUs  04m32.3s/10m0s  04.54 iters/s
+u4_validacao   [  45% ] 000/020 VUs  04m32.3s/10m0s  04.54 iters/s
+
+running (04m36.1s), 003/040 VUs, 1241 complete and 0 interrupted iterations
+u4_pdf         [  46% ] 002/020 VUs  04m33.3s/10m0s  04.56 iters/s
+u4_validacao   [  46% ] 001/020 VUs  04m33.3s/10m0s  04.56 iters/s
+
+running (04m37.1s), 004/040 VUs, 1250 complete and 0 interrupted iterations
+u4_pdf         [  46% ] 003/020 VUs  04m34.3s/10m0s  04.57 iters/s
+u4_validacao   [  46% ] 001/020 VUs  04m34.3s/10m0s  04.57 iters/s
+
+running (04m38.1s), 004/040 VUs, 1258 complete and 0 interrupted iterations
+u4_pdf         [  46% ] 003/020 VUs  04m35.3s/10m0s  04.59 iters/s
+u4_validacao   [  46% ] 001/020 VUs  04m35.3s/10m0s  04.59 iters/s
+
+running (04m39.1s), 004/040 VUs, 1268 complete and 0 interrupted iterations
+u4_pdf         [  46% ] 003/020 VUs  04m36.3s/10m0s  04.61 iters/s
+u4_validacao   [  46% ] 001/020 VUs  04m36.3s/10m0s  04.61 iters/s
+
+running (04m40.1s), 002/040 VUs, 1278 complete and 0 interrupted iterations
+u4_pdf         [  46% ] 002/020 VUs  04m37.3s/10m0s  04.62 iters/s
+u4_validacao   [  46% ] 000/020 VUs  04m37.3s/10m0s  04.62 iters/s
+
+running (04m41.1s), 003/040 VUs, 1287 complete and 0 interrupted iterations
+u4_pdf         [  46% ] 002/020 VUs  04m38.3s/10m0s  04.64 iters/s
+u4_validacao   [  46% ] 001/020 VUs  04m38.3s/10m0s  04.64 iters/s
+
+running (04m42.1s), 004/040 VUs, 1296 complete and 0 interrupted iterations
+u4_pdf         [  47% ] 003/020 VUs  04m39.3s/10m0s  04.66 iters/s
+u4_validacao   [  47% ] 001/020 VUs  04m39.3s/10m0s  04.66 iters/s
+
+running (04m43.1s), 004/040 VUs, 1304 complete and 0 interrupted iterations
+u4_pdf         [  47% ] 003/020 VUs  04m40.3s/10m0s  04.67 iters/s
+u4_validacao   [  47% ] 001/020 VUs  04m40.3s/10m0s  04.67 iters/s
+
+running (04m44.1s), 004/040 VUs, 1314 complete and 0 interrupted iterations
+u4_pdf         [  47% ] 003/020 VUs  04m41.3s/10m0s  04.69 iters/s
+u4_validacao   [  47% ] 001/020 VUs  04m41.3s/10m0s  04.69 iters/s
+
+running (04m45.1s), 004/040 VUs, 1324 complete and 0 interrupted iterations
+u4_pdf         [  47% ] 003/020 VUs  04m42.3s/10m0s  04.71 iters/s
+u4_validacao   [  47% ] 001/020 VUs  04m42.3s/10m0s  04.71 iters/s
+
+running (04m46.1s), 002/040 VUs, 1334 complete and 0 interrupted iterations
+u4_pdf         [  47% ] 002/020 VUs  04m43.3s/10m0s  04.72 iters/s
+u4_validacao   [  47% ] 000/020 VUs  04m43.3s/10m0s  04.72 iters/s
+
+running (04m47.1s), 004/040 VUs, 1342 complete and 0 interrupted iterations
+u4_pdf         [  47% ] 003/020 VUs  04m44.3s/10m0s  04.74 iters/s
+u4_validacao   [  47% ] 001/020 VUs  04m44.3s/10m0s  04.74 iters/s
+
+running (04m48.1s), 004/040 VUs, 1352 complete and 0 interrupted iterations
+u4_pdf         [  48% ] 003/020 VUs  04m45.3s/10m0s  04.76 iters/s
+u4_validacao   [  48% ] 001/020 VUs  04m45.3s/10m0s  04.76 iters/s
+
+running (04m49.1s), 004/040 VUs, 1362 complete and 0 interrupted iterations
+u4_pdf         [  48% ] 003/020 VUs  04m46.3s/10m0s  04.77 iters/s
+u4_validacao   [  48% ] 001/020 VUs  04m46.3s/10m0s  04.77 iters/s
+
+running (04m50.1s), 002/040 VUs, 1372 complete and 0 interrupted iterations
+u4_pdf         [  48% ] 002/020 VUs  04m47.3s/10m0s  04.79 iters/s
+u4_validacao   [  48% ] 000/020 VUs  04m47.3s/10m0s  04.79 iters/s
+
+running (04m51.1s), 002/040 VUs, 1382 complete and 0 interrupted iterations
+u4_pdf         [  48% ] 002/020 VUs  04m48.3s/10m0s  04.80 iters/s
+u4_validacao   [  48% ] 000/020 VUs  04m48.3s/10m0s  04.80 iters/s
+
+running (04m52.1s), 004/040 VUs, 1390 complete and 0 interrupted iterations
+u4_pdf         [  48% ] 003/020 VUs  04m49.3s/10m0s  04.82 iters/s
+u4_validacao   [  48% ] 001/020 VUs  04m49.3s/10m0s  04.82 iters/s
+
+running (04m53.1s), 004/040 VUs, 1400 complete and 0 interrupted iterations
+u4_pdf         [  48% ] 003/020 VUs  04m50.3s/10m0s  04.84 iters/s
+u4_validacao   [  48% ] 001/020 VUs  04m50.3s/10m0s  04.84 iters/s
+
+running (04m54.1s), 004/040 VUs, 1410 complete and 0 interrupted iterations
+u4_pdf         [  49% ] 003/020 VUs  04m51.3s/10m0s  04.86 iters/s
+u4_validacao   [  49% ] 001/020 VUs  04m51.3s/10m0s  04.86 iters/s
+
+running (04m55.1s), 004/040 VUs, 1420 complete and 0 interrupted iterations
+u4_pdf         [  49% ] 003/020 VUs  04m52.3s/10m0s  04.87 iters/s
+u4_validacao   [  49% ] 001/020 VUs  04m52.3s/10m0s  04.87 iters/s
+
+running (04m56.1s), 002/040 VUs, 1430 complete and 0 interrupted iterations
+u4_pdf         [  49% ] 002/020 VUs  04m53.3s/10m0s  04.89 iters/s
+u4_validacao   [  49% ] 000/020 VUs  04m53.3s/10m0s  04.89 iters/s
+
+running (04m57.1s), 002/040 VUs, 1440 complete and 0 interrupted iterations
+u4_pdf         [  49% ] 002/020 VUs  04m54.3s/10m0s  04.90 iters/s
+u4_validacao   [  49% ] 000/020 VUs  04m54.3s/10m0s  04.90 iters/s
+
+running (04m58.1s), 004/040 VUs, 1448 complete and 0 interrupted iterations
+u4_pdf         [  49% ] 003/020 VUs  04m55.3s/10m0s  04.92 iters/s
+u4_validacao   [  49% ] 001/020 VUs  04m55.3s/10m0s  04.92 iters/s
+
+running (04m59.1s), 004/040 VUs, 1458 complete and 0 interrupted iterations
+u4_pdf         [  49% ] 003/020 VUs  04m56.3s/10m0s  04.94 iters/s
+u4_validacao   [  49% ] 001/020 VUs  04m56.3s/10m0s  04.94 iters/s
+
+running (05m00.1s), 004/040 VUs, 1468 complete and 0 interrupted iterations
+u4_pdf         [  50% ] 003/020 VUs  04m57.3s/10m0s  04.95 iters/s
+u4_validacao   [  50% ] 001/020 VUs  04m57.3s/10m0s  04.95 iters/s
+
+running (05m01.1s), 004/040 VUs, 1478 complete and 0 interrupted iterations
+u4_pdf         [  50% ] 003/020 VUs  04m58.3s/10m0s  04.97 iters/s
+u4_validacao   [  50% ] 001/020 VUs  04m58.3s/10m0s  04.97 iters/s
+
+running (05m02.1s), 004/040 VUs, 1488 complete and 0 interrupted iterations
+u4_pdf         [  50% ] 003/020 VUs  04m59.3s/10m0s  04.99 iters/s
+u4_validacao   [  50% ] 001/020 VUs  04m59.3s/10m0s  04.99 iters/s
+
+running (05m03.1s), 004/040 VUs, 1498 complete and 0 interrupted iterations
+u4_pdf         [  50% ] 003/020 VUs  05m00.3s/10m0s  05.00 iters/s
+u4_validacao   [  50% ] 001/020 VUs  05m00.3s/10m0s  05.00 iters/s
+
+running (05m04.1s), 004/040 VUs, 1508 complete and 0 interrupted iterations
+u4_pdf         [  50% ] 003/020 VUs  05m01.3s/10m0s  05.02 iters/s
+u4_validacao   [  50% ] 001/020 VUs  05m01.3s/10m0s  05.02 iters/s
+
+running (05m05.1s), 004/040 VUs, 1518 complete and 0 interrupted iterations
+u4_pdf         [  50% ] 003/020 VUs  05m02.3s/10m0s  05.04 iters/s
+u4_validacao   [  50% ] 001/020 VUs  05m02.3s/10m0s  05.04 iters/s
+
+running (05m06.1s), 004/040 VUs, 1528 complete and 0 interrupted iterations
+u4_pdf         [  51% ] 003/020 VUs  05m03.3s/10m0s  05.05 iters/s
+u4_validacao   [  51% ] 001/020 VUs  05m03.3s/10m0s  05.05 iters/s
+
+running (05m07.1s), 004/040 VUs, 1538 complete and 0 interrupted iterations
+u4_pdf         [  51% ] 003/020 VUs  05m04.3s/10m0s  05.07 iters/s
+u4_validacao   [  51% ] 001/020 VUs  05m04.3s/10m0s  05.07 iters/s
+
+running (05m08.1s), 009/040 VUs, 1543 complete and 0 interrupted iterations
+u4_pdf         [  51% ] 006/020 VUs  05m05.3s/10m0s  05.09 iters/s
+u4_validacao   [  51% ] 003/020 VUs  05m05.3s/10m0s  05.09 iters/s
+
+running (05m09.1s), 012/040 VUs, 1550 complete and 0 interrupted iterations
+u4_pdf         [  51% ] 008/020 VUs  05m06.3s/10m0s  05.10 iters/s
+u4_validacao   [  51% ] 004/020 VUs  05m06.3s/10m0s  05.10 iters/s
+
+running (05m10.1s), 011/040 VUs, 1563 complete and 0 interrupted iterations
+u4_pdf         [  51% ] 008/020 VUs  05m07.3s/10m0s  05.12 iters/s
+u4_validacao   [  51% ] 003/020 VUs  05m07.3s/10m0s  05.12 iters/s
+
+running (05m11.1s), 013/040 VUs, 1571 complete and 0 interrupted iterations
+u4_pdf         [  51% ] 008/020 VUs  05m08.3s/10m0s  05.14 iters/s
+u4_validacao   [  51% ] 005/020 VUs  05m08.3s/10m0s  05.14 iters/s
+
+running (05m12.1s), 015/040 VUs, 1579 complete and 0 interrupted iterations
+u4_pdf         [  52% ] 010/020 VUs  05m09.3s/10m0s  05.16 iters/s
+u4_validacao   [  52% ] 005/020 VUs  05m09.3s/10m0s  05.16 iters/s
+
+running (05m13.1s), 021/040 VUs, 1583 complete and 0 interrupted iterations
+u4_pdf         [  52% ] 013/020 VUs  05m10.3s/10m0s  05.17 iters/s
+u4_validacao   [  52% ] 008/020 VUs  05m10.3s/10m0s  05.17 iters/s
+
+running (05m14.1s), 019/040 VUs, 1595 complete and 0 interrupted iterations
+u4_pdf         [  52% ] 013/020 VUs  05m11.3s/10m0s  05.19 iters/s
+u4_validacao   [  52% ] 006/020 VUs  05m11.3s/10m0s  05.19 iters/s
+
+running (05m15.1s), 017/040 VUs, 1607 complete and 0 interrupted iterations
+u4_pdf         [  52% ] 012/020 VUs  05m12.3s/10m0s  05.20 iters/s
+u4_validacao   [  52% ] 005/020 VUs  05m12.3s/10m0s  05.20 iters/s
+
+running (05m16.1s), 013/040 VUs, 1623 complete and 0 interrupted iterations
+u4_pdf         [  52% ] 009/020 VUs  05m13.3s/10m0s  05.22 iters/s
+u4_validacao   [  52% ] 004/020 VUs  05m13.3s/10m0s  05.22 iters/s
+
+running (05m17.1s), 008/040 VUs, 1638 complete and 0 interrupted iterations
+u4_pdf         [  52% ] 006/020 VUs  05m14.3s/10m0s  05.24 iters/s
+u4_validacao   [  52% ] 002/020 VUs  05m14.3s/10m0s  05.24 iters/s
+
+running (05m18.1s), 008/040 VUs, 1648 complete and 0 interrupted iterations
+u4_pdf         [  53% ] 006/020 VUs  05m15.3s/10m0s  05.26 iters/s
+u4_validacao   [  53% ] 002/020 VUs  05m15.3s/10m0s  05.26 iters/s
+
+running (05m19.1s), 011/040 VUs, 1655 complete and 0 interrupted iterations
+u4_pdf         [  53% ] 007/020 VUs  05m16.3s/10m0s  05.27 iters/s
+u4_validacao   [  53% ] 004/020 VUs  05m16.3s/10m0s  05.27 iters/s
+time="2026-11-26T08:37:58-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+
+running (05m20.1s), 016/040 VUs, 1662 complete and 0 interrupted iterations
+u4_pdf         [  53% ] 011/020 VUs  05m17.3s/10m0s  05.29 iters/s
+u4_validacao   [  53% ] 005/020 VUs  05m17.3s/10m0s  05.29 iters/s
+
+running (05m21.1s), 019/040 VUs, 1669 complete and 0 interrupted iterations
+u4_pdf         [  53% ] 013/020 VUs  05m18.3s/10m0s  05.31 iters/s
+u4_validacao   [  53% ] 006/020 VUs  05m18.3s/10m0s  05.31 iters/s
+
+running (05m22.1s), 015/040 VUs, 1683 complete and 0 interrupted iterations
+u4_pdf         [  53% ] 011/020 VUs  05m19.3s/10m0s  05.32 iters/s
+u4_validacao   [  53% ] 004/020 VUs  05m19.3s/10m0s  05.32 iters/s
+
+running (05m23.1s), 017/040 VUs, 1691 complete and 0 interrupted iterations
+u4_pdf         [  53% ] 012/020 VUs  05m20.3s/10m0s  05.34 iters/s
+u4_validacao   [  53% ] 006/020 VUs  05m20.3s/10m0s  05.34 iters/s
+
+running (05m24.1s), 018/040 VUs, 1702 complete and 0 interrupted iterations
+u4_pdf         [  54% ] 012/020 VUs  05m21.3s/10m0s  05.36 iters/s
+u4_validacao   [  54% ] 006/020 VUs  05m21.3s/10m0s  05.36 iters/s
+
+running (05m25.1s), 013/040 VUs, 1717 complete and 0 interrupted iterations
+u4_pdf         [  54% ] 008/020 VUs  05m22.3s/10m0s  05.37 iters/s
+u4_validacao   [  54% ] 005/020 VUs  05m22.3s/10m0s  05.37 iters/s
+
+running (05m26.1s), 011/040 VUs, 1731 complete and 0 interrupted iterations
+u4_pdf         [  54% ] 008/020 VUs  05m23.3s/10m0s  05.39 iters/s
+u4_validacao   [  54% ] 003/020 VUs  05m23.3s/10m0s  05.39 iters/s
+
+running (05m27.1s), 006/040 VUs, 1746 complete and 0 interrupted iterations
+u4_pdf         [  54% ] 005/020 VUs  05m24.3s/10m0s  05.41 iters/s
+u4_validacao   [  54% ] 001/020 VUs  05m24.3s/10m0s  05.41 iters/s
+
+running (05m28.1s), 005/040 VUs, 1757 complete and 0 interrupted iterations
+u4_pdf         [  54% ] 004/020 VUs  05m25.3s/10m0s  05.42 iters/s
+u4_validacao   [  54% ] 001/020 VUs  05m25.3s/10m0s  05.42 iters/s
+
+running (05m29.1s), 007/040 VUs, 1767 complete and 0 interrupted iterations
+u4_pdf         [  54% ] 005/020 VUs  05m26.3s/10m0s  05.44 iters/s
+u4_validacao   [  54% ] 002/020 VUs  05m26.3s/10m0s  05.44 iters/s
+
+running (05m30.1s), 005/040 VUs, 1779 complete and 0 interrupted iterations
+u4_pdf         [  55% ] 004/020 VUs  05m27.3s/10m0s  05.45 iters/s
+u4_validacao   [  55% ] 001/020 VUs  05m27.3s/10m0s  05.45 iters/s
+
+running (05m31.1s), 004/040 VUs, 1792 complete and 0 interrupted iterations
+u4_pdf         [  55% ] 003/020 VUs  05m28.3s/10m0s  05.47 iters/s
+u4_validacao   [  55% ] 001/020 VUs  05m28.3s/10m0s  05.47 iters/s
+
+running (05m32.1s), 004/040 VUs, 1802 complete and 0 interrupted iterations
+u4_pdf         [  55% ] 003/020 VUs  05m29.3s/10m0s  05.49 iters/s
+u4_validacao   [  55% ] 001/020 VUs  05m29.3s/10m0s  05.49 iters/s
+
+running (05m33.1s), 006/040 VUs, 1812 complete and 0 interrupted iterations
+u4_pdf         [  55% ] 004/020 VUs  05m30.3s/10m0s  05.51 iters/s
+u4_validacao   [  55% ] 002/020 VUs  05m30.3s/10m0s  05.51 iters/s
+
+running (05m34.1s), 004/040 VUs, 1824 complete and 0 interrupted iterations
+u4_pdf         [  55% ] 003/020 VUs  05m31.3s/10m0s  05.52 iters/s
+u4_validacao   [  55% ] 001/020 VUs  05m31.3s/10m0s  05.52 iters/s
+
+running (05m35.1s), 004/040 VUs, 1836 complete and 0 interrupted iterations
+u4_pdf         [  55% ] 003/020 VUs  05m32.3s/10m0s  05.54 iters/s
+u4_validacao   [  55% ] 001/020 VUs  05m32.3s/10m0s  05.54 iters/s
+
+running (05m36.1s), 003/040 VUs, 1847 complete and 0 interrupted iterations
+u4_pdf         [  56% ] 003/020 VUs  05m33.3s/10m0s  05.55 iters/s
+u4_validacao   [  56% ] 000/020 VUs  05m33.3s/10m0s  05.55 iters/s
+
+running (05m37.1s), 004/040 VUs, 1858 complete and 0 interrupted iterations
+u4_pdf         [  56% ] 003/020 VUs  05m34.3s/10m0s  05.57 iters/s
+u4_validacao   [  56% ] 001/020 VUs  05m34.3s/10m0s  05.57 iters/s
+
+running (05m38.1s), 005/040 VUs, 1867 complete and 0 interrupted iterations
+u4_pdf         [  56% ] 004/020 VUs  05m35.3s/10m0s  05.59 iters/s
+u4_validacao   [  56% ] 001/020 VUs  05m35.3s/10m0s  05.59 iters/s
+
+running (05m39.1s), 004/040 VUs, 1880 complete and 0 interrupted iterations
+u4_pdf         [  56% ] 003/020 VUs  05m36.3s/10m0s  05.61 iters/s
+u4_validacao   [  56% ] 001/020 VUs  05m36.3s/10m0s  05.61 iters/s
+
+running (05m40.1s), 004/040 VUs, 1892 complete and 0 interrupted iterations
+u4_pdf         [  56% ] 003/020 VUs  05m37.3s/10m0s  05.62 iters/s
+u4_validacao   [  56% ] 001/020 VUs  05m37.3s/10m0s  05.62 iters/s
+
+running (05m41.1s), 004/040 VUs, 1902 complete and 0 interrupted iterations
+u4_pdf         [  56% ] 003/020 VUs  05m38.3s/10m0s  05.64 iters/s
+u4_validacao   [  56% ] 001/020 VUs  05m38.3s/10m0s  05.64 iters/s
+
+running (05m42.1s), 004/040 VUs, 1914 complete and 0 interrupted iterations
+u4_pdf         [  57% ] 003/020 VUs  05m39.3s/10m0s  05.66 iters/s
+u4_validacao   [  57% ] 001/020 VUs  05m39.3s/10m0s  05.66 iters/s
+
+running (05m43.1s), 007/040 VUs, 1923 complete and 0 interrupted iterations
+u4_pdf         [  57% ] 005/020 VUs  05m40.3s/10m0s  05.67 iters/s
+u4_validacao   [  57% ] 002/020 VUs  05m40.3s/10m0s  05.67 iters/s
+
+running (05m44.1s), 005/040 VUs, 1935 complete and 0 interrupted iterations
+u4_pdf         [  57% ] 004/020 VUs  05m41.3s/10m0s  05.69 iters/s
+u4_validacao   [  57% ] 001/020 VUs  05m41.3s/10m0s  05.69 iters/s
+
+running (05m45.1s), 004/040 VUs, 1948 complete and 0 interrupted iterations
+u4_pdf         [  57% ] 003/020 VUs  05m42.3s/10m0s  05.71 iters/s
+u4_validacao   [  57% ] 001/020 VUs  05m42.3s/10m0s  05.71 iters/s
+
+running (05m46.1s), 004/040 VUs, 1960 complete and 0 interrupted iterations
+u4_pdf         [  57% ] 003/020 VUs  05m43.3s/10m0s  05.72 iters/s
+u4_validacao   [  57% ] 001/020 VUs  05m43.3s/10m0s  05.72 iters/s
+
+running (05m47.1s), 002/040 VUs, 1972 complete and 0 interrupted iterations
+u4_pdf         [  57% ] 002/020 VUs  05m44.3s/10m0s  05.74 iters/s
+u4_validacao   [  57% ] 000/020 VUs  05m44.3s/10m0s  05.74 iters/s
+
+running (05m48.1s), 004/040 VUs, 1982 complete and 0 interrupted iterations
+u4_pdf         [  58% ] 003/020 VUs  05m45.3s/10m0s  05.75 iters/s
+u4_validacao   [  58% ] 001/020 VUs  05m45.3s/10m0s  05.75 iters/s
+
+running (05m49.1s), 006/040 VUs, 1992 complete and 0 interrupted iterations
+u4_pdf         [  58% ] 005/020 VUs  05m46.3s/10m0s  05.77 iters/s
+u4_validacao   [  58% ] 001/020 VUs  05m46.3s/10m0s  05.77 iters/s
+
+running (05m50.1s), 004/040 VUs, 2006 complete and 0 interrupted iterations
+u4_pdf         [  58% ] 003/020 VUs  05m47.3s/10m0s  05.79 iters/s
+u4_validacao   [  58% ] 001/020 VUs  05m47.3s/10m0s  05.79 iters/s
+
+running (05m51.1s), 005/040 VUs, 2017 complete and 0 interrupted iterations
+u4_pdf         [  58% ] 004/020 VUs  05m48.3s/10m0s  05.81 iters/s
+u4_validacao   [  58% ] 001/020 VUs  05m48.3s/10m0s  05.81 iters/s
+
+running (05m52.1s), 004/040 VUs, 2028 complete and 0 interrupted iterations
+u4_pdf         [  58% ] 003/020 VUs  05m49.3s/10m0s  05.82 iters/s
+u4_validacao   [  58% ] 001/020 VUs  05m49.3s/10m0s  05.82 iters/s
+
+running (05m53.1s), 007/040 VUs, 2037 complete and 0 interrupted iterations
+u4_pdf         [  58% ] 005/020 VUs  05m50.3s/10m0s  05.84 iters/s
+u4_validacao   [  58% ] 002/020 VUs  05m50.3s/10m0s  05.84 iters/s
+
+running (05m54.1s), 007/040 VUs, 2049 complete and 0 interrupted iterations
+u4_pdf         [  59% ] 005/020 VUs  05m51.3s/10m0s  05.86 iters/s
+u4_validacao   [  59% ] 002/020 VUs  05m51.3s/10m0s  05.86 iters/s
+
+running (05m55.1s), 006/040 VUs, 2062 complete and 0 interrupted iterations
+u4_pdf         [  59% ] 005/020 VUs  05m52.3s/10m0s  05.87 iters/s
+u4_validacao   [  59% ] 001/020 VUs  05m52.3s/10m0s  05.87 iters/s
+
+running (05m56.1s), 005/040 VUs, 2075 complete and 0 interrupted iterations
+u4_pdf         [  59% ] 004/020 VUs  05m53.3s/10m0s  05.89 iters/s
+u4_validacao   [  59% ] 001/020 VUs  05m53.3s/10m0s  05.89 iters/s
+
+running (05m57.1s), 004/040 VUs, 2088 complete and 0 interrupted iterations
+u4_pdf         [  59% ] 003/020 VUs  05m54.3s/10m0s  05.91 iters/s
+u4_validacao   [  59% ] 001/020 VUs  05m54.3s/10m0s  05.91 iters/s
+
+running (05m58.1s), 007/040 VUs, 2097 complete and 0 interrupted iterations
+u4_pdf         [  59% ] 005/020 VUs  05m55.3s/10m0s  05.92 iters/s
+u4_validacao   [  59% ] 002/020 VUs  05m55.3s/10m0s  05.92 iters/s
+
+running (05m59.1s), 005/040 VUs, 2109 complete and 0 interrupted iterations
+u4_pdf         [  59% ] 004/020 VUs  05m56.3s/10m0s  05.94 iters/s
+u4_validacao   [  59% ] 001/020 VUs  05m56.3s/10m0s  05.94 iters/s
+
+running (06m00.1s), 005/040 VUs, 2121 complete and 0 interrupted iterations
+u4_pdf         [  60% ] 004/020 VUs  05m57.3s/10m0s  05.95 iters/s
+u4_validacao   [  60% ] 001/020 VUs  05m57.3s/10m0s  05.95 iters/s
+
+running (06m01.1s), 009/040 VUs, 2129 complete and 0 interrupted iterations
+u4_pdf         [  60% ] 006/020 VUs  05m58.3s/10m0s  05.97 iters/s
+u4_validacao   [  60% ] 003/020 VUs  05m58.3s/10m0s  05.97 iters/s
+
+running (06m02.1s), 015/040 VUs, 2135 complete and 0 interrupted iterations
+u4_pdf         [  60% ] 009/020 VUs  05m59.3s/10m0s  05.99 iters/s
+u4_validacao   [  60% ] 006/020 VUs  05m59.3s/10m0s  05.99 iters/s
+
+running (06m03.1s), 021/040 VUs, 2141 complete and 0 interrupted iterations
+u4_pdf         [  60% ] 013/020 VUs  06m00.3s/10m0s  06.00 iters/s
+u4_validacao   [  60% ] 008/020 VUs  06m00.3s/10m0s  06.00 iters/s
+
+running (06m04.1s), 023/040 VUs, 2151 complete and 0 interrupted iterations
+u4_pdf         [  60% ] 013/020 VUs  06m01.3s/10m0s  06.02 iters/s
+u4_validacao   [  60% ] 010/020 VUs  06m01.3s/10m0s  06.02 iters/s
+
+running (06m05.1s), 022/040 VUs, 2164 complete and 0 interrupted iterations
+u4_pdf         [  60% ] 014/020 VUs  06m02.3s/10m0s  06.04 iters/s
+u4_validacao   [  60% ] 008/020 VUs  06m02.3s/10m0s  06.04 iters/s
+
+running (06m06.1s), 021/040 VUs, 2177 complete and 0 interrupted iterations
+u4_pdf         [  61% ] 014/020 VUs  06m03.3s/10m0s  06.05 iters/s
+u4_validacao   [  61% ] 007/020 VUs  06m03.3s/10m0s  06.05 iters/s
+
+running (06m07.1s), 022/040 VUs, 2190 complete and 0 interrupted iterations
+u4_pdf         [  61% ] 015/020 VUs  06m04.3s/10m0s  06.07 iters/s
+u4_validacao   [  61% ] 007/020 VUs  06m04.3s/10m0s  06.07 iters/s
+
+running (06m08.1s), 021/040 VUs, 2203 complete and 0 interrupted iterations
+u4_pdf         [  61% ] 014/020 VUs  06m05.3s/10m0s  06.09 iters/s
+u4_validacao   [  61% ] 007/020 VUs  06m05.3s/10m0s  06.09 iters/s
+
+running (06m09.1s), 024/040 VUs, 2212 complete and 0 interrupted iterations
+u4_pdf         [  61% ] 016/020 VUs  06m06.3s/10m0s  06.11 iters/s
+u4_validacao   [  61% ] 008/020 VUs  06m06.3s/10m0s  06.11 iters/s
+
+running (06m10.1s), 025/040 VUs, 2223 complete and 0 interrupted iterations
+u4_pdf         [  61% ] 018/020 VUs  06m07.3s/10m0s  06.12 iters/s
+u4_validacao   [  61% ] 007/020 VUs  06m07.3s/10m0s  06.12 iters/s
+
+running (06m11.1s), 024/040 VUs, 2236 complete and 0 interrupted iterations
+u4_pdf         [  61% ] 017/020 VUs  06m08.3s/10m0s  06.14 iters/s
+u4_validacao   [  61% ] 007/020 VUs  06m08.3s/10m0s  06.14 iters/s
+
+running (06m12.1s), 020/040 VUs, 2252 complete and 0 interrupted iterations
+u4_pdf         [  62% ] 014/020 VUs  06m09.3s/10m0s  06.15 iters/s
+u4_validacao   [  62% ] 006/020 VUs  06m09.3s/10m0s  06.15 iters/s
+
+running (06m13.1s), 023/040 VUs, 2261 complete and 0 interrupted iterations
+u4_pdf         [  62% ] 016/020 VUs  06m10.3s/10m0s  06.17 iters/s
+u4_validacao   [  62% ] 007/020 VUs  06m10.3s/10m0s  06.17 iters/s
+
+running (06m14.1s), 024/040 VUs, 2272 complete and 0 interrupted iterations
+u4_pdf         [  62% ] 016/020 VUs  06m11.3s/10m0s  06.19 iters/s
+u4_validacao   [  62% ] 008/020 VUs  06m11.3s/10m0s  06.19 iters/s
+
+running (06m15.1s), 028/040 VUs, 2282 complete and 0 interrupted iterations
+u4_pdf         [  62% ] 019/020 VUs  06m12.3s/10m0s  06.21 iters/s
+u4_validacao   [  62% ] 009/020 VUs  06m12.3s/10m0s  06.21 iters/s
+
+running (06m16.1s), 027/040 VUs, 2295 complete and 0 interrupted iterations
+u4_pdf         [  62% ] 019/020 VUs  06m13.3s/10m0s  06.22 iters/s
+u4_validacao   [  62% ] 008/020 VUs  06m13.3s/10m0s  06.22 iters/s
+
+running (06m17.1s), 023/040 VUs, 2311 complete and 0 interrupted iterations
+u4_pdf         [  62% ] 017/020 VUs  06m14.3s/10m0s  06.24 iters/s
+u4_validacao   [  62% ] 006/020 VUs  06m14.3s/10m0s  06.24 iters/s
+
+running (06m18.1s), 026/040 VUs, 2320 complete and 0 interrupted iterations
+u4_pdf         [  63% ] 017/020 VUs  06m15.3s/10m0s  06.25 iters/s
+u4_validacao   [  63% ] 009/020 VUs  06m15.3s/10m0s  06.25 iters/s
+
+running (06m19.1s), 029/040 VUs, 2331 complete and 0 interrupted iterations
+u4_pdf         [  63% ] 019/020 VUs  06m16.3s/10m0s  06.27 iters/s
+u4_validacao   [  63% ] 010/020 VUs  06m16.3s/10m0s  06.27 iters/s
+
+running (06m20.1s), 027/040 VUs, 2344 complete and 0 interrupted iterations
+u4_pdf         [  63% ] 016/020 VUs  06m17.3s/10m0s  06.29 iters/s
+u4_validacao   [  63% ] 011/020 VUs  06m17.3s/10m0s  06.29 iters/s
+
+running (06m21.1s), 027/041 VUs, 2356 complete and 0 interrupted iterations
+u4_pdf         [  63% ] 016/021 VUs  06m18.3s/10m0s  06.30 iters/s
+u4_validacao   [  63% ] 011/020 VUs  06m18.3s/10m0s  06.30 iters/s
+
+running (06m22.1s), 025/041 VUs, 2370 complete and 0 interrupted iterations
+u4_pdf         [  63% ] 017/021 VUs  06m19.3s/10m0s  06.32 iters/s
+u4_validacao   [  63% ] 008/020 VUs  06m19.3s/10m0s  06.32 iters/s
+
+running (06m23.1s), 028/041 VUs, 2381 complete and 0 interrupted iterations
+u4_pdf         [  63% ] 019/021 VUs  06m20.3s/10m0s  06.34 iters/s
+u4_validacao   [  63% ] 009/020 VUs  06m20.3s/10m0s  06.34 iters/s
+
+running (06m24.1s), 029/041 VUs, 2392 complete and 0 interrupted iterations
+u4_pdf         [  64% ] 019/021 VUs  06m21.3s/10m0s  06.35 iters/s
+u4_validacao   [  64% ] 010/020 VUs  06m21.3s/10m0s  06.35 iters/s
+
+running (06m25.1s), 031/041 VUs, 2404 complete and 0 interrupted iterations
+u4_pdf         [  64% ] 020/021 VUs  06m22.3s/10m0s  06.37 iters/s
+u4_validacao   [  64% ] 011/020 VUs  06m22.3s/10m0s  06.37 iters/s
+
+running (06m26.1s), 031/041 VUs, 2416 complete and 0 interrupted iterations
+u4_pdf         [  64% ] 020/021 VUs  06m23.3s/10m0s  06.39 iters/s
+u4_validacao   [  64% ] 011/020 VUs  06m23.3s/10m0s  06.39 iters/s
+
+running (06m27.1s), 029/042 VUs, 2429 complete and 0 interrupted iterations
+u4_pdf         [  64% ] 019/022 VUs  06m24.3s/10m0s  06.40 iters/s
+u4_validacao   [  64% ] 010/020 VUs  06m24.3s/10m0s  06.40 iters/s
+
+running (06m28.1s), 028/042 VUs, 2444 complete and 0 interrupted iterations
+u4_pdf         [  64% ] 019/022 VUs  06m25.3s/10m0s  06.42 iters/s
+u4_validacao   [  64% ] 009/020 VUs  06m25.3s/10m0s  06.42 iters/s
+
+running (06m29.1s), 033/042 VUs, 2448 complete and 0 interrupted iterations
+u4_pdf         [  64% ] 019/022 VUs  06m26.3s/10m0s  06.44 iters/s
+u4_validacao   [  64% ] 014/020 VUs  06m26.3s/10m0s  06.44 iters/s
+
+running (06m30.1s), 030/043 VUs, 2465 complete and 0 interrupted iterations
+u4_pdf         [  65% ] 019/023 VUs  06m27.3s/10m0s  06.46 iters/s
+u4_validacao   [  65% ] 011/020 VUs  06m27.3s/10m0s  06.46 iters/s
+
+running (06m31.1s), 028/043 VUs, 2479 complete and 0 interrupted iterations
+u4_pdf         [  65% ] 018/023 VUs  06m28.3s/10m0s  06.47 iters/s
+u4_validacao   [  65% ] 010/020 VUs  06m28.3s/10m0s  06.47 iters/s
+
+running (06m32.1s), 032/043 VUs, 2489 complete and 0 interrupted iterations
+u4_pdf         [  65% ] 020/023 VUs  06m29.3s/10m0s  06.49 iters/s
+u4_validacao   [  65% ] 012/020 VUs  06m29.3s/10m0s  06.49 iters/s
+
+running (06m33.1s), 030/043 VUs, 2503 complete and 0 interrupted iterations
+u4_pdf         [  65% ] 020/023 VUs  06m30.3s/10m0s  06.51 iters/s
+u4_validacao   [  65% ] 010/020 VUs  06m30.3s/10m0s  06.51 iters/s
+
+running (06m34.1s), 035/043 VUs, 2511 complete and 0 interrupted iterations
+u4_pdf         [  65% ] 022/023 VUs  06m31.3s/10m0s  06.52 iters/s
+u4_validacao   [  65% ] 013/020 VUs  06m31.3s/10m0s  06.52 iters/s
+
+running (06m35.1s), 033/044 VUs, 2525 complete and 0 interrupted iterations
+u4_pdf         [  65% ] 022/024 VUs  06m32.3s/10m0s  06.54 iters/s
+u4_validacao   [  65% ] 011/020 VUs  06m32.3s/10m0s  06.54 iters/s
+
+running (06m36.1s), 032/044 VUs, 2537 complete and 0 interrupted iterations
+u4_pdf         [  66% ] 020/024 VUs  06m33.3s/10m0s  06.56 iters/s
+u4_validacao   [  66% ] 012/020 VUs  06m33.3s/10m0s  06.56 iters/s
+
+running (06m37.1s), 034/045 VUs, 2547 complete and 0 interrupted iterations
+u4_pdf         [  66% ] 021/025 VUs  06m34.3s/10m0s  06.57 iters/s
+u4_validacao   [  66% ] 013/020 VUs  06m34.3s/10m0s  06.57 iters/s
+
+running (06m38.1s), 041/045 VUs, 2552 complete and 0 interrupted iterations
+u4_pdf         [  66% ] 025/025 VUs  06m35.3s/10m0s  06.59 iters/s
+u4_validacao   [  66% ] 016/020 VUs  06m35.3s/10m0s  06.59 iters/s
+
+running (06m39.1s), 045/045 VUs, 2556 complete and 0 interrupted iterations
+u4_pdf         [  66% ] 025/025 VUs  06m36.4s/10m0s  06.61 iters/s
+u4_validacao   [  66% ] 020/020 VUs  06m36.4s/10m0s  06.60 iters/s
+
+running (06m40.1s), 045/045 VUs, 2564 complete and 0 interrupted iterations
+u4_pdf         [  66% ] 025/025 VUs  06m37.3s/10m0s  06.62 iters/s
+u4_validacao   [  66% ] 020/020 VUs  06m37.3s/10m0s  06.62 iters/s
+
+running (06m41.1s), 042/047 VUs, 2573 complete and 0 interrupted iterations
+u4_pdf         [  66% ] 023/026 VUs  06m38.3s/10m0s  06.64 iters/s
+u4_validacao   [  66% ] 019/021 VUs  06m38.3s/10m0s  06.64 iters/s
+
+running (06m42.1s), 044/048 VUs, 2580 complete and 0 interrupted iterations
+u4_pdf         [  67% ] 023/027 VUs  06m39.3s/10m0s  06.65 iters/s
+u4_validacao   [  67% ] 021/021 VUs  06m39.3s/10m0s  06.65 iters/s
+
+running (06m43.1s), 046/050 VUs, 2588 complete and 0 interrupted iterations
+u4_pdf         [  67% ] 028/028 VUs  06m40.3s/10m0s  06.67 iters/s
+u4_validacao   [  67% ] 018/022 VUs  06m40.3s/10m0s  06.67 iters/s
+
+running (06m44.1s), 050/051 VUs, 2593 complete and 0 interrupted iterations
+u4_pdf         [  67% ] 028/029 VUs  06m41.3s/10m0s  06.69 iters/s
+u4_validacao   [  67% ] 022/022 VUs  06m41.3s/10m0s  06.69 iters/s
+
+running (06m45.1s), 050/052 VUs, 2604 complete and 0 interrupted iterations
+u4_pdf         [  67% ] 029/029 VUs  06m42.3s/10m0s  06.70 iters/s
+u4_validacao   [  67% ] 021/023 VUs  06m42.3s/10m0s  06.70 iters/s
+
+running (06m46.1s), 048/054 VUs, 2614 complete and 0 interrupted iterations
+u4_pdf         [  67% ] 028/030 VUs  06m43.3s/10m0s  06.72 iters/s
+u4_validacao   [  67% ] 020/024 VUs  06m43.3s/10m0s  06.72 iters/s
+
+running (06m47.1s), 044/054 VUs, 2630 complete and 0 interrupted iterations
+u4_pdf         [  67% ] 026/030 VUs  06m44.3s/10m0s  06.74 iters/s
+u4_validacao   [  67% ] 018/024 VUs  06m44.3s/10m0s  06.74 iters/s
+
+running (06m48.1s), 052/055 VUs, 2633 complete and 0 interrupted iterations
+u4_pdf         [  68% ] 031/031 VUs  06m45.3s/10m0s  06.75 iters/s
+u4_validacao   [  68% ] 021/024 VUs  06m45.3s/10m0s  06.75 iters/s
+
+running (06m49.1s), 051/056 VUs, 2647 complete and 0 interrupted iterations
+u4_pdf         [  68% ] 029/032 VUs  06m46.3s/10m0s  06.77 iters/s
+u4_validacao   [  68% ] 022/024 VUs  06m46.3s/10m0s  06.77 iters/s
+
+running (06m50.1s), 051/056 VUs, 2660 complete and 0 interrupted iterations
+u4_pdf         [  68% ] 028/032 VUs  06m47.3s/10m0s  06.79 iters/s
+u4_validacao   [  68% ] 023/024 VUs  06m47.3s/10m0s  06.79 iters/s
+
+running (06m51.1s), 053/058 VUs, 2670 complete and 0 interrupted iterations
+u4_pdf         [  68% ] 033/033 VUs  06m48.3s/10m0s  06.81 iters/s
+u4_validacao   [  68% ] 020/025 VUs  06m48.3s/10m0s  06.81 iters/s
+
+running (06m52.1s), 051/059 VUs, 2685 complete and 0 interrupted iterations
+u4_pdf         [  68% ] 032/034 VUs  06m49.3s/10m0s  06.82 iters/s
+u4_validacao   [  68% ] 019/025 VUs  06m49.3s/10m0s  06.82 iters/s
+
+running (06m53.1s), 055/059 VUs, 2690 complete and 0 interrupted iterations
+u4_pdf         [  68% ] 034/034 VUs  06m50.3s/10m0s  06.84 iters/s
+u4_validacao   [  68% ] 021/025 VUs  06m50.3s/10m0s  06.84 iters/s
+
+running (06m54.1s), 059/059 VUs, 2690 complete and 0 interrupted iterations
+u4_pdf         [  69% ] 034/034 VUs  06m51.3s/10m0s  06.85 iters/s
+u4_validacao   [  69% ] 025/025 VUs  06m51.3s/10m0s  06.85 iters/s
+
+running (06m55.1s), 056/060 VUs, 2694 complete and 0 interrupted iterations
+u4_pdf         [  69% ] 031/035 VUs  06m52.3s/10m0s  06.87 iters/s
+u4_validacao   [  69% ] 025/025 VUs  06m52.3s/10m0s  06.87 iters/s
+
+running (06m56.1s), 059/060 VUs, 2696 complete and 0 interrupted iterations
+u4_pdf         [  69% ] 035/035 VUs  06m53.3s/10m0s  06.89 iters/s
+u4_validacao   [  69% ] 024/025 VUs  06m53.3s/10m0s  06.89 iters/s
+
+running (06m57.1s), 059/060 VUs, 2697 complete and 0 interrupted iterations
+u4_pdf         [  69% ] 034/035 VUs  06m54.3s/10m0s  06.91 iters/s
+u4_validacao   [  69% ] 025/025 VUs  06m54.3s/10m0s  06.91 iters/s
+
+running (06m58.1s), 061/061 VUs, 2701 complete and 0 interrupted iterations
+u4_pdf         [  69% ] 035/035 VUs  06m55.3s/10m0s  06.92 iters/s
+u4_validacao   [  69% ] 026/026 VUs  06m55.3s/10m0s  06.92 iters/s
+
+running (06m59.1s), 059/062 VUs, 2711 complete and 0 interrupted iterations
+u4_pdf         [  69% ] 036/036 VUs  06m56.3s/10m0s  06.94 iters/s
+u4_validacao   [  69% ] 023/026 VUs  06m56.3s/10m0s  06.94 iters/s
+
+running (07m00.1s), 061/063 VUs, 2720 complete and 0 interrupted iterations
+u4_pdf         [  70% ] 036/036 VUs  06m57.3s/10m0s  06.96 iters/s
+u4_validacao   [  70% ] 025/027 VUs  06m57.3s/10m0s  06.96 iters/s
+
+running (07m01.1s), 061/064 VUs, 2730 complete and 0 interrupted iterations
+u4_pdf         [  70% ] 034/037 VUs  06m58.3s/10m0s  06.97 iters/s
+u4_validacao   [  70% ] 027/027 VUs  06m58.3s/10m0s  06.97 iters/s
+
+running (07m02.1s), 063/066 VUs, 2741 complete and 0 interrupted iterations
+u4_pdf         [  70% ] 036/038 VUs  06m59.3s/10m0s  06.99 iters/s
+u4_validacao   [  70% ] 027/028 VUs  06m59.3s/10m0s  06.99 iters/s
+
+running (07m03.1s), 060/066 VUs, 2756 complete and 0 interrupted iterations
+u4_pdf         [  70% ] 036/038 VUs  07m00.3s/10m0s  07.01 iters/s
+u4_validacao   [  70% ] 024/028 VUs  07m00.3s/10m0s  07.01 iters/s
+
+running (07m04.1s), 067/067 VUs, 2758 complete and 0 interrupted iterations
+u4_pdf         [  70% ] 038/038 VUs  07m01.3s/10m0s  07.02 iters/s
+u4_validacao   [  70% ] 029/029 VUs  07m01.3s/10m0s  07.02 iters/s
+
+running (07m05.1s), 065/069 VUs, 2770 complete and 0 interrupted iterations
+u4_pdf         [  70% ] 038/039 VUs  07m02.3s/10m0s  07.04 iters/s
+u4_validacao   [  70% ] 027/030 VUs  07m02.3s/10m0s  07.04 iters/s
+
+running (07m06.1s), 066/070 VUs, 2781 complete and 0 interrupted iterations
+u4_pdf         [  71% ] 040/040 VUs  07m03.3s/10m0s  07.06 iters/s
+u4_validacao   [  71% ] 026/030 VUs  07m03.3s/10m0s  07.06 iters/s
+
+running (07m07.1s), 070/070 VUs, 2784 complete and 0 interrupted iterations
+u4_pdf         [  71% ] 040/040 VUs  07m04.3s/10m0s  07.07 iters/s
+u4_validacao   [  71% ] 030/030 VUs  07m04.3s/10m0s  07.07 iters/s
+
+running (07m08.1s), 071/071 VUs, 2785 complete and 0 interrupted iterations
+u4_pdf         [  71% ] 041/041 VUs  07m05.3s/10m0s  07.09 iters/s
+u4_validacao   [  71% ] 030/030 VUs  07m05.3s/10m0s  07.09 iters/s
+
+running (07m09.1s), 070/072 VUs, 2790 complete and 0 interrupted iterations
+u4_pdf         [  71% ] 039/041 VUs  07m06.3s/10m0s  07.11 iters/s
+u4_validacao   [  71% ] 031/031 VUs  07m06.3s/10m0s  07.11 iters/s
+
+running (07m10.1s), 073/074 VUs, 2795 complete and 0 interrupted iterations
+u4_pdf         [  71% ] 042/042 VUs  07m07.3s/10m0s  07.12 iters/s
+u4_validacao   [  71% ] 031/032 VUs  07m07.3s/10m0s  07.12 iters/s
+
+running (07m11.1s), 073/075 VUs, 2801 complete and 0 interrupted iterations
+u4_pdf         [  71% ] 042/043 VUs  07m08.3s/10m0s  07.14 iters/s
+u4_validacao   [  71% ] 031/032 VUs  07m08.3s/10m0s  07.14 iters/s
+
+running (07m12.1s), 073/076 VUs, 2807 complete and 0 interrupted iterations
+u4_pdf         [  72% ] 040/043 VUs  07m09.3s/10m0s  07.15 iters/s
+u4_validacao   [  72% ] 033/033 VUs  07m09.3s/10m0s  07.15 iters/s
+
+running (07m13.1s), 076/076 VUs, 2816 complete and 0 interrupted iterations
+u4_pdf         [  72% ] 043/043 VUs  07m10.3s/10m0s  07.17 iters/s
+u4_validacao   [  72% ] 033/033 VUs  07m10.3s/10m0s  07.17 iters/s
+
+running (07m14.1s), 076/077 VUs, 2820 complete and 0 interrupted iterations
+u4_pdf         [  72% ] 044/044 VUs  07m11.3s/10m0s  07.19 iters/s
+u4_validacao   [  72% ] 032/033 VUs  07m11.3s/10m0s  07.19 iters/s
+
+running (07m15.1s), 078/078 VUs, 2820 complete and 0 interrupted iterations
+u4_pdf         [  72% ] 044/044 VUs  07m12.3s/10m0s  07.21 iters/s
+u4_validacao   [  72% ] 034/034 VUs  07m12.3s/10m0s  07.21 iters/s
+
+running (07m16.3s), 078/078 VUs, 2820 complete and 0 interrupted iterations
+u4_pdf         [  72% ] 044/044 VUs  07m13.5s/10m0s  07.22 iters/s
+u4_validacao   [  72% ] 034/034 VUs  07m13.5s/10m0s  07.22 iters/s
+
+running (07m17.1s), 077/078 VUs, 2824 complete and 0 interrupted iterations
+u4_pdf         [  72% ] 043/044 VUs  07m14.3s/10m0s  07.24 iters/s
+u4_validacao   [  72% ] 034/034 VUs  07m14.3s/10m0s  07.24 iters/s
+
+running (07m18.1s), 078/078 VUs, 2828 complete and 0 interrupted iterations
+u4_pdf         [  73% ] 044/044 VUs  07m15.3s/10m0s  07.25 iters/s
+u4_validacao   [  73% ] 034/034 VUs  07m15.3s/10m0s  07.25 iters/s
+time="2026-11-26T08:39:56-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:39:57-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:39:57-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:39:57-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:39:57-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:39:57-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+
+running (07m19.1s), 072/079 VUs, 2839 complete and 0 interrupted iterations
+u4_pdf         [  73% ] 045/045 VUs  07m16.3s/10m0s  07.27 iters/s
+u4_validacao   [  73% ] 027/034 VUs  07m16.3s/10m0s  07.27 iters/s
+
+running (07m20.1s), 075/080 VUs, 2843 complete and 0 interrupted iterations
+u4_pdf         [  73% ] 045/045 VUs  07m17.3s/10m0s  07.29 iters/s
+u4_validacao   [  73% ] 030/035 VUs  07m17.3s/10m0s  07.29 iters/s
+
+running (07m21.1s), 080/080 VUs, 2844 complete and 0 interrupted iterations
+u4_pdf         [  73% ] 045/045 VUs  07m18.3s/10m0s  07.31 iters/s
+u4_validacao   [  73% ] 035/035 VUs  07m18.3s/10m0s  07.31 iters/s
+time="2026-11-26T08:40:00-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+
+running (07m22.1s), 079/081 VUs, 2849 complete and 0 interrupted iterations
+u4_pdf         [  73% ] 046/046 VUs  07m19.3s/10m0s  07.32 iters/s
+u4_validacao   [  73% ] 033/035 VUs  07m19.3s/10m0s  07.32 iters/s
+
+running (07m23.1s), 081/081 VUs, 2851 complete and 0 interrupted iterations
+u4_pdf         [  73% ] 046/046 VUs  07m20.3s/10m0s  07.34 iters/s
+u4_validacao   [  73% ] 035/035 VUs  07m20.3s/10m0s  07.34 iters/s
+
+running (07m24.1s), 081/081 VUs, 2854 complete and 0 interrupted iterations
+u4_pdf         [  74% ] 046/046 VUs  07m21.3s/10m0s  07.35 iters/s
+u4_validacao   [  74% ] 035/035 VUs  07m21.3s/10m0s  07.35 iters/s
+
+running (07m25.1s), 080/081 VUs, 2855 complete and 0 interrupted iterations
+u4_pdf         [  74% ] 045/046 VUs  07m22.3s/10m0s  07.37 iters/s
+u4_validacao   [  74% ] 035/035 VUs  07m22.3s/10m0s  07.37 iters/s
+time="2026-11-26T08:40:03-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:40:03-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:40:03-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+
+running (07m26.1s), 081/081 VUs, 2861 complete and 0 interrupted iterations
+u4_pdf         [  74% ] 046/046 VUs  07m23.3s/10m0s  07.39 iters/s
+u4_validacao   [  74% ] 035/035 VUs  07m23.3s/10m0s  07.39 iters/s
+
+running (07m27.1s), 081/081 VUs, 2861 complete and 0 interrupted iterations
+u4_pdf         [  74% ] 046/046 VUs  07m24.3s/10m0s  07.41 iters/s
+u4_validacao   [  74% ] 035/035 VUs  07m24.3s/10m0s  07.41 iters/s
+
+running (07m28.1s), 081/081 VUs, 2861 complete and 0 interrupted iterations
+u4_pdf         [  74% ] 046/046 VUs  07m25.3s/10m0s  07.42 iters/s
+u4_validacao   [  74% ] 035/035 VUs  07m25.3s/10m0s  07.42 iters/s
+
+running (07m29.1s), 081/081 VUs, 2861 complete and 0 interrupted iterations
+u4_pdf         [  74% ] 046/046 VUs  07m26.3s/10m0s  07.44 iters/s
+u4_validacao   [  74% ] 035/035 VUs  07m26.3s/10m0s  07.44 iters/s
+
+running (07m30.1s), 081/081 VUs, 2866 complete and 0 interrupted iterations
+u4_pdf         [  75% ] 046/046 VUs  07m27.3s/10m0s  07.46 iters/s
+u4_validacao   [  75% ] 035/035 VUs  07m27.3s/10m0s  07.46 iters/s
+
+running (07m31.2s), 081/081 VUs, 2867 complete and 0 interrupted iterations
+u4_pdf         [  75% ] 046/046 VUs  07m28.4s/10m0s  07.47 iters/s
+u4_validacao   [  75% ] 035/035 VUs  07m28.4s/10m0s  07.47 iters/s
+
+running (07m32.1s), 081/081 VUs, 2867 complete and 0 interrupted iterations
+u4_pdf         [  75% ] 046/046 VUs  07m29.3s/10m0s  07.49 iters/s
+u4_validacao   [  75% ] 035/035 VUs  07m29.3s/10m0s  07.49 iters/s
+
+running (07m33.1s), 081/081 VUs, 2867 complete and 0 interrupted iterations
+u4_pdf         [  75% ] 046/046 VUs  07m30.3s/10m0s  07.50 iters/s
+u4_validacao   [  75% ] 035/035 VUs  07m30.3s/10m0s  07.50 iters/s
+
+running (07m34.1s), 082/082 VUs, 2867 complete and 0 interrupted iterations
+u4_pdf         [  75% ] 046/046 VUs  07m31.3s/10m0s  07.52 iters/s
+u4_validacao   [  75% ] 036/036 VUs  07m31.3s/10m0s  07.52 iters/s
+
+running (07m35.1s), 083/083 VUs, 2867 complete and 0 interrupted iterations
+u4_pdf         [  75% ] 047/047 VUs  07m32.3s/10m0s  07.54 iters/s
+u4_validacao   [  75% ] 036/036 VUs  07m32.3s/10m0s  07.54 iters/s
+
+running (07m36.2s), 083/083 VUs, 2867 complete and 0 interrupted iterations
+u4_pdf         [  76% ] 047/047 VUs  07m33.4s/10m0s  07.55 iters/s
+u4_validacao   [  76% ] 036/036 VUs  07m33.4s/10m0s  07.55 iters/s
+
+running (07m37.1s), 083/083 VUs, 2871 complete and 0 interrupted iterations
+u4_pdf         [  76% ] 047/047 VUs  07m34.3s/10m0s  07.57 iters/s
+u4_validacao   [  76% ] 036/036 VUs  07m34.3s/10m0s  07.57 iters/s
+
+running (07m38.1s), 083/083 VUs, 2871 complete and 0 interrupted iterations
+u4_pdf         [  76% ] 047/047 VUs  07m35.3s/10m0s  07.59 iters/s
+u4_validacao   [  76% ] 036/036 VUs  07m35.3s/10m0s  07.59 iters/s
+
+running (07m39.1s), 083/083 VUs, 2871 complete and 0 interrupted iterations
+u4_pdf         [  76% ] 047/047 VUs  07m36.3s/10m0s  07.61 iters/s
+u4_validacao   [  76% ] 036/036 VUs  07m36.3s/10m0s  07.61 iters/s
+
+running (07m40.1s), 080/083 VUs, 2879 complete and 0 interrupted iterations
+u4_pdf         [  76% ] 047/047 VUs  07m37.3s/10m0s  07.62 iters/s
+u4_validacao   [  76% ] 033/036 VUs  07m37.3s/10m0s  07.62 iters/s
+
+running (07m41.1s), 083/083 VUs, 2880 complete and 0 interrupted iterations
+u4_pdf         [  76% ] 047/047 VUs  07m38.3s/10m0s  07.64 iters/s
+u4_validacao   [  76% ] 036/036 VUs  07m38.3s/10m0s  07.64 iters/s
+
+running (07m42.1s), 083/083 VUs, 2882 complete and 0 interrupted iterations
+u4_pdf         [  77% ] 047/047 VUs  07m39.3s/10m0s  07.66 iters/s
+u4_validacao   [  77% ] 036/036 VUs  07m39.3s/10m0s  07.66 iters/s
+
+running (07m43.1s), 083/083 VUs, 2885 complete and 0 interrupted iterations
+u4_pdf         [  77% ] 047/047 VUs  07m40.3s/10m0s  07.67 iters/s
+u4_validacao   [  77% ] 036/036 VUs  07m40.3s/10m0s  07.67 iters/s
+
+running (07m44.1s), 083/083 VUs, 2886 complete and 0 interrupted iterations
+u4_pdf         [  77% ] 047/047 VUs  07m41.3s/10m0s  07.69 iters/s
+u4_validacao   [  77% ] 036/036 VUs  07m41.3s/10m0s  07.69 iters/s
+
+running (07m45.1s), 085/085 VUs, 2888 complete and 0 interrupted iterations
+u4_pdf         [  77% ] 048/048 VUs  07m42.3s/10m0s  07.71 iters/s
+u4_validacao   [  77% ] 037/037 VUs  07m42.3s/10m0s  07.71 iters/s
+
+running (07m46.1s), 078/085 VUs, 2897 complete and 0 interrupted iterations
+u4_pdf         [  77% ] 048/048 VUs  07m43.3s/10m0s  07.72 iters/s
+u4_validacao   [  77% ] 030/037 VUs  07m43.3s/10m0s  07.72 iters/s
+
+running (07m47.1s), 084/085 VUs, 2899 complete and 0 interrupted iterations
+u4_pdf         [  77% ] 048/048 VUs  07m44.3s/10m0s  07.74 iters/s
+u4_validacao   [  77% ] 036/037 VUs  07m44.3s/10m0s  07.74 iters/s
+
+running (07m48.1s), 082/087 VUs, 2915 complete and 0 interrupted iterations
+u4_pdf         [  78% ] 049/049 VUs  07m45.3s/10m0s  07.76 iters/s
+u4_validacao   [  78% ] 033/038 VUs  07m45.3s/10m0s  07.76 iters/s
+
+running (07m49.1s), 087/087 VUs, 2916 complete and 0 interrupted iterations
+u4_pdf         [  78% ] 049/049 VUs  07m46.3s/10m0s  07.77 iters/s
+u4_validacao   [  78% ] 038/038 VUs  07m46.3s/10m0s  07.77 iters/s
+
+running (07m50.1s), 087/088 VUs, 2921 complete and 0 interrupted iterations
+u4_pdf         [  78% ] 050/050 VUs  07m47.3s/10m0s  07.79 iters/s
+u4_validacao   [  78% ] 037/038 VUs  07m47.3s/10m0s  07.79 iters/s
+
+running (07m51.1s), 086/089 VUs, 2927 complete and 0 interrupted iterations
+u4_pdf         [  78% ] 047/050 VUs  07m48.3s/10m0s  07.80 iters/s
+u4_validacao   [  78% ] 039/039 VUs  07m48.3s/10m0s  07.80 iters/s
+
+running (07m52.1s), 089/089 VUs, 2939 complete and 0 interrupted iterations
+u4_pdf         [  78% ] 050/050 VUs  07m49.3s/10m0s  07.82 iters/s
+u4_validacao   [  78% ] 039/039 VUs  07m49.3s/10m0s  07.82 iters/s
+
+running (07m53.1s), 091/091 VUs, 2939 complete and 0 interrupted iterations
+u4_pdf         [  78% ] 051/051 VUs  07m50.3s/10m0s  07.84 iters/s
+u4_validacao   [  78% ] 040/040 VUs  07m50.3s/10m0s  07.84 iters/s
+
+running (07m54.1s), 088/091 VUs, 2944 complete and 0 interrupted iterations
+u4_pdf         [  79% ] 048/051 VUs  07m51.3s/10m0s  07.86 iters/s
+u4_validacao   [  79% ] 040/040 VUs  07m51.3s/10m0s  07.86 iters/s
+
+running (07m55.1s), 084/093 VUs, 2959 complete and 0 interrupted iterations
+u4_pdf         [  79% ] 050/052 VUs  07m52.3s/10m0s  07.87 iters/s
+u4_validacao   [  79% ] 034/041 VUs  07m52.3s/10m0s  07.87 iters/s
+
+running (07m56.1s), 092/093 VUs, 2960 complete and 0 interrupted iterations
+u4_pdf         [  79% ] 052/052 VUs  07m53.3s/10m0s  07.89 iters/s
+u4_validacao   [  79% ] 040/041 VUs  07m53.3s/10m0s  07.89 iters/s
+
+running (07m57.1s), 090/094 VUs, 2967 complete and 0 interrupted iterations
+u4_pdf         [  79% ] 049/053 VUs  07m54.3s/10m0s  07.90 iters/s
+u4_validacao   [  79% ] 041/041 VUs  07m54.3s/10m0s  07.90 iters/s
+
+running (07m58.1s), 090/095 VUs, 2980 complete and 0 interrupted iterations
+u4_pdf         [  79% ] 052/053 VUs  07m55.3s/10m0s  07.92 iters/s
+u4_validacao   [  79% ] 038/042 VUs  07m55.3s/10m0s  07.92 iters/s
+
+running (07m59.1s), 095/095 VUs, 2980 complete and 0 interrupted iterations
+u4_pdf         [  79% ] 053/053 VUs  07m56.3s/10m0s  07.94 iters/s
+u4_validacao   [  79% ] 042/042 VUs  07m56.3s/10m0s  07.94 iters/s
+
+running (08m00.1s), 086/097 VUs, 2997 complete and 0 interrupted iterations
+u4_pdf         [  80% ] 054/054 VUs  07m57.3s/10m0s  07.96 iters/s
+u4_validacao   [  80% ] 032/043 VUs  07m57.3s/10m0s  07.96 iters/s
+
+running (08m01.1s), 090/097 VUs, 3002 complete and 0 interrupted iterations
+u4_pdf         [  80% ] 054/054 VUs  07m58.3s/10m0s  07.97 iters/s
+u4_validacao   [  80% ] 036/043 VUs  07m58.3s/10m0s  07.97 iters/s
+
+running (08m02.1s), 097/098 VUs, 3004 complete and 0 interrupted iterations
+u4_pdf         [  80% ] 055/055 VUs  07m59.3s/10m0s  07.99 iters/s
+u4_validacao   [  80% ] 042/043 VUs  07m59.3s/10m0s  07.99 iters/s
+
+running (08m03.1s), 098/099 VUs, 3010 complete and 0 interrupted iterations
+u4_pdf         [  80% ] 055/056 VUs  08m00.3s/10m0s  08.01 iters/s
+u4_validacao   [  80% ] 043/043 VUs  08m00.3s/10m0s  08.01 iters/s
+
+running (08m04.1s), 101/101 VUs, 3010 complete and 0 interrupted iterations
+u4_pdf         [  80% ] 057/057 VUs  08m01.3s/10m0s  08.02 iters/s
+u4_validacao   [  80% ] 044/044 VUs  08m01.3s/10m0s  08.02 iters/s
+
+running (08m05.1s), 098/103 VUs, 3021 complete and 0 interrupted iterations
+u4_pdf         [  80% ] 058/058 VUs  08m02.3s/10m0s  08.04 iters/s
+u4_validacao   [  80% ] 040/045 VUs  08m02.3s/10m0s  08.04 iters/s
+
+running (08m06.1s), 104/104 VUs, 3021 complete and 0 interrupted iterations
+u4_pdf         [  81% ] 059/059 VUs  08m03.3s/10m0s  08.06 iters/s
+u4_validacao   [  81% ] 045/045 VUs  08m03.3s/10m0s  08.06 iters/s
+
+running (08m07.1s), 104/105 VUs, 3027 complete and 0 interrupted iterations
+u4_pdf         [  81% ] 058/059 VUs  08m04.3s/10m0s  08.07 iters/s
+u4_validacao   [  81% ] 046/046 VUs  08m04.3s/10m0s  08.07 iters/s
+time="2026-11-26T08:40:46-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:40:46-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+
+running (08m08.1s), 100/106 VUs, 3037 complete and 0 interrupted iterations
+u4_pdf         [  81% ] 059/060 VUs  08m05.3s/10m0s  08.09 iters/s
+u4_validacao   [  81% ] 041/046 VUs  08m05.3s/10m0s  08.09 iters/s
+
+running (08m09.1s), 106/106 VUs, 3037 complete and 0 interrupted iterations
+u4_pdf         [  81% ] 060/060 VUs  08m06.3s/10m0s  08.10 iters/s
+u4_validacao   [  81% ] 046/046 VUs  08m06.3s/10m0s  08.10 iters/s
+
+running (08m10.1s), 106/106 VUs, 3038 complete and 0 interrupted iterations
+u4_pdf         [  81% ] 060/060 VUs  08m07.3s/10m0s  08.12 iters/s
+u4_validacao   [  81% ] 046/046 VUs  08m07.3s/10m0s  08.12 iters/s
+
+running (08m11.1s), 106/106 VUs, 3038 complete and 0 interrupted iterations
+u4_pdf         [  81% ] 060/060 VUs  08m08.3s/10m0s  08.14 iters/s
+u4_validacao   [  81% ] 046/046 VUs  08m08.3s/10m0s  08.14 iters/s
+
+running (08m12.1s), 107/107 VUs, 3038 complete and 0 interrupted iterations
+u4_pdf         [  82% ] 060/060 VUs  08m09.3s/10m0s  08.16 iters/s
+u4_validacao   [  82% ] 047/047 VUs  08m09.3s/10m0s  08.16 iters/s
+
+running (08m13.1s), 108/108 VUs, 3038 complete and 0 interrupted iterations
+u4_pdf         [  82% ] 061/061 VUs  08m10.3s/10m0s  08.17 iters/s
+u4_validacao   [  82% ] 047/047 VUs  08m10.3s/10m0s  08.17 iters/s
+
+running (08m14.1s), 108/108 VUs, 3041 complete and 0 interrupted iterations
+u4_pdf         [  82% ] 061/061 VUs  08m11.3s/10m0s  08.19 iters/s
+u4_validacao   [  82% ] 047/047 VUs  08m11.3s/10m0s  08.19 iters/s
+
+running (08m15.1s), 107/108 VUs, 3045 complete and 0 interrupted iterations
+u4_pdf         [  82% ] 060/061 VUs  08m12.3s/10m0s  08.20 iters/s
+u4_validacao   [  82% ] 047/047 VUs  08m12.3s/10m0s  08.20 iters/s
+
+running (08m16.1s), 103/108 VUs, 3053 complete and 0 interrupted iterations
+u4_pdf         [  82% ] 061/061 VUs  08m13.3s/10m0s  08.22 iters/s
+u4_validacao   [  82% ] 042/047 VUs  08m13.3s/10m0s  08.22 iters/s
+time="2026-11-26T08:40:54-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:40:54-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:40:54-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:40:55-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:40:55-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:40:55-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:40:55-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+
+running (08m17.1s), 104/108 VUs, 3060 complete and 0 interrupted iterations
+u4_pdf         [  82% ] 061/061 VUs  08m14.3s/10m0s  08.24 iters/s
+u4_validacao   [  82% ] 043/047 VUs  08m14.3s/10m0s  08.24 iters/s
+
+running (08m18.1s), 107/108 VUs, 3064 complete and 0 interrupted iterations
+u4_pdf         [  83% ] 060/061 VUs  08m15.3s/10m0s  08.26 iters/s
+u4_validacao   [  83% ] 047/047 VUs  08m15.3s/10m0s  08.26 iters/s
+
+running (08m19.1s), 108/108 VUs, 3068 complete and 0 interrupted iterations
+u4_pdf         [  83% ] 061/061 VUs  08m16.3s/10m0s  08.27 iters/s
+u4_validacao   [  83% ] 047/047 VUs  08m16.3s/10m0s  08.27 iters/s
+
+running (08m20.2s), 108/108 VUs, 3068 complete and 0 interrupted iterations
+u4_pdf         [  83% ] 061/061 VUs  08m17.4s/10m0s  08.29 iters/s
+u4_validacao   [  83% ] 047/047 VUs  08m17.4s/10m0s  08.29 iters/s
+
+running (08m21.1s), 108/108 VUs, 3070 complete and 0 interrupted iterations
+u4_pdf         [  83% ] 061/061 VUs  08m18.3s/10m0s  08.31 iters/s
+u4_validacao   [  83% ] 047/047 VUs  08m18.3s/10m0s  08.31 iters/s
+
+running (08m22.1s), 108/108 VUs, 3075 complete and 0 interrupted iterations
+u4_pdf         [  83% ] 061/061 VUs  08m19.3s/10m0s  08.32 iters/s
+u4_validacao   [  83% ] 047/047 VUs  08m19.3s/10m0s  08.32 iters/s
+
+running (08m23.1s), 108/108 VUs, 3076 complete and 0 interrupted iterations
+u4_pdf         [  83% ] 061/061 VUs  08m20.3s/10m0s  08.34 iters/s
+u4_validacao   [  83% ] 047/047 VUs  08m20.3s/10m0s  08.34 iters/s
+time="2026-11-26T08:41:01-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:41:01-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:41:01-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+
+running (08m24.1s), 105/108 VUs, 3086 complete and 0 interrupted iterations
+u4_pdf         [  84% ] 061/061 VUs  08m21.3s/10m0s  08.36 iters/s
+u4_validacao   [  84% ] 044/047 VUs  08m21.3s/10m0s  08.36 iters/s
+
+running (08m25.1s), 108/108 VUs, 3086 complete and 0 interrupted iterations
+u4_pdf         [  84% ] 061/061 VUs  08m22.3s/10m0s  08.37 iters/s
+u4_validacao   [  84% ] 047/047 VUs  08m22.3s/10m0s  08.37 iters/s
+
+running (08m26.1s), 109/109 VUs, 3086 complete and 0 interrupted iterations
+u4_pdf         [  84% ] 061/061 VUs  08m23.3s/10m0s  08.39 iters/s
+u4_validacao   [  84% ] 048/048 VUs  08m23.3s/10m0s  08.39 iters/s
+
+running (08m27.1s), 109/109 VUs, 3088 complete and 0 interrupted iterations
+u4_pdf         [  84% ] 061/061 VUs  08m24.3s/10m0s  08.41 iters/s
+u4_validacao   [  84% ] 048/048 VUs  08m24.3s/10m0s  08.41 iters/s
+time="2026-11-26T08:41:05-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:41:05-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+
+running (08m28.1s), 109/109 VUs, 3093 complete and 0 interrupted iterations
+u4_pdf         [  84% ] 061/061 VUs  08m25.3s/10m0s  08.42 iters/s
+u4_validacao   [  84% ] 048/048 VUs  08m25.3s/10m0s  08.42 iters/s
+
+running (08m29.1s), 109/109 VUs, 3100 complete and 0 interrupted iterations
+u4_pdf         [  84% ] 061/061 VUs  08m26.3s/10m0s  08.44 iters/s
+u4_validacao   [  84% ] 048/048 VUs  08m26.3s/10m0s  08.44 iters/s
+time="2026-11-26T08:41:07-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+
+running (08m30.1s), 109/109 VUs, 3105 complete and 0 interrupted iterations
+u4_pdf         [  85% ] 061/061 VUs  08m27.3s/10m0s  08.45 iters/s
+u4_validacao   [  85% ] 048/048 VUs  08m27.3s/10m0s  08.45 iters/s
+
+running (08m31.1s), 109/109 VUs, 3106 complete and 0 interrupted iterations
+u4_pdf         [  85% ] 061/061 VUs  08m28.3s/10m0s  08.47 iters/s
+u4_validacao   [  85% ] 048/048 VUs  08m28.3s/10m0s  08.47 iters/s
+
+running (08m32.1s), 109/109 VUs, 3106 complete and 0 interrupted iterations
+u4_pdf         [  85% ] 061/061 VUs  08m29.3s/10m0s  08.49 iters/s
+u4_validacao   [  85% ] 048/048 VUs  08m29.3s/10m0s  08.49 iters/s
+
+running (08m33.1s), 109/109 VUs, 3109 complete and 0 interrupted iterations
+u4_pdf         [  85% ] 061/061 VUs  08m30.3s/10m0s  08.51 iters/s
+u4_validacao   [  85% ] 048/048 VUs  08m30.3s/10m0s  08.51 iters/s
+
+running (08m34.1s), 108/110 VUs, 3115 complete and 0 interrupted iterations
+u4_pdf         [  85% ] 061/062 VUs  08m31.3s/10m0s  08.52 iters/s
+u4_validacao   [  85% ] 047/048 VUs  08m31.3s/10m0s  08.52 iters/s
+
+running (08m35.1s), 110/110 VUs, 3116 complete and 0 interrupted iterations
+u4_pdf         [  85% ] 062/062 VUs  08m32.3s/10m0s  08.54 iters/s
+u4_validacao   [  85% ] 048/048 VUs  08m32.3s/10m0s  08.54 iters/s
+time="2026-11-26T08:41:14-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:41:14-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:41:14-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+
+running (08m36.1s), 108/110 VUs, 3122 complete and 0 interrupted iterations
+u4_pdf         [  86% ] 062/062 VUs  08m33.3s/10m0s  08.55 iters/s
+u4_validacao   [  86% ] 046/048 VUs  08m33.3s/10m0s  08.55 iters/s
+
+running (08m37.1s), 110/110 VUs, 3122 complete and 0 interrupted iterations
+u4_pdf         [  86% ] 062/062 VUs  08m34.3s/10m0s  08.57 iters/s
+u4_validacao   [  86% ] 048/048 VUs  08m34.3s/10m0s  08.57 iters/s
+
+running (08m38.1s), 110/110 VUs, 3122 complete and 0 interrupted iterations
+u4_pdf         [  86% ] 062/062 VUs  08m35.3s/10m0s  08.59 iters/s
+u4_validacao   [  86% ] 048/048 VUs  08m35.3s/10m0s  08.59 iters/s
+
+running (08m39.1s), 110/110 VUs, 3122 complete and 0 interrupted iterations
+u4_pdf         [  86% ] 062/062 VUs  08m36.3s/10m0s  08.61 iters/s
+u4_validacao   [  86% ] 048/048 VUs  08m36.3s/10m0s  08.61 iters/s
+
+running (08m40.1s), 109/111 VUs, 3128 complete and 0 interrupted iterations
+u4_pdf         [  86% ] 062/062 VUs  08m37.3s/10m0s  08.62 iters/s
+u4_validacao   [  86% ] 047/049 VUs  08m37.3s/10m0s  08.62 iters/s
+
+running (08m41.1s), 111/111 VUs, 3128 complete and 0 interrupted iterations
+u4_pdf         [  86% ] 062/062 VUs  08m38.3s/10m0s  08.64 iters/s
+u4_validacao   [  86% ] 049/049 VUs  08m38.3s/10m0s  08.64 iters/s
+
+running (08m42.1s), 112/112 VUs, 3128 complete and 0 interrupted iterations
+u4_pdf         [  87% ] 063/063 VUs  08m39.3s/10m0s  08.66 iters/s
+u4_validacao   [  87% ] 049/049 VUs  08m39.3s/10m0s  08.66 iters/s
+
+running (08m43.2s), 112/112 VUs, 3128 complete and 0 interrupted iterations
+u4_pdf         [  87% ] 063/063 VUs  08m40.4s/10m0s  08.67 iters/s
+u4_validacao   [  87% ] 049/049 VUs  08m40.4s/10m0s  08.67 iters/s
+
+running (08m44.1s), 112/112 VUs, 3128 complete and 0 interrupted iterations
+u4_pdf         [  87% ] 063/063 VUs  08m41.3s/10m0s  08.69 iters/s
+u4_validacao   [  87% ] 049/049 VUs  08m41.3s/10m0s  08.69 iters/s
+time="2026-11-26T08:41:23-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:41:23-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:41:23-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:41:23-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+
+running (08m45.1s), 108/112 VUs, 3136 complete and 0 interrupted iterations
+u4_pdf         [  87% ] 063/063 VUs  08m42.3s/10m0s  08.71 iters/s
+u4_validacao   [  87% ] 045/049 VUs  08m42.3s/10m0s  08.71 iters/s
+time="2026-11-26T08:41:23-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+
+running (08m46.1s), 112/112 VUs, 3141 complete and 0 interrupted iterations
+u4_pdf         [  87% ] 063/063 VUs  08m43.3s/10m0s  08.72 iters/s
+u4_validacao   [  87% ] 049/049 VUs  08m43.3s/10m0s  08.72 iters/s
+
+running (08m47.1s), 112/112 VUs, 3141 complete and 0 interrupted iterations
+u4_pdf         [  87% ] 063/063 VUs  08m44.3s/10m0s  08.74 iters/s
+u4_validacao   [  87% ] 049/049 VUs  08m44.3s/10m0s  08.74 iters/s
+
+running (08m48.1s), 112/112 VUs, 3141 complete and 0 interrupted iterations
+u4_pdf         [  88% ] 063/063 VUs  08m45.3s/10m0s  08.75 iters/s
+u4_validacao   [  88% ] 049/049 VUs  08m45.3s/10m0s  08.75 iters/s
+
+running (08m49.2s), 112/112 VUs, 3141 complete and 0 interrupted iterations
+u4_pdf         [  88% ] 063/063 VUs  08m46.4s/10m0s  08.77 iters/s
+u4_validacao   [  88% ] 049/049 VUs  08m46.4s/10m0s  08.77 iters/s
+
+running (08m50.1s), 112/112 VUs, 3141 complete and 0 interrupted iterations
+u4_pdf         [  88% ] 063/063 VUs  08m47.3s/10m0s  08.79 iters/s
+u4_validacao   [  88% ] 049/049 VUs  08m47.3s/10m0s  08.79 iters/s
+
+running (08m51.1s), 106/112 VUs, 3153 complete and 0 interrupted iterations
+u4_pdf         [  88% ] 062/063 VUs  08m48.3s/10m0s  08.80 iters/s
+u4_validacao   [  88% ] 044/049 VUs  08m48.3s/10m0s  08.80 iters/s
+
+running (08m52.1s), 112/112 VUs, 3153 complete and 0 interrupted iterations
+u4_pdf         [  88% ] 063/063 VUs  08m49.3s/10m0s  08.82 iters/s
+u4_validacao   [  88% ] 049/049 VUs  08m49.3s/10m0s  08.82 iters/s
+
+running (08m53.1s), 112/112 VUs, 3155 complete and 0 interrupted iterations
+u4_pdf         [  88% ] 063/063 VUs  08m50.3s/10m0s  08.84 iters/s
+u4_validacao   [  88% ] 049/049 VUs  08m50.3s/10m0s  08.84 iters/s
+
+running (08m54.1s), 112/112 VUs, 3158 complete and 0 interrupted iterations
+u4_pdf         [  89% ] 063/063 VUs  08m51.3s/10m0s  08.86 iters/s
+u4_validacao   [  89% ] 049/049 VUs  08m51.3s/10m0s  08.86 iters/s
+
+running (08m55.1s), 112/112 VUs, 3158 complete and 0 interrupted iterations
+u4_pdf         [  89% ] 063/063 VUs  08m52.4s/10m0s  08.87 iters/s
+u4_validacao   [  89% ] 049/049 VUs  08m52.4s/10m0s  08.87 iters/s
+
+running (08m56.1s), 112/112 VUs, 3158 complete and 0 interrupted iterations
+u4_pdf         [  89% ] 063/063 VUs  08m53.3s/10m0s  08.89 iters/s
+u4_validacao   [  89% ] 049/049 VUs  08m53.3s/10m0s  08.89 iters/s
+
+running (08m57.1s), 112/112 VUs, 3158 complete and 0 interrupted iterations
+u4_pdf         [  89% ] 063/063 VUs  08m54.3s/10m0s  08.91 iters/s
+u4_validacao   [  89% ] 049/049 VUs  08m54.3s/10m0s  08.91 iters/s
+
+running (08m58.1s), 114/114 VUs, 3158 complete and 0 interrupted iterations
+u4_pdf         [  89% ] 064/064 VUs  08m55.3s/10m0s  08.92 iters/s
+u4_validacao   [  89% ] 050/050 VUs  08m55.3s/10m0s  08.92 iters/s
+
+running (08m59.1s), 114/114 VUs, 3158 complete and 0 interrupted iterations
+u4_pdf         [  89% ] 064/064 VUs  08m56.3s/10m0s  08.94 iters/s
+u4_validacao   [  89% ] 050/050 VUs  08m56.3s/10m0s  08.94 iters/s
+
+running (09m00.1s), 114/114 VUs, 3158 complete and 0 interrupted iterations
+u4_pdf         [  90% ] 064/064 VUs  08m57.3s/10m0s  08.95 iters/s
+u4_validacao   [  90% ] 050/050 VUs  08m57.3s/10m0s  08.95 iters/s
+
+running (09m01.1s), 114/114 VUs, 3158 complete and 0 interrupted iterations
+u4_pdf         [  90% ] 064/064 VUs  08m58.4s/10m0s  08.97 iters/s
+u4_validacao   [  90% ] 050/050 VUs  08m58.4s/10m0s  08.97 iters/s
+
+running (09m02.1s), 114/114 VUs, 3162 complete and 0 interrupted iterations
+u4_pdf         [  90% ] 064/064 VUs  08m59.3s/10m0s  08.99 iters/s
+u4_validacao   [  90% ] 050/050 VUs  08m59.3s/10m0s  08.99 iters/s
+time="2026-11-26T08:41:40-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:5050/api/credential/credentials/did%3Arcw%3Aa081dafc-e8bc-4888-b737-f5efe0057f03\": request timeout"
+time="2026-11-26T08:41:40-03:00" level=error msg="u4 pdf: PDF: HTTP 0" source=console
+
+running (09m03.1s), 114/116 VUs, 3163 complete and 0 interrupted iterations
+u4_pdf         [  90% ] 064/065 VUs  09m00.3s/10m0s  09.00 iters/s
+u4_validacao   [  90% ] 050/051 VUs  09m00.3s/10m0s  09.00 iters/s
+time="2026-11-26T08:41:41-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:5050/api/credential/credentials/did%3Arcw%3A4ad5fd38-f6d7-45a3-978c-92ec57ce04b4\": request timeout"
+time="2026-11-26T08:41:41-03:00" level=error msg="u4 pdf: PDF: HTTP 0" source=console
+
+running (09m04.1s), 116/116 VUs, 3168 complete and 0 interrupted iterations
+u4_pdf         [  90% ] 065/065 VUs  09m01.3s/10m0s  09.02 iters/s
+u4_validacao   [  90% ] 051/051 VUs  09m01.3s/10m0s  09.02 iters/s
+
+running (09m05.1s), 116/116 VUs, 3170 complete and 0 interrupted iterations
+u4_pdf         [  90% ] 065/065 VUs  09m02.3s/10m0s  09.04 iters/s
+u4_validacao   [  90% ] 051/051 VUs  09m02.3s/10m0s  09.04 iters/s
+time="2026-11-26T08:41:43-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:41:44-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:41:43-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:41:43-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:41:43-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:41:43-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:41:43-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:41:44-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:5050/api/credential/credentials/did%3Arcw%3A1a01ae7b-9e48-4941-9760-add78649fe75\": request timeout"
+time="2026-11-26T08:41:44-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:41:44-03:00" level=error msg="u4 validacao: [dpi_diploma_ler] GET http://localhost:5050/api/credential/credentials/did%3Arcw%3A1a01ae7b-9e48-4941-9760-add78649fe75 -> HTTP 0 (request timeout): " source=console
+time="2026-11-26T08:41:44-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:5050/api/credential/credentials/did%3Arcw%3A99340d92-5ac1-47e0-9d4e-d364ff9ff3fc\": request timeout"
+time="2026-11-26T08:41:44-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:5050/api/credential/credentials/did%3Arcw%3A697ed864-772e-4f63-a6eb-645b3c2aebae\": request timeout"
+time="2026-11-26T08:41:44-03:00" level=error msg="u4 validacao: [dpi_diploma_ler] GET http://localhost:5050/api/credential/credentials/did%3Arcw%3A697ed864-772e-4f63-a6eb-645b3c2aebae -> HTTP 0 (request timeout): " source=console
+
+running (09m06.1s), 105/116 VUs, 3184 complete and 0 interrupted iterations
+u4_pdf         [  91% ] 065/065 VUs  09m03.3s/10m0s  09.06 iters/s
+u4_validacao   [  91% ] 040/051 VUs  09m03.3s/10m0s  09.06 iters/s
+time="2026-11-26T08:41:44-03:00" level=error msg="u4 pdf: PDF: HTTP 0" source=console
+
+running (09m07.1s), 113/116 VUs, 3185 complete and 0 interrupted iterations
+u4_pdf         [  91% ] 065/065 VUs  09m04.3s/10m0s  09.07 iters/s
+u4_validacao   [  91% ] 048/051 VUs  09m04.3s/10m0s  09.07 iters/s
+time="2026-11-26T08:41:45-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:5050/api/credential/credentials/did%3Arcw%3A8cad4be9-820f-48e0-a15b-6667f91d3eed\": request timeout"
+time="2026-11-26T08:41:45-03:00" level=error msg="u4 pdf: PDF: HTTP 0" source=console
+time="2026-11-26T08:41:45-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:5050/api/credential/credentials/did%3Arcw%3A99340d92-5ac1-47e0-9d4e-d364ff9ff3fc\": request timeout"
+time="2026-11-26T08:41:45-03:00" level=error msg="u4 pdf: PDF: HTTP 0" source=console
+
+running (09m08.1s), 116/116 VUs, 3187 complete and 0 interrupted iterations
+u4_pdf         [  91% ] 065/065 VUs  09m05.3s/10m0s  09.09 iters/s
+u4_validacao   [  91% ] 051/051 VUs  09m05.3s/10m0s  09.09 iters/s
+time="2026-11-26T08:41:47-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+
+running (09m09.1s), 116/116 VUs, 3187 complete and 0 interrupted iterations
+u4_pdf         [  91% ] 065/065 VUs  09m06.3s/10m0s  09.11 iters/s
+u4_validacao   [  91% ] 051/051 VUs  09m06.3s/10m0s  09.11 iters/s
+time="2026-11-26T08:41:47-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:41:47-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:41:47-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+
+running (09m10.1s), 116/116 VUs, 3195 complete and 0 interrupted iterations
+u4_pdf         [  91% ] 065/065 VUs  09m07.3s/10m0s  09.12 iters/s
+u4_validacao   [  91% ] 051/051 VUs  09m07.3s/10m0s  09.12 iters/s
+
+running (09m11.1s), 116/116 VUs, 3195 complete and 0 interrupted iterations
+u4_pdf         [  91% ] 065/065 VUs  09m08.3s/10m0s  09.14 iters/s
+u4_validacao   [  91% ] 051/051 VUs  09m08.3s/10m0s  09.14 iters/s
+time="2026-11-26T08:41:49-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:5050/api/credential/credentials/did%3Arcw%3Af922b4d5-7f85-4f75-be20-fb0a846786d0\": request timeout"
+time="2026-11-26T08:41:49-03:00" level=error msg="u4 validacao: [dpi_diploma_ler] GET http://localhost:5050/api/credential/credentials/did%3Arcw%3Af922b4d5-7f85-4f75-be20-fb0a846786d0 -> HTTP 0 (request timeout): " source=console
+
+running (09m12.1s), 116/116 VUs, 3197 complete and 0 interrupted iterations
+u4_pdf         [  92% ] 065/065 VUs  09m09.3s/10m0s  09.16 iters/s
+u4_validacao   [  92% ] 051/051 VUs  09m09.3s/10m0s  09.16 iters/s
+
+running (09m13.1s), 116/116 VUs, 3199 complete and 0 interrupted iterations
+u4_pdf         [  92% ] 065/065 VUs  09m10.3s/10m0s  09.17 iters/s
+u4_validacao   [  92% ] 051/051 VUs  09m10.3s/10m0s  09.17 iters/s
+time="2026-11-26T08:41:51-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:5050/api/credential/credentials/did%3Arcw%3A1be4ba87-092a-41da-9c59-997e12212a51\": request timeout"
+time="2026-11-26T08:41:51-03:00" level=error msg="u4 pdf: PDF: HTTP 0" source=console
+
+running (09m14.1s), 115/116 VUs, 3202 complete and 0 interrupted iterations
+u4_pdf         [  92% ] 064/065 VUs  09m11.3s/10m0s  09.19 iters/s
+u4_validacao   [  92% ] 051/051 VUs  09m11.3s/10m0s  09.19 iters/s
+
+running (09m15.1s), 116/116 VUs, 3202 complete and 0 interrupted iterations
+u4_pdf         [  92% ] 065/065 VUs  09m12.3s/10m0s  09.21 iters/s
+u4_validacao   [  92% ] 051/051 VUs  09m12.3s/10m0s  09.21 iters/s
+
+running (09m16.1s), 116/116 VUs, 3202 complete and 0 interrupted iterations
+u4_pdf         [  92% ] 065/065 VUs  09m13.3s/10m0s  09.22 iters/s
+u4_validacao   [  92% ] 051/051 VUs  09m13.3s/10m0s  09.22 iters/s
+
+running (09m17.1s), 116/116 VUs, 3202 complete and 0 interrupted iterations
+u4_pdf         [  92% ] 065/065 VUs  09m14.3s/10m0s  09.24 iters/s
+u4_validacao   [  92% ] 051/051 VUs  09m14.3s/10m0s  09.24 iters/s
+time="2026-11-26T08:41:56-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:5050/api/credential/credentials/did%3Arcw%3A8cad4be9-820f-48e0-a15b-6667f91d3eed\": request timeout"
+
+running (09m18.2s), 116/116 VUs, 3202 complete and 0 interrupted iterations
+u4_pdf         [  93% ] 065/065 VUs  09m15.4s/10m0s  09.25 iters/s
+u4_validacao   [  93% ] 051/051 VUs  09m15.4s/10m0s  09.25 iters/s
+time="2026-11-26T08:41:56-03:00" level=error msg="u4 pdf: PDF: HTTP 0" source=console
+time="2026-11-26T08:41:56-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:5050/api/credential/credentials/did%3Arcw%3Acccf1183-6885-448d-9187-59d242027e4d\": request timeout"
+time="2026-11-26T08:41:56-03:00" level=error msg="u4 pdf: PDF: HTTP 0" source=console
+time="2026-11-26T08:41:56-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:5050/api/credential/credentials/did%3Arcw%3A66d5787e-5a51-4f7d-81ac-55b396c1dca9\": request timeout"
+time="2026-11-26T08:41:56-03:00" level=error msg="u4 pdf: PDF: HTTP 0" source=console
+
+running (09m19.1s), 116/116 VUs, 3207 complete and 0 interrupted iterations
+u4_pdf         [  93% ] 065/065 VUs  09m16.3s/10m0s  09.27 iters/s
+u4_validacao   [  93% ] 051/051 VUs  09m16.3s/10m0s  09.27 iters/s
+
+running (09m20.1s), 116/116 VUs, 3209 complete and 0 interrupted iterations
+u4_pdf         [  93% ] 065/065 VUs  09m17.3s/10m0s  09.29 iters/s
+u4_validacao   [  93% ] 051/051 VUs  09m17.3s/10m0s  09.29 iters/s
+
+running (09m21.1s), 115/116 VUs, 3214 complete and 0 interrupted iterations
+u4_pdf         [  93% ] 064/065 VUs  09m18.4s/10m0s  09.31 iters/s
+u4_validacao   [  93% ] 051/051 VUs  09m18.4s/10m0s  09.31 iters/s
+time="2026-11-26T08:41:59-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:41:59-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+
+running (09m22.1s), 116/116 VUs, 3217 complete and 0 interrupted iterations
+u4_pdf         [  93% ] 065/065 VUs  09m19.3s/10m0s  09.32 iters/s
+u4_validacao   [  93% ] 051/051 VUs  09m19.3s/10m0s  09.32 iters/s
+
+running (09m23.1s), 116/116 VUs, 3217 complete and 0 interrupted iterations
+u4_pdf         [  93% ] 065/065 VUs  09m20.3s/10m0s  09.34 iters/s
+u4_validacao   [  93% ] 051/051 VUs  09m20.3s/10m0s  09.34 iters/s
+
+running (09m24.1s), 116/116 VUs, 3217 complete and 0 interrupted iterations
+u4_pdf         [  94% ] 065/065 VUs  09m21.3s/10m0s  09.36 iters/s
+u4_validacao   [  94% ] 051/051 VUs  09m21.3s/10m0s  09.36 iters/s
+
+running (09m25.8s), 115/116 VUs, 3221 complete and 0 interrupted iterations
+u4_pdf         [  94% ] 065/065 VUs  09m23.0s/10m0s  09.36 iters/s
+u4_validacao   [  94% ] 050/051 VUs  09m23.0s/10m0s  09.38 iters/s
+time="2026-11-26T08:42:03-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:42:03-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:42:03-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:42:04-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:42:04-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+
+running (09m26.5s), 112/116 VUs, 3226 complete and 0 interrupted iterations
+u4_pdf         [  94% ] 065/065 VUs  09m23.7s/10m0s  09.39 iters/s
+u4_validacao   [  94% ] 047/051 VUs  09m23.7s/10m0s  09.39 iters/s
+time="2026-11-26T08:42:04-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:5050/api/credential/credentials/did%3Arcw%3A4ba73a09-43df-4798-be1b-34aeab0ce7f6\": request timeout"
+time="2026-11-26T08:42:04-03:00" level=error msg="u4 validacao: [dpi_diploma_ler] GET http://localhost:5050/api/credential/credentials/did%3Arcw%3A4ba73a09-43df-4798-be1b-34aeab0ce7f6 -> HTTP 0 (request timeout): " source=console
+
+running (09m27.1s), 116/116 VUs, 3227 complete and 0 interrupted iterations
+u4_pdf         [  94% ] 065/065 VUs  09m24.3s/10m0s  09.40 iters/s
+u4_validacao   [  94% ] 051/051 VUs  09m24.3s/10m0s  09.40 iters/s
+
+running (09m28.1s), 116/116 VUs, 3228 complete and 0 interrupted iterations
+u4_pdf         [  94% ] 065/065 VUs  09m25.3s/10m0s  09.42 iters/s
+u4_validacao   [  94% ] 051/051 VUs  09m25.3s/10m0s  09.42 iters/s
+time="2026-11-26T08:42:06-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:5050/api/credential/credentials/did%3Arcw%3Adca9433c-9e98-4fd6-9a30-4bc3a82df6dd\": request timeout"
+time="2026-11-26T08:42:06-03:00" level=error msg="u4 pdf: PDF: HTTP 0" source=console
+
+running (09m29.1s), 114/116 VUs, 3240 complete and 0 interrupted iterations
+u4_pdf         [  94% ] 063/065 VUs  09m26.3s/10m0s  09.44 iters/s
+u4_validacao   [  94% ] 051/051 VUs  09m26.3s/10m0s  09.44 iters/s
+time="2026-11-26T08:42:07-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:5050/api/credential/credentials/did%3Arcw%3A886ff3a2-0665-4899-80c5-27a83c196bdc\": request timeout"
+time="2026-11-26T08:42:07-03:00" level=error msg="u4 pdf: PDF: HTTP 0" source=console
+time="2026-11-26T08:42:07-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:5050/api/credential/credentials/did%3Arcw%3A8cad4be9-820f-48e0-a15b-6667f91d3eed\": request timeout"
+time="2026-11-26T08:42:07-03:00" level=error msg="u4 pdf: PDF: HTTP 0" source=console
+time="2026-11-26T08:42:07-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:5050/api/credential/credentials/did%3Arcw%3A1be4ba87-092a-41da-9c59-997e12212a51\": request timeout"
+time="2026-11-26T08:42:07-03:00" level=error msg="u4 pdf: PDF: HTTP 0" source=console
+
+running (09m30.1s), 117/117 VUs, 3243 complete and 0 interrupted iterations
+u4_pdf         [  95% ] 065/065 VUs  09m27.3s/10m0s  09.46 iters/s
+u4_validacao   [  95% ] 052/052 VUs  09m27.3s/10m0s  09.46 iters/s
+time="2026-11-26T08:42:08-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+
+running (09m31.1s), 111/117 VUs, 3259 complete and 0 interrupted iterations
+u4_pdf         [  95% ] 065/065 VUs  09m28.3s/10m0s  09.47 iters/s
+u4_validacao   [  95% ] 046/052 VUs  09m28.3s/10m0s  09.47 iters/s
+
+running (09m32.1s), 117/117 VUs, 3263 complete and 0 interrupted iterations
+u4_pdf         [  95% ] 065/065 VUs  09m29.3s/10m0s  09.49 iters/s
+u4_validacao   [  95% ] 052/052 VUs  09m29.3s/10m0s  09.49 iters/s
+time="2026-11-26T08:42:11-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:42:11-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:42:11-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+
+running (09m33.1s), 114/117 VUs, 3266 complete and 0 interrupted iterations
+u4_pdf         [  95% ] 065/065 VUs  09m30.3s/10m0s  09.51 iters/s
+u4_validacao   [  95% ] 049/052 VUs  09m30.3s/10m0s  09.51 iters/s
+time="2026-11-26T08:42:11-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:5050/api/credential/credentials/did%3Arcw%3A137672ea-0afb-4b73-98eb-76cf74889af8\": request timeout"
+time="2026-11-26T08:42:11-03:00" level=error msg="u4 pdf: PDF: HTTP 0" source=console
+time="2026-11-26T08:42:11-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:5050/api/credential/credentials/did%3Arcw%3A64f39e8d-919d-492a-b9f1-d9f5d290f8dc\": request timeout"
+time="2026-11-26T08:42:11-03:00" level=error msg="u4 pdf: PDF: HTTP 0" source=console
+
+running (09m34.1s), 117/117 VUs, 3268 complete and 0 interrupted iterations
+u4_pdf         [  95% ] 065/065 VUs  09m31.3s/10m0s  09.52 iters/s
+u4_validacao   [  95% ] 052/052 VUs  09m31.3s/10m0s  09.52 iters/s
+time="2026-11-26T08:42:12-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:5050/api/credential/credentials/did%3Arcw%3A64f39e8d-919d-492a-b9f1-d9f5d290f8dc\": request timeout"
+time="2026-11-26T08:42:12-03:00" level=error msg="u4 pdf: PDF: HTTP 0" source=console
+
+running (09m35.1s), 115/117 VUs, 3274 complete and 0 interrupted iterations
+u4_pdf         [  95% ] 065/065 VUs  09m32.3s/10m0s  09.54 iters/s
+u4_validacao   [  95% ] 050/052 VUs  09m32.3s/10m0s  09.54 iters/s
+time="2026-11-26T08:42:14-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:42:14-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:42:14-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:42:14-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:42:14-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:42:14-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+
+running (09m36.1s), 110/117 VUs, 3284 complete and 0 interrupted iterations
+u4_pdf         [  96% ] 065/065 VUs  09m33.3s/10m0s  09.56 iters/s
+u4_validacao   [  96% ] 045/052 VUs  09m33.3s/10m0s  09.56 iters/s
+
+running (09m37.1s), 118/118 VUs, 3290 complete and 0 interrupted iterations
+u4_pdf         [  96% ] 066/066 VUs  09m34.3s/10m0s  09.57 iters/s
+u4_validacao   [  96% ] 052/052 VUs  09m34.3s/10m0s  09.57 iters/s
+
+running (09m38.1s), 118/118 VUs, 3290 complete and 0 interrupted iterations
+u4_pdf         [  96% ] 066/066 VUs  09m35.3s/10m0s  09.59 iters/s
+u4_validacao   [  96% ] 052/052 VUs  09m35.3s/10m0s  09.59 iters/s
+
+running (09m39.1s), 116/118 VUs, 3292 complete and 0 interrupted iterations
+u4_pdf         [  96% ] 064/066 VUs  09m36.3s/10m0s  09.60 iters/s
+u4_validacao   [  96% ] 052/052 VUs  09m36.3s/10m0s  09.60 iters/s
+time="2026-11-26T08:42:17-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:42:17-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+
+running (09m40.1s), 112/118 VUs, 3302 complete and 0 interrupted iterations
+u4_pdf         [  96% ] 066/066 VUs  09m37.3s/10m0s  09.62 iters/s
+u4_validacao   [  96% ] 046/052 VUs  09m37.3s/10m0s  09.62 iters/s
+time="2026-11-26T08:42:18-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:5050/api/credential/credentials/did%3Arcw%3A01d6614a-928c-45b2-9f58-278f54819f26\": request timeout"
+time="2026-11-26T08:42:18-03:00" level=error msg="u4 validacao: [dpi_diploma_ler] GET http://localhost:5050/api/credential/credentials/did%3Arcw%3A01d6614a-928c-45b2-9f58-278f54819f26 -> HTTP 0 (request timeout): " source=console
+
+running (09m41.1s), 118/118 VUs, 3303 complete and 0 interrupted iterations
+u4_pdf         [  96% ] 066/066 VUs  09m38.3s/10m0s  09.64 iters/s
+u4_validacao   [  96% ] 052/052 VUs  09m38.3s/10m0s  09.64 iters/s
+time="2026-11-26T08:42:20-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:5050/api/credential/credentials/did%3Arcw%3A64f39e8d-919d-492a-b9f1-d9f5d290f8dc\": request timeout"
+time="2026-11-26T08:42:20-03:00" level=error msg="u4 pdf: PDF: HTTP 0" source=console
+
+running (09m42.1s), 118/118 VUs, 3304 complete and 0 interrupted iterations
+u4_pdf         [  97% ] 066/066 VUs  09m39.3s/10m0s  09.65 iters/s
+u4_validacao   [  97% ] 052/052 VUs  09m39.3s/10m0s  09.65 iters/s
+time="2026-11-26T08:42:21-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:42:21-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:42:21-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:42:21-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:42:21-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:42:21-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:42:21-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:42:21-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+
+running (09m43.1s), 112/118 VUs, 3317 complete and 0 interrupted iterations
+u4_pdf         [  97% ] 065/066 VUs  09m40.3s/10m0s  09.67 iters/s
+u4_validacao   [  97% ] 047/052 VUs  09m40.3s/10m0s  09.67 iters/s
+
+running (09m44.1s), 118/118 VUs, 3318 complete and 0 interrupted iterations
+u4_pdf         [  97% ] 066/066 VUs  09m41.3s/10m0s  09.69 iters/s
+u4_validacao   [  97% ] 052/052 VUs  09m41.3s/10m0s  09.69 iters/s
+
+running (09m45.1s), 118/118 VUs, 3318 complete and 0 interrupted iterations
+u4_pdf         [  97% ] 066/066 VUs  09m42.3s/10m0s  09.70 iters/s
+u4_validacao   [  97% ] 052/052 VUs  09m42.3s/10m0s  09.70 iters/s
+time="2026-11-26T08:42:23-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+
+running (09m46.1s), 118/118 VUs, 3323 complete and 0 interrupted iterations
+u4_pdf         [  97% ] 066/066 VUs  09m43.3s/10m0s  09.72 iters/s
+u4_validacao   [  97% ] 052/052 VUs  09m43.3s/10m0s  09.72 iters/s
+
+running (09m47.1s), 118/118 VUs, 3324 complete and 0 interrupted iterations
+u4_pdf         [  97% ] 066/066 VUs  09m44.3s/10m0s  09.74 iters/s
+u4_validacao   [  97% ] 052/052 VUs  09m44.3s/10m0s  09.74 iters/s
+
+running (09m48.1s), 118/118 VUs, 3324 complete and 0 interrupted iterations
+u4_pdf         [  98% ] 066/066 VUs  09m45.3s/10m0s  09.75 iters/s
+u4_validacao   [  98% ] 052/052 VUs  09m45.3s/10m0s  09.75 iters/s
+
+running (09m49.1s), 114/118 VUs, 3330 complete and 0 interrupted iterations
+u4_pdf         [  98% ] 066/066 VUs  09m46.3s/10m0s  09.77 iters/s
+u4_validacao   [  98% ] 048/052 VUs  09m46.3s/10m0s  09.77 iters/s
+
+running (09m50.1s), 118/118 VUs, 3330 complete and 0 interrupted iterations
+u4_pdf         [  98% ] 066/066 VUs  09m47.3s/10m0s  09.79 iters/s
+u4_validacao   [  98% ] 052/052 VUs  09m47.3s/10m0s  09.79 iters/s
+
+running (09m51.1s), 118/118 VUs, 3334 complete and 0 interrupted iterations
+u4_pdf         [  98% ] 066/066 VUs  09m48.3s/10m0s  09.81 iters/s
+u4_validacao   [  98% ] 052/052 VUs  09m48.3s/10m0s  09.81 iters/s
+time="2026-11-26T08:42:29-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:42:29-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:42:29-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:42:29-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+
+running (09m52.1s), 118/118 VUs, 3338 complete and 0 interrupted iterations
+u4_pdf         [  98% ] 066/066 VUs  09m49.3s/10m0s  09.82 iters/s
+u4_validacao   [  98% ] 052/052 VUs  09m49.3s/10m0s  09.82 iters/s
+
+running (09m53.1s), 119/119 VUs, 3339 complete and 0 interrupted iterations
+u4_pdf         [  98% ] 066/066 VUs  09m50.3s/10m0s  09.84 iters/s
+u4_validacao   [  98% ] 053/053 VUs  09m50.3s/10m0s  09.84 iters/s
+
+running (09m54.1s), 119/119 VUs, 3339 complete and 0 interrupted iterations
+u4_pdf         [  99% ] 066/066 VUs  09m51.3s/10m0s  09.85 iters/s
+u4_validacao   [  99% ] 053/053 VUs  09m51.3s/10m0s  09.85 iters/s
+
+running (09m55.1s), 119/119 VUs, 3343 complete and 0 interrupted iterations
+u4_pdf         [  99% ] 066/066 VUs  09m52.3s/10m0s  09.87 iters/s
+u4_validacao   [  99% ] 053/053 VUs  09m52.3s/10m0s  09.87 iters/s
+
+running (09m56.1s), 118/119 VUs, 3353 complete and 0 interrupted iterations
+u4_pdf         [  99% ] 065/066 VUs  09m53.3s/10m0s  09.89 iters/s
+u4_validacao   [  99% ] 053/053 VUs  09m53.3s/10m0s  09.89 iters/s
+
+running (09m57.1s), 120/120 VUs, 3354 complete and 0 interrupted iterations
+u4_pdf         [  99% ] 067/067 VUs  09m54.3s/10m0s  09.91 iters/s
+u4_validacao   [  99% ] 053/053 VUs  09m54.3s/10m0s  09.91 iters/s
+time="2026-11-26T08:42:35-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:5050/api/credential/credentials/did%3Arcw%3A697ed864-772e-4f63-a6eb-645b3c2aebae\": request timeout"
+time="2026-11-26T08:42:35-03:00" level=error msg="u4 pdf: PDF: HTTP 0" source=console
+time="2026-11-26T08:42:36-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+
+running (09m58.1s), 116/120 VUs, 3360 complete and 0 interrupted iterations
+u4_pdf         [  99% ] 067/067 VUs  09m55.3s/10m0s  09.92 iters/s
+u4_validacao   [  99% ] 049/053 VUs  09m55.3s/10m0s  09.92 iters/s
+time="2026-11-26T08:42:36-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:5050/api/credential/credentials/did%3Arcw%3A99340d92-5ac1-47e0-9d4e-d364ff9ff3fc\": request timeout"
+time="2026-11-26T08:42:36-03:00" level=error msg="u4 validacao: [dpi_diploma_ler] GET http://localhost:5050/api/credential/credentials/did%3Arcw%3A99340d92-5ac1-47e0-9d4e-d364ff9ff3fc -> HTTP 0 (request timeout): " source=console
+
+running (09m59.1s), 117/120 VUs, 3370 complete and 0 interrupted iterations
+u4_pdf         [  99% ] 064/067 VUs  09m56.3s/10m0s  09.94 iters/s
+u4_validacao   [  99% ] 053/053 VUs  09m56.3s/10m0s  09.94 iters/s
+
+running (10m00.1s), 120/120 VUs, 3370 complete and 0 interrupted iterations
+u4_pdf         [ 100% ] 067/067 VUs  09m57.3s/10m0s  09.96 iters/s
+u4_validacao   [ 100% ] 053/053 VUs  09m57.3s/10m0s  09.96 iters/s
+
+running (10m01.1s), 120/120 VUs, 3370 complete and 0 interrupted iterations
+u4_pdf         [ 100% ] 067/067 VUs  09m58.3s/10m0s  09.97 iters/s
+u4_validacao   [ 100% ] 053/053 VUs  09m58.3s/10m0s  09.97 iters/s
+time="2026-11-26T08:42:40-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:42:40-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:42:40-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:42:40-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+
+running (10m02.1s), 115/120 VUs, 3378 complete and 0 interrupted iterations
+u4_pdf         [ 100% ] 067/067 VUs  09m59.3s/10m0s  09.99 iters/s
+u4_validacao   [ 100% ] 048/053 VUs  09m59.3s/10m0s  09.99 iters/s
+time="2026-11-26T08:42:40-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:5050/api/credential/credentials/did%3Arcw%3A92ababc3-3342-4777-9ca1-c79c52db7ddf\": request timeout"
+time="2026-11-26T08:42:40-03:00" level=error msg="u4 pdf: PDF: HTTP 0" source=console
+
+running (10m03.1s), 111/121 VUs, 3391 complete and 0 interrupted iterations
+u4_pdf       ↓ [ 100% ] 065/067 VUs  10m0s  10.00 iters/s
+u4_validacao ↓ [ 100% ] 046/054 VUs  10m0s  10.00 iters/s
+time="2026-11-26T08:42:41-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:5050/api/credential/credentials/did%3Arcw%3A64f39e8d-919d-492a-b9f1-d9f5d290f8dc\": request timeout"
+time="2026-11-26T08:42:41-03:00" level=error msg="u4 pdf: PDF: HTTP 0" source=console
+time="2026-11-26T08:42:41-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:5050/api/credential/credentials/did%3Arcw%3A66d5787e-5a51-4f7d-81ac-55b396c1dca9\": request timeout"
+time="2026-11-26T08:42:41-03:00" level=error msg="u4 validacao: [dpi_diploma_ler] GET http://localhost:5050/api/credential/credentials/did%3Arcw%3A66d5787e-5a51-4f7d-81ac-55b396c1dca9 -> HTTP 0 (request timeout): " source=console
+time="2026-11-26T08:42:41-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:42:41-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:42:41-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:42:41-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+time="2026-11-26T08:42:41-03:00" level=error msg="u4 validacao: diploma inválido: {\"errors\":[{\"response\":{\"statusCode\":500,\"message\":\"Error resolving DID\",\"error\":\"Internal Server Error\"},\"status\":500,\"options\":{},\"message\":\"Error resolving DID\",\"name\":\"InternalServerErrorException\"}]}" source=console
+
+running (10m04.1s), 097/122 VUs, 3405 complete and 0 interrupted iterations
+u4_pdf       ↓ [ 100% ] 065/067 VUs  10m0s  10.00 iters/s
+u4_validacao ↓ [ 100% ] 046/054 VUs  10m0s  10.00 iters/s
+time="2026-11-26T08:42:42-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:5050/api/credential/credentials/did%3Arcw%3A8be862f9-073a-4b0a-b188-180a3f0b7aeb\": request timeout"
+time="2026-11-26T08:42:42-03:00" level=error msg="u4 pdf: PDF: HTTP 0" source=console
+
+running (10m05.1s), 096/122 VUs, 3406 complete and 0 interrupted iterations
+u4_pdf       ↓ [ 100% ] 065/067 VUs  10m0s  10.00 iters/s
+u4_validacao ↓ [ 100% ] 046/054 VUs  10m0s  10.00 iters/s
+
+running (10m06.1s), 080/122 VUs, 3422 complete and 0 interrupted iterations
+u4_pdf       ↓ [ 100% ] 065/067 VUs  10m0s  10.00 iters/s
+u4_validacao ↓ [ 100% ] 046/054 VUs  10m0s  10.00 iters/s
+
+running (10m07.1s), 077/122 VUs, 3425 complete and 0 interrupted iterations
+u4_pdf       ↓ [ 100% ] 065/067 VUs  10m0s  10.00 iters/s
+u4_validacao ↓ [ 100% ] 046/054 VUs  10m0s  10.00 iters/s
+time="2026-11-26T08:42:45-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:5050/api/credential/credentials/did%3Arcw%3Aa8ffc30e-2128-4cb0-bf73-075b5ad8526d\": request timeout"
+time="2026-11-26T08:42:45-03:00" level=error msg="u4 validacao: [dpi_diploma_ler] GET http://localhost:5050/api/credential/credentials/did%3Arcw%3Aa8ffc30e-2128-4cb0-bf73-075b5ad8526d -> HTTP 0 (request timeout): " source=console
+
+running (10m08.1s), 075/122 VUs, 3427 complete and 0 interrupted iterations
+u4_pdf       ↓ [ 100% ] 065/067 VUs  10m0s  10.00 iters/s
+u4_validacao ↓ [ 100% ] 046/054 VUs  10m0s  10.00 iters/s
+
+running (10m09.1s), 073/122 VUs, 3429 complete and 0 interrupted iterations
+u4_pdf       ↓ [ 100% ] 065/067 VUs  10m0s  10.00 iters/s
+u4_validacao ↓ [ 100% ] 046/054 VUs  10m0s  10.00 iters/s
+time="2026-11-26T08:42:47-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:5050/api/credential/credentials/did%3Arcw%3Aa081dafc-e8bc-4888-b737-f5efe0057f03\": request timeout"
+time="2026-11-26T08:42:47-03:00" level=error msg="u4 validacao: [dpi_diploma_ler] GET http://localhost:5050/api/credential/credentials/did%3Arcw%3Aa081dafc-e8bc-4888-b737-f5efe0057f03 -> HTTP 0 (request timeout): " source=console
+time="2026-11-26T08:42:47-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:5050/api/credential/credentials/did%3Arcw%3A886ff3a2-0665-4899-80c5-27a83c196bdc\": request timeout"
+time="2026-11-26T08:42:47-03:00" level=error msg="u4 validacao: [dpi_diploma_ler] GET http://localhost:5050/api/credential/credentials/did%3Arcw%3A886ff3a2-0665-4899-80c5-27a83c196bdc -> HTTP 0 (request timeout): " source=console
+time="2026-11-26T08:42:48-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:5050/api/credential/credentials/did%3Arcw%3Aa8ffc30e-2128-4cb0-bf73-075b5ad8526d\": request timeout"
+time="2026-11-26T08:42:48-03:00" level=error msg="u4 pdf: PDF: HTTP 0" source=console
+
+running (10m10.1s), 064/122 VUs, 3438 complete and 0 interrupted iterations
+u4_pdf       ↓ [ 100% ] 065/067 VUs  10m0s  10.00 iters/s
+u4_validacao ↓ [ 100% ] 046/054 VUs  10m0s  10.00 iters/s
+
+running (10m11.1s), 050/122 VUs, 3452 complete and 0 interrupted iterations
+u4_pdf       ↓ [ 100% ] 065/067 VUs  10m0s  10.00 iters/s
+u4_validacao ↓ [ 100% ] 046/054 VUs  10m0s  10.00 iters/s
+
+running (10m12.1s), 046/122 VUs, 3456 complete and 0 interrupted iterations
+u4_pdf       ↓ [ 100% ] 065/067 VUs  10m0s  10.00 iters/s
+u4_validacao ↓ [ 100% ] 046/054 VUs  10m0s  10.00 iters/s
+
+running (10m13.1s), 038/122 VUs, 3464 complete and 0 interrupted iterations
+u4_pdf       ↓ [ 100% ] 065/067 VUs  10m0s  10.00 iters/s
+u4_validacao ↓ [ 100% ] 046/054 VUs  10m0s  10.00 iters/s
+time="2026-11-26T08:42:51-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:5050/api/credential/credentials/did%3Arcw%3A99340d92-5ac1-47e0-9d4e-d364ff9ff3fc\": request timeout"
+time="2026-11-26T08:42:51-03:00" level=error msg="u4 pdf: PDF: HTTP 0" source=console
+
+running (10m14.1s), 028/122 VUs, 3474 complete and 0 interrupted iterations
+u4_pdf       ↓ [ 100% ] 065/067 VUs  10m0s  10.00 iters/s
+u4_validacao ↓ [ 100% ] 046/054 VUs  10m0s  10.00 iters/s
+time="2026-11-26T08:42:52-03:00" level=warning msg="Request Failed" error="Get \"http://localhost:5050/api/credential/credentials/did%3Arcw%3A886ff3a2-0665-4899-80c5-27a83c196bdc\": request timeout"
+time="2026-11-26T08:42:52-03:00" level=error msg="u4 pdf: PDF: HTTP 0" source=console
+
+running (10m15.1s), 027/122 VUs, 3475 complete and 0 interrupted iterations
+u4_pdf       ↓ [ 100% ] 065/067 VUs  10m0s  10.00 iters/s
+u4_validacao ↓ [ 100% ] 046/054 VUs  10m0s  10.00 iters/s
+
+running (10m16.1s), 013/122 VUs, 3489 complete and 0 interrupted iterations
+u4_pdf       ↓ [ 100% ] 065/067 VUs  10m0s  10.00 iters/s
+u4_validacao ↓ [ 100% ] 046/054 VUs  10m0s  10.00 iters/s
+
+running (10m17.1s), 011/122 VUs, 3491 complete and 0 interrupted iterations
+u4_pdf       ↓ [ 100% ] 065/067 VUs  10m0s  10.00 iters/s
+u4_validacao ↓ [ 100% ] 046/054 VUs  10m0s  10.00 iters/s
+
+running (10m18.1s), 005/122 VUs, 3497 complete and 0 interrupted iterations
+u4_pdf       ↓ [ 100% ] 065/067 VUs  10m0s  10.00 iters/s
+u4_validacao ✓ [ 100% ] 000/054 VUs  10m0s  10.00 iters/s
+
+running (10m19.1s), 000/122 VUs, 3502 complete and 0 interrupted iterations
+u4_pdf       ✓ [ 100% ] 000/068 VUs  10m0s  10.00 iters/s
+u4_validacao ✓ [ 100% ] 000/054 VUs  10m0s  10.00 iters/s
+
+running (10m19.1s), 000/122 VUs, 3502 complete and 0 interrupted iterations
+u4_pdf       ✓ [ 100% ] 000/068 VUs  10m0s  10.00 iters/s
+u4_validacao ✓ [ 100% ] 000/054 VUs  10m0s  10.00 iters/s
+
+running (10m19.1s), 000/122 VUs, 3502 complete and 0 interrupted iterations
+u4_pdf       ✓ [ 100% ] 000/068 VUs  10m0s  10.00 iters/s
+u4_validacao ✓ [ 100% ] 000/054 VUs  10m0s  10.00 iters/s
+
+u4 / perfil estresse
+duração do teste: 619 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_u4_pdf_ms                        7662 / 660 / 28922 / 41797 / 60013 / 61887
+  fluxo_u4_validacao_ms                  5229 / 249 / 21642 / 29498 / 49792 / 84776
+  http_req_duration                      3116 / 146 / 7358 / 19735 / 46843 / 61160
+
+Contadores e taxas
+  data_received                          64757781 (104601/s)
+  data_sent                              1236139 (1997/s)
+  dropped_iterations                     2497 (4.03/s)
+  fluxo_u4_pdf_ok                        98.60 %
+  fluxo_u4_validacao_ok                  94.52 %
+  http_req_failed                        0.48 %
+  http_reqs                              7100 (11.47/s)
+  iterations                             3502 (5.66/s)
+
+Thresholds
+  (nenhum)
+
+RESULTADO: sem thresholds violados
+
+running (10m19.1s), 000/122 VUs, 3502 complete and 0 interrupted iterations
+u4_pdf       ✓ [ 100% ] 000/068 VUs  10m0s  10.00 iters/s
+u4_validacao ✓ [ 100% ] 000/054 VUs  10m0s  10.00 iters/s
+RESULTADO u4 estresse codigo=0 duracao=638s log=resultados/u4-estresse-2026-11-26T08-32-24.log

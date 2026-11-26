@@ -1,0 +1,3 @@
+[22:04:36] k6 g2 smoke 
+time="2026-11-25T22:04:36-03:00" level=error msg="could not initialize 'cenarios/g2.js': could not load JS test 'file:///C:/Users/rendr_eetxetv/OneDrive/%C3%81rea%20de%20Trabalho/poc-sunbird-rc/load-tests/cenarios/g2.js': file:///C:/Users/rendr_eetxetv/OneDrive/%C3%81rea%20de%20Trabalho/poc-sunbird-rc/load-tests/cenarios/g2.js: Line 74:10 Unexpected token ILLEGAL (and 2 more errors)"
+RESULTADO g2 smoke codigo=107 duracao=7s log=resultados/g2-smoke-2026-11-25T22-04-29.log

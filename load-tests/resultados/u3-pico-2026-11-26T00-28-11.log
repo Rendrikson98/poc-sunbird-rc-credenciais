@@ -1,0 +1,46 @@
+[00:28:18] k6 u3 pico 
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: cenarios/u3.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 20 max VUs, 6m0s max duration (incl. graceful stop):
+              * u3_candidatura: Up to 1.00 iterations/s for 5m30s over 2 stages (maxVUs: 2-20, gracefulStop: 30s)
+
+time="2026-11-26T00:28:19-03:00" level=warning msg="Request Failed" error="Post \"http://localhost:5050/api/oid4vc/oid4vc/offer\": dial tcp 127.0.0.1:5050: connectex: No connection could be made because the target machine actively refused it."
+
+Run              [ 100% ] setup()
+u3_candidatura   [   0% ]
+
+u3 / perfil pico
+duração do teste: 0.46 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_u3_candidatura_ms                0.00 / 0.00 / 0.00 / 0.00 / 0.00 / 0.00
+  http_req_duration                      0.00 / 0.00 / 0.00 / 0.00 / 0.00 / 0.00
+
+Contadores e taxas
+  data_received                          0.00 (0.00/s)
+  data_sent                              0.00 (0.00/s)
+  fluxo_u3_candidatura_ok                0.00 %
+  http_req_failed                        100.00 %
+  http_reqs                              1.00 (2.19/s)
+
+Thresholds
+  OK     fluxo_u3_candidatura_ms  p(95)<5000
+  OK     fluxo_u3_candidatura_ok  rate>0.99
+  FALHOU http_req_failed  rate<0.01
+
+RESULTADO: REPROVADO (1 threshold(s))
+
+Run              [ 100% ] setup()
+u3_candidatura   [   0% ]
+time="2026-11-26T00:28:19-03:00" level=error msg="Uncaught (in promise) Error: [dpi_oferta] POST http://localhost:5050/api/oid4vc/oid4vc/offer -> HTTP 0 (dial: connection refused): \n\tat chamar (file:///C:/Users/rendr_eetxetv/OneDrive/%C3%81rea%20de%20Trabalho/poc-sunbird-rc/load-tests/lib/http.js:40:11(81))\n\tat post (file:///C:/Users/rendr_eetxetv/OneDrive/%C3%81rea%20de%20Trabalho/poc-sunbird-rc/load-tests/lib/http.js:47:49(13))\n\tat ofertaDpi (file:///C:/Users/rendr_eetxetv/OneDrive/%C3%81rea%20de%20Trabalho/poc-sunbird-rc/load-tests/lib/emissor.js:13:14(45))\n\tat setup (file:///C:/Users/rendr_eetxetv/OneDrive/%C3%81rea%20de%20Trabalho/poc-sunbird-rc/load-tests/cenarios/u3.js:26:82(23))\n" hint="unhandled script exception" source=stacktrace
+RESULTADO u3 pico codigo=127 duracao=10s log=resultados/u3-pico-2026-11-26T00-28-11.log

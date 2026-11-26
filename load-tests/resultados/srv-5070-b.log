@@ -1,0 +1,14 @@
+
+  Sistema de Gestão Escolar (PoC) em http://localhost:5070
+
+    /hub-dados-educacionais/  Hub de dados educacionais (planilhas)
+    /modulo-credenciais/      Módulo de Credenciais - Hub de dados (emissão)
+    /jornada/           APP do Sistema Nacional de Educação (carteira)
+    /escola/            Sistema de Gestão da Unidade de Ensino
+    /validar/certificado.html   validação pública do certificado
+
+    /api/identity/*  ->  http://localhost:3332
+    /api/schema/*  ->  http://localhost:3333
+    /api/credential/*  ->  http://localhost:3000
+    /api/oid4vc/*  ->  http://localhost:3400
+
