@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Testes de carga do Sunbird RC: resumo dos resultados</title>
+<style>
+  @page { size: A4; margin: 16mm 17mm 15mm 17mm; @bottom-center { content: counter(page); font: 8.5pt Arial, sans-serif; color: #666; } }
+  :root { --a:#1f4e79; --mut:#5a5a62; --ln:#d4d4da; --bg2:#f4f6f9; --ok:#2e7d32; --bad:#b3261e; --w:#c55a11; }
+  html { background:#fff; }
+  body { font: 10pt/1.45 Arial, sans-serif; color:#1d1d1f; margin:0; }
+  h1 { font-size: 15pt; color: var(--a); margin: 0 0 2pt; }
+  .sub { color: var(--mut); font-size: 9pt; margin-bottom: 10pt; }
+  h2 { font-size: 11pt; color: var(--a); margin: 11pt 0 4pt; border-bottom: 1px solid var(--ln); padding-bottom: 2pt; break-after: avoid; }
+  p { margin: 0 0 5pt; }
+  ul { margin: 0 0 5pt; padding-left: 15pt; } li { margin-bottom: 2.5pt; }
+  table { border-collapse: collapse; width: 100%; font-size: 8.4pt; line-height: 1.3; margin: 3pt 0 3pt; break-inside: avoid; }
+  th, td { border-bottom: 1px solid var(--ln); padding: 2.6pt 4pt; text-align: left; vertical-align: top; }
+  th { background: var(--bg2); border-bottom: 1.4px solid #999; }
+  .n { text-align: right; white-space: nowrap; }
+  .ok { color: var(--ok); font-weight: bold; } .bad { color: var(--bad); font-weight: bold; } .lim { color: var(--w); font-weight: bold; }
+  .nota { font-size: 8.2pt; color: var(--mut); margin: 2pt 0 6pt; }
+  .destaque { background: var(--bg2); border-left: 3px solid var(--a); padding: 6pt 9pt; margin: 4pt 0 8pt; }
+  .destaque p:last-child { margin: 0; }
+  code { font: 8.5pt Consolas, monospace; }
+</style>
+</head>
+<body>
+
+<h1>Testes de carga do backend Sunbird RC para credenciais educacionais</h1>
+<div class="sub">Resumo dos resultados · rodada de 25 e 26/11/2026 · k6 v2.4.0 · Sunbird RC v2</div>
+
+<div class="destaque">
+<p><b>Conclusão em uma frase:</b> o backend Sunbird RC atendeu a todos os critérios nas cargas realistas de uma rede estadual e só começou a ceder perto de 10 vezes a carga prevista. As falhas observadas vieram da POC v0 de gestão escolar, um protótipo inicial que não foi feito para essa escala e que deve ser substituído pelo desenvolvimento da aplicação real.</p>
+</div>
+
+<h2>1. O que foi testado</h2>
+<p><b>Objetivo:</b> verificar se o Sunbird RC sustenta a emissão, a entrega e a verificação de credenciais escolares na escala da rede pública de Alagoas (cerca de 730 mil matrículas), com picos no fim do ano letivo.</p>
+<ul>
+<li><b>Backend avaliado:</b> serviços identity (DIDs), credential-schema, credentials (emissão, verificação e PDF) e oid4vc-service (OID4VCI, OID4VP, SD-JWT), com Vault e PostgreSQL em Docker.</li>
+<li><b>Duas POCs v0 usadas como clientes:</b> gestão escolar do ensino básico e uma universidade. São servidores Node.js simples; a de gestão escolar guarda tudo num arquivo JSON e emite por uma fila com um só trabalhador.</li>
+<li><b>Ferramenta:</b> k6 em modelo aberto de chegada (as requisições chegam na taxa definida mesmo com o sistema lento), com a carteira digital simulada executando o protocolo completo, inclusive as assinaturas.</li>
+<li><b>Perfis:</b> <i>carga</i> (hora mais intensa de um dia comum), <i>pico</i> (~3x), <i>estresse</i> (rampa até ~10x, para achar o limite), combinado e longa duração (30 min).</li>
+<li><b>Critérios de aprovação:</b> erro HTTP &lt; 1%; p95 &lt; 2 s em carga e &lt; 5 s em pico; validação &lt; 1 s; PDF &lt; 5 s.</li>
+<li><b>Ambiente:</b> uma única máquina rodando tudo junto (k6, POCs e backend), sem ajuste de desempenho; configuração abaixo. Bases de 5 mil e 20 mil alunos (ensino básico) e 2 mil (universidade).</li>
+</ul>
+<table>
+<tr><th colspan="2">Máquina de teste</th><th colspan="2">Software</th></tr>
+<tr><td>Modelo</td><td>Notebook Dell Vostro 15 3510</td><td>Sistema operacional</td><td>Windows 11 Pro (build 26200)</td></tr>
+<tr><td>Processador</td><td>Intel Core i7-1165G7 (11ª geração), 2,8 GHz, 4 núcleos / 8 threads</td><td>Contêineres</td><td>Docker Desktop 29.9.3 sobre WSL 2 (3.0.5); VM com 8 CPUs e 7,6 GB</td></tr>
+<tr><td>Memória</td><td>16 GB de RAM (15,7 GB utilizáveis)</td><td>Gerador de carga</td><td>k6 v2.4.0</td></tr>
+<tr><td>Armazenamento</td><td>SSD NVMe Micron 2450, 512 GB</td><td>POCs</td><td>Node.js v22.23.5</td></tr>
+</table>
+
+<h2>2. Cenários e taxas</h2>
+<table>
+<tr><th>Cenário</th><th>Situação real</th><th class="n">Carga</th><th class="n">Pico</th><th class="n">Estresse</th></tr>
+<tr><td>G1 Resgate da credencial na carteira</td><td>Divulgação da credencial escolar para o estado</td><td class="n">4,3/s</td><td class="n">13/s</td><td class="n">até 45/s</td></tr>
+<tr><td>G2 Emissão em lote de certificados</td><td>Fim do ano letivo numa rede</td><td class="n">5.000</td><td class="n">20.000</td><td class="n">–</td></tr>
+<tr><td>G3 Verificação (OID4VP)</td><td>Passe estudantil no transporte</td><td class="n">5/s</td><td class="n">15/s</td><td class="n">até 50/s</td></tr>
+<tr><td>G4 Validação pública + PDF</td><td>Famílias baixando o certificado</td><td class="n">2 + 1/s</td><td class="n">5 + 3/s</td><td class="n">até 20 + 10/s</td></tr>
+<tr><td>G5 Operadores consultando durante o lote</td><td>~100 escolas acompanhando a emissão</td><td class="n">10/s</td><td class="n">30/s</td><td class="n">–</td></tr>
+<tr><td>U1 Catraca do restaurante universitário</td><td>Horário do almoço</td><td class="n">1,7/s</td><td class="n">3,5/s</td><td class="n">até 20/s</td></tr>
+<tr><td>U2 / U3 Resgate acadêmico / estágio</td><td>Início do semestre / fim do edital</td><td class="n">0,5 / 0,2/s</td><td class="n">2,5 / 1/s</td><td class="n">–</td></tr>
+<tr><td>U4 PDF do diploma + validação</td><td>Dia da colação de grau</td><td class="n">0,3 + 0,3/s</td><td class="n">2 + 1/s</td><td class="n">até 10 + 10/s</td></tr>
+<tr><td>M1 / M2 Combinado / longa duração</td><td>RU em pico + lote; G1+G3+U1 por 30 min</td><td class="n" colspan="3">pico combinado / 50% da carga</td></tr>
+</table>
+<div class="nota">Exemplo de derivação (G1): 730 mil alunos × 40% resgatam na 1ª semana × 35% no 1º dia × 15% na hora de pico ≈ 15.300/h ≈ 4,3/s. Todas as contas estão em <code>load-tests/DECISOES.md</code>.</div>
+
+<h2>3. Resultados</h2>
+<table>
+<tr><th>Cenário / perfil</th><th>Base</th><th class="n">p95</th><th class="n">Sucesso</th><th class="n">Erro HTTP</th><th>Resultado</th></tr>
+<tr><td>G1 resgate / carga</td><td>5 mil</td><td class="n">328 ms</td><td class="n">100%</td><td class="n">0%</td><td class="ok">aprovado</td></tr>
+<tr><td>G1 resgate / pico</td><td>20 mil</td><td class="n">3,6 s</td><td class="n">100%</td><td class="n">0%</td><td class="ok">aprovado</td></tr>
+<tr><td>G3 verificação / carga e pico</td><td>5 e 20 mil</td><td class="n">31 / 28 ms</td><td class="n">100%</td><td class="n">0%</td><td class="ok">aprovado</td></tr>
+<tr><td>G4 validação + PDF / carga e pico</td><td>5 mil</td><td class="n">≤ 156 / ≤ 508 ms</td><td class="n">100%</td><td class="n">0%</td><td class="ok">aprovado</td></tr>
+<tr><td>U1 a U4 (universidade) / carga e pico</td><td>2 mil</td><td class="n">30 ms a 483 ms</td><td class="n">100%</td><td class="n">0%</td><td class="ok">8 de 8 aprovados</td></tr>
+<tr><td>M1 RU em pico + lote de 5.000</td><td>5 mil</td><td class="n">78 ms (RU)</td><td class="n">100%</td><td class="n">0%</td><td class="ok">aprovado</td></tr>
+<tr><td>M2 longa duração (30 min)</td><td>5 mil</td><td class="n">303 / 175 / 42 ms</td><td class="n">100%</td><td class="n">0%</td><td class="ok">aprovado, sem deriva</td></tr>
+<tr><td>G3 verificação / estresse (até 50/s)</td><td>5 mil</td><td class="n">32 ms</td><td class="n">100%</td><td class="n">0%</td><td class="ok">sem ruptura</td></tr>
+<tr><td>U1 catraca / estresse (até 20/s)</td><td>2 mil</td><td class="n">214 ms</td><td class="n">100%</td><td class="n">0%</td><td class="ok">sem ruptura</td></tr>
+<tr><td>G4 PDF + validação / estresse</td><td>5 mil</td><td class="n">19,9 / 22,7 s</td><td class="n">97 / 95%</td><td class="n">1,6%</td><td class="lim">limite do backend</td></tr>
+<tr><td>U4 PDF + validação / estresse</td><td>2 mil</td><td class="n">41,8 / 29,5 s</td><td class="n">99 / 95%</td><td class="n">0,5%</td><td class="lim">limite do backend</td></tr>
+<tr><td>G1 resgate / estresse (até 45/s)</td><td>5 mil</td><td class="n">40,7 s</td><td class="n">50%</td><td class="n">8,8%</td><td class="lim">limite do backend</td></tr>
+<tr><td>G2 lote de 5.000 / carga</td><td>5 mil</td><td class="n">689 s no total</td><td class="n">100%</td><td class="n">0%</td><td class="ok">aprovado (435 cert/min)</td></tr>
+<tr><td>G2 lote de 20.000 / pico</td><td>20 mil</td><td class="n">não terminou em 1 h</td><td class="n">49% emitido</td><td class="n">0%</td><td class="bad">reprovado (POC)</td></tr>
+<tr><td>G5 operadores / carga</td><td>5 mil</td><td class="n">60 s (timeout)</td><td class="n">0,2%</td><td class="n">99,3%</td><td class="bad">reprovado (POC)</td></tr>
+<tr><td>G5 operadores / pico</td><td>20 mil</td><td class="n">conexão recusada</td><td class="n">0%</td><td class="n">99,99%</td><td class="bad">reprovado (POC)</td></tr>
+</table>
+<div class="nota">p95: tempo abaixo do qual ficam 95% das respostas. Total de 25 execuções válidas; o detalhamento está em <code>load-tests/RESULTADOS.md</code>.</div>
+
+<h2>4. Principais achados</h2>
+<ul>
+<li><b>O backend atende ao problema.</b> Em todas as taxas realistas: resgate (OID4VCI) com p95 ≤ 3,6 s, verificação (OID4VP) ≤ 180 ms, PDF ≤ 520 ms e catraca ≤ 80 ms, sempre com 100% de sucesso.</li>
+<li><b>A margem do backend é de cerca de 10 vezes a carga prevista.</b> O primeiro ponto a ceder é a geração de PDF (wkhtmltopdf, até 7 núcleos de CPU), seguida pelo resgate a 45/s. Verificação e catraca não quebraram nem no estresse.</li>
+<li><b>As reprovações são da POC v0, não do backend.</b> Com 20 mil alunos, a emissão caiu de 435 para 163 certificados/min, e as consultas dos operadores deixaram de responder durante o lote. Enquanto isso, o backend ficou abaixo de 70% de CPU e o processo da POC ficou travado em 100%. As causas são o arquivo JSON único regravado a cada emissão, o processo único e a fila com um só trabalhador.</li>
+<li><b>Na escala do estado</b>, a emissão anual levaria cerca de 28 h nesse modelo de um só trabalhador, ou mais de 74 h com a base grande. É preciso paralelizar.</li>
+<li><b>Estabilidade:</b> 30 minutos de uso contínuo, sem erros, sem aumento de latência (variação de 2% a 5%) e com memória estável.</li>
+<li><b>Convivência:</b> a POC da universidade e a emissão em lote da rede escolar compartilharam o backend sem uma comprometer a outra (o lote ficou 11% mais lento; a catraca continuou em 78 ms).</li>
+</ul>
+
+<h2>5. Próximos passos para a aplicação real</h2>
+<p>A POC v0 cumpriu o papel de validar o backend. A aplicação real deve começar como um projeto novo, com:</p>
+<ul>
+<li>banco de dados relacional (o PostgreSQL já existente) no lugar do arquivo JSON, com consultas paginadas;</li>
+<li>fila de emissão separada do servidor web, com vários trabalhadores;</li>
+<li>operações em massa (revogação, reemissão) assíncronas;</li>
+<li>PDF gerado no momento da emissão e servido pronto, com o serviço de credenciais escalável;</li>
+<li>repetição destes testes num ambiente com o gerador de carga em máquina separada.</li>
+</ul>
+<p class="nota"><b>Limitações:</b> tudo rodou numa só máquina, então os números absolutos são conservadores. Algumas taxas da universidade usam estimativas. O teste de longa duração foi de 30 min, não de horas.</p>
+
+</body>
+</html>

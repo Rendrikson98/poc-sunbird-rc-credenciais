@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Avaliação de desempenho do Sunbird RC para credenciais educacionais</title>
+<style>
+  @page { size: A4; margin: 22mm 20mm 20mm 20mm;
+    @bottom-center { content: counter(page); font: 9pt Georgia, serif; color: #555; } }
+  @page :first { @bottom-center { content: none; } }
+  :root { --tx:#1d1d1f; --mut:#5a5a62; --ln:#d4d4da; --a:#1f4e79; --b:#c55a11; --ok:#2e7d32; --bad:#b3261e; --bg2:#f4f6f9; }
+  html { background:#fff; }
+  body { font: 10.5pt/1.5 Georgia, "Times New Roman", serif; color: var(--tx); margin: 0; text-align: justify; hyphens: auto; }
+  h1 { font-size: 19pt; line-height: 1.25; margin: 0 0 6pt; text-align: left; color: var(--a); }
+  h2 { font-size: 13pt; margin: 18pt 0 6pt; color: var(--a); break-after: avoid; text-align:left; }
+  h3 { font-size: 11pt; margin: 12pt 0 4pt; break-after: avoid; text-align:left; }
+  p { margin: 0 0 7pt; orphans: 3; widows: 3; }
+  .capa { height: 247mm; display:flex; flex-direction:column; justify-content:center; break-after: page; }
+  .capa .sub { font-size: 12pt; color: var(--mut); margin-bottom: 26pt; text-align:left; }
+  .capa .meta { font: 10pt/1.6 Arial, sans-serif; color: var(--mut); border-top: 1px solid var(--ln); padding-top: 10pt; text-align:left; }
+  .resumo { background: var(--bg2); border-left: 3px solid var(--a); padding: 10pt 12pt; margin: 0 0 10pt; }
+  .resumo p:last-child { margin: 0; }
+  .kw { font-size: 9.5pt; color: var(--mut); }
+  table { border-collapse: collapse; width: 100%; font: 8.6pt/1.35 Arial, sans-serif; margin: 4pt 0 4pt; break-inside: avoid; }
+  th, td { border-bottom: 1px solid var(--ln); padding: 3pt 5pt; text-align: left; vertical-align: top; }
+  th { background: var(--bg2); font-weight: bold; border-bottom: 1.5px solid #999; }
+  td.n, th.n { text-align: right; white-space: nowrap; }
+  .ok { color: var(--ok); font-weight: bold; } .bad { color: var(--bad); font-weight: bold; } .na { color: var(--mut); }
+  .cap { font: 8.8pt/1.4 Arial, sans-serif; color: var(--mut); margin: 3pt 0 12pt; text-align: left; }
+  .cap b { color: var(--tx); }
+  figure { margin: 8pt 0 4pt; break-inside: avoid; }
+  figure svg { display:block; width:100%; height:auto; }
+  .box { border: 1px solid var(--ln); border-radius: 3pt; padding: 8pt 10pt; margin: 8pt 0 10pt; break-inside: avoid; font-size: 10pt; }
+  .box h3 { margin-top: 0; }
+  ul, ol { margin: 0 0 7pt; padding-left: 16pt; } li { margin-bottom: 2pt; }
+  code { font: 8.8pt Consolas, monospace; background: var(--bg2); padding: 0 2pt; }
+  .ref { color: var(--b); font-size: 8.5pt; }
+  .pb { break-before: page; }
+  .refs li { font-size: 9.5pt; text-align:left; }
+</style>
+</head>
+<body>
+
+<section class="capa">
+  <h1>Avaliação de desempenho do Sunbird RC como backend de credenciais verificáveis educacionais</h1>
+  <div class="sub">Relatório técnico dos testes de carga sobre duas provas de conceito (POC v0): emissão, resgate, verificação e validação de credenciais no ensino básico e na universidade</div>
+  <div class="meta">
+    Relatório técnico para discussão com o orientador e base para artigo<br>
+    Rodada de testes: 25 e 26 de novembro de 2026<br>
+    Ferramenta: k6 v2.4.0 · Backend: Sunbird RC v2 (identity, credential-schema, credentials, oid4vc-service)<br>
+    Material de apoio: <code>load-tests/DECISOES.md</code>, <code>load-tests/RESULTADOS.md</code>, <code>load-tests/resultados/</code>
+  </div>
+</section>
+
+<div class="resumo">
+<p><b>Resumo.</b> A digitalização de documentos escolares exige uma infraestrutura que emita, entregue e verifique credenciais na escala de uma rede estadual de ensino, com picos concentrados no fim do ano letivo. Este relatório avalia se o Sunbird RC, plataforma aberta de registros e credenciais verificáveis, atende a essa demanda. Foram construídas duas provas de conceito (POC v0) sobre o mesmo backend: um sistema de gestão do ensino básico e um cenário universitário. Sobre elas foram executados 25 ensaios de carga com o k6, em cinco perfis (carga, pico, estresse, combinado e longa duração), com taxas derivadas de números reais da rede pública de Alagoas (cerca de 730 mil matrículas). Nas taxas realistas, o backend atendeu a todos os critérios: resgate via OID4VCI com p95 entre 0,3 s e 3,6 s, verificação via OID4VP com p95 inferior a 180 ms, geração de PDF com p95 inferior a 520 ms e 100% de sucesso. Os limites do backend surgiram apenas em cerca de dez vezes a carga prevista, primeiro na geração de PDF. As reprovações concentraram-se na camada de aplicação da POC de gestão escolar, cuja vazão caiu de 435 para 163 certificados por minuto quando a base passou de 5 mil para 20 mil alunos. Os resultados indicam que o backend é adequado ao problema e que a POC cumpriu o papel de teste inicial. O desenvolvimento da aplicação real deve começar por uma arquitetura de persistência e de filas compatível com a escala estadual.</p>
+</div>
+<p class="kw"><b>Palavras-chave:</b> credenciais verificáveis; Sunbird RC; OID4VCI; OID4VP; SD-JWT; teste de carga; k6; educação.</p>
+
+<h2>1. Introdução</h2>
+<p>Documentos escolares como declarações de matrícula, históricos, certificados de conclusão e diplomas ainda circulam majoritariamente em papel ou em PDFs sem garantia de autenticidade verificável por terceiros. O modelo de credenciais verificáveis do W3C, combinado aos protocolos OpenID for Verifiable Credential Issuance (OID4VCI) e OpenID for Verifiable Presentations (OID4VP), permite que a instituição emissora assine o documento, que o estudante o guarde numa carteira digital e que qualquer verificador confira a assinatura sem consultar o emissor a cada uso.</p>
+<p>Para uma rede pública estadual, a viabilidade dessa abordagem depende de desempenho. Em Alagoas, a rede pública de ensino básico tem cerca de 730 mil matrículas, e a emissão de certificados se concentra no encerramento do ano letivo. A mesma infraestrutura precisa ainda atender usos diários, como a validação do passe estudantil no transporte ou a entrada no restaurante universitário.</p>
+<p>O Sunbird RC é uma plataforma aberta para registros eletrônicos e emissão de credenciais verificáveis. Ela oferece serviços de identidade descentralizada (DID), esquemas de credenciais, emissão e verificação e, na versão avaliada, um serviço OID4VC. A questão investigada aqui é se esse backend sustenta as cargas esperadas no contexto educacional brasileiro.</p>
+<p>Para responder a essa questão, foram desenvolvidas duas provas de conceito, tratadas neste relatório como <b>POC v0</b>: implementações iniciais e deliberadamente simples, cujo objetivo era exercitar o backend em fluxos realistas, e não servir de base para a aplicação final. A primeira simula a gestão escolar do ensino básico (hub de dados, emissão em lote, carteira e verificador). A segunda simula uma universidade (secretaria, carteira, restaurante, estágio e diploma).</p>
+<p>As contribuições deste relatório são: (i) um conjunto de 11 cenários de carga com taxas justificadas por números de referência; (ii) a medição do backend em cinco perfis de carga; (iii) a separação entre os limites do backend e os limites da POC; e (iv) uma lista de requisitos de arquitetura para o desenvolvimento da aplicação real. A Seção 2 descreve a arquitetura avaliada, a Seção 3 a metodologia, a Seção 4 os resultados, a Seção 5 a discussão, a Seção 6 as ameaças à validade e a Seção 7 as conclusões.</p>
+
+<h2>2. Arquitetura avaliada</h2>
+<p>A Figura 1 resume os componentes. O backend Sunbird RC roda em contêineres Docker: serviço de identidade (DIDs e chaves guardadas no Vault), serviço de esquemas, serviço de credenciais (emissão, verificação, renderização em HTML/PDF) e o <code>oid4vc-service</code>, que implementa a emissão por código pré-autorizado (OID4VCI), a apresentação com consulta DCQL (OID4VP) e os formatos SD-JWT VC (com divulgação seletiva e Key Binding JWT) e <code>ldp_vc</code>. Todos os serviços usam um único PostgreSQL.</p>
+<p>As duas POCs são servidores Node.js sem dependências externas. A POC de gestão escolar mantém os dados num único arquivo JSON (<code>db.json</code>) e processa as emissões numa fila com um só trabalhador, dentro do mesmo processo que atende as requisições HTTP. Essa simplificação foi intencional na POC v0 e é retomada na Seção 5.</p>
+
+<figure>
+<svg viewBox="0 0 680 250" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="11">
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#5a5a62"/></marker></defs>
+  <rect x="10" y="20" width="130" height="210" rx="6" fill="#f4f6f9" stroke="#c9ccd4"/>
+  <text x="75" y="40" text-anchor="middle" font-weight="bold">Gerador de carga</text>
+  <text x="75" y="58" text-anchor="middle" fill="#5a5a62">k6 (taxa de chegada)</text>
+  <rect x="25" y="75" width="100" height="36" rx="4" fill="#fff" stroke="#c9ccd4"/><text x="75" y="97" text-anchor="middle">Carteira simulada</text>
+  <rect x="25" y="120" width="100" height="36" rx="4" fill="#fff" stroke="#c9ccd4"/><text x="75" y="142" text-anchor="middle">Verificadores</text>
+  <rect x="25" y="165" width="100" height="36" rx="4" fill="#fff" stroke="#c9ccd4"/><text x="75" y="187" text-anchor="middle">Operadores</text>
+
+  <rect x="190" y="20" width="170" height="95" rx="6" fill="#fdf1e8" stroke="#c55a11"/>
+  <text x="275" y="40" text-anchor="middle" font-weight="bold">POC Gestão escolar (v0)</text>
+  <text x="275" y="58" text-anchor="middle" fill="#5a5a62">Node.js · porta 5070</text>
+  <text x="275" y="78" text-anchor="middle" font-size="10">1 processo · fila com 1 trabalhador</text>
+  <text x="275" y="94" text-anchor="middle" font-size="10">dados em db.json (arquivo único)</text>
+  <rect x="190" y="135" width="170" height="95" rx="6" fill="#fdf1e8" stroke="#c55a11"/>
+  <text x="275" y="155" text-anchor="middle" font-weight="bold">POC Universidade DPI (v0)</text>
+  <text x="275" y="173" text-anchor="middle" fill="#5a5a62">Node.js · porta 5050</text>
+  <text x="275" y="193" text-anchor="middle" font-size="10">proxy das APIs + interfaces</text>
+
+  <rect x="410" y="20" width="260" height="210" rx="6" fill="#eaf1f8" stroke="#1f4e79"/>
+  <text x="540" y="40" text-anchor="middle" font-weight="bold">Backend Sunbird RC v2 (Docker)</text>
+  <rect x="425" y="55" width="110" height="36" rx="4" fill="#fff" stroke="#1f4e79"/><text x="480" y="77" text-anchor="middle">identity (DID)</text>
+  <rect x="545" y="55" width="110" height="36" rx="4" fill="#fff" stroke="#1f4e79"/><text x="600" y="77" text-anchor="middle">credential-schema</text>
+  <rect x="425" y="100" width="110" height="36" rx="4" fill="#fff" stroke="#1f4e79"/><text x="480" y="116" text-anchor="middle">credentials</text><text x="480" y="129" text-anchor="middle" font-size="9" fill="#5a5a62">emissão · PDF</text>
+  <rect x="545" y="100" width="110" height="36" rx="4" fill="#fff" stroke="#1f4e79"/><text x="600" y="116" text-anchor="middle">oid4vc-service</text><text x="600" y="129" text-anchor="middle" font-size="9" fill="#5a5a62">OID4VCI · OID4VP</text>
+  <rect x="425" y="150" width="110" height="36" rx="4" fill="#fff" stroke="#1f4e79"/><text x="480" y="172" text-anchor="middle">Vault (chaves)</text>
+  <rect x="545" y="150" width="110" height="36" rx="4" fill="#fff" stroke="#1f4e79"/><text x="600" y="172" text-anchor="middle">PostgreSQL</text>
+  <text x="540" y="212" text-anchor="middle" font-size="10" fill="#5a5a62">objeto principal da avaliação</text>
+
+  <line x1="140" y1="93" x2="188" y2="70" stroke="#5a5a62" marker-end="url(#ar)"/>
+  <line x1="140" y1="138" x2="188" y2="175" stroke="#5a5a62" marker-end="url(#ar)"/>
+  <line x1="140" y1="183" x2="188" y2="85" stroke="#5a5a62" marker-end="url(#ar)"/>
+  <line x1="360" y1="67" x2="408" y2="100" stroke="#5a5a62" marker-end="url(#ar)"/>
+  <line x1="360" y1="182" x2="408" y2="140" stroke="#5a5a62" marker-end="url(#ar)"/>
+</svg>
+</figure>
+<div class="cap"><b>Figura 1.</b> Componentes do ambiente de teste. O k6 faz o papel dos clientes reais (carteira, verificadores e operadores) e passa pelas POCs, que repassam as chamadas ao backend Sunbird RC.</div>
+
+<h2>3. Metodologia</h2>
+<h3>3.1 Cenários e taxas</h3>
+<p>Foram definidos 11 cenários a partir de situações reais de uso (Tabela 1). As taxas foram derivadas de números de referência, e as contas estão registradas em <code>DECISOES.md</code> (decisão D05) para revisão. No resgate do ensino básico (G1), por exemplo, supõe-se que 40% dos 730 mil alunos resgatem a credencial na primeira semana, que o primeiro dia concentre 35% da semana e que a hora de pico concentre 15% do dia: 730.000 × 0,40 × 0,35 × 0,15 ≈ 15.300 resgates por hora, ou 4,3 por segundo. Os números da universidade usam como referência a Universidade Federal de Alagoas, com cerca de 26 mil estudantes. As quantidades sem fonte oficial, como refeições diárias no restaurante e formandos por ano, foram estimadas e estão sinalizadas no registro de decisões.</p>
+
+<table>
+<tr><th>ID</th><th>Cenário</th><th>Situação real</th><th class="n">Carga</th><th class="n">Pico</th><th class="n">Estresse</th></tr>
+<tr><td>G1</td><td>Resgate da credencial na carteira (OID4VCI)</td><td>Divulgação da credencial escolar para a rede estadual</td><td class="n">4,3/s</td><td class="n">13/s</td><td class="n">até 45/s</td></tr>
+<tr><td>G2</td><td>Emissão em lote de certificados</td><td>Fim do ano letivo numa rede municipal ou regional</td><td class="n">5.000</td><td class="n">20.000</td><td class="n">n/a</td></tr>
+<tr><td>G3</td><td>Verificação (OID4VP, SD-JWT)</td><td>Passe estudantil no transporte, pico da manhã</td><td class="n">5/s</td><td class="n">15/s</td><td class="n">até 50/s</td></tr>
+<tr><td>G4</td><td>Validação pública + PDF</td><td>Famílias e escolas baixam o certificado</td><td class="n">2 + 1/s</td><td class="n">5 + 3/s</td><td class="n">até 20 + 10/s</td></tr>
+<tr><td>G5</td><td>Operadores consultando durante um lote</td><td>~100 escolas acompanhando a emissão</td><td class="n">10/s</td><td class="n">30/s</td><td class="n">n/a</td></tr>
+<tr><td>U1</td><td>Catraca do restaurante universitário</td><td>Almoço, 8 a 16 totens</td><td class="n">1,7/s</td><td class="n">3,5/s</td><td class="n">até 20/s</td></tr>
+<tr><td>U2</td><td>Resgate da credencial acadêmica</td><td>Início do semestre</td><td class="n">0,5/s</td><td class="n">2,5/s</td><td class="n">n/a</td></tr>
+<tr><td>U3</td><td>Candidatura a estágio (histórico completo)</td><td>Fim do prazo do edital</td><td class="n">0,2/s</td><td class="n">1/s</td><td class="n">n/a</td></tr>
+<tr><td>U4</td><td>PDF do diploma + validação</td><td>Dia da colação de grau</td><td class="n">0,3 + 0,3/s</td><td class="n">2 + 1/s</td><td class="n">até 10 + 10/s</td></tr>
+<tr><td>M1</td><td>U1 pico + lote G2 de 5.000</td><td>Almoço no mesmo dia da emissão em lote</td><td class="n" colspan="3">pico combinado</td></tr>
+<tr><td>M2</td><td>G1 + G3 + U1 por 30 min</td><td>Uso prolongado (estabilidade)</td><td class="n" colspan="3">50% da carga</td></tr>
+</table>
+<div class="cap"><b>Tabela 1.</b> Cenários e taxas de chegada por perfil. "Carga" representa a hora mais intensa de um dia comum; "pico", cerca de três vezes esse valor; "estresse", uma rampa até cerca de dez vezes a carga, para localizar o ponto de ruptura.</div>
+
+<h3>3.2 Modelo de carga e critérios</h3>
+<p>Os ensaios usaram o modelo aberto de chegada (<code>ramping-arrival-rate</code> do k6): as requisições chegam na taxa definida mesmo que o sistema fique lento, como ocorre com usuários reais. Num modelo fechado, com número fixo de usuários, um sistema lento receberia menos requisições, e o teste esconderia a degradação. A carteira digital foi simulada dentro do k6, com chaves ECDSA P-256 geradas por Web Crypto, de modo que cada resgate e cada apresentação executam o protocolo completo, inclusive a assinatura do Key Binding JWT.</p>
+<p>Os perfis "carga" e "pico" duram 5 minutos após 1 minuto de subida; o "estresse" sobe em cinco degraus ao longo de 10 minutos; o ensaio de longa duração (M2) dura 30 minutos. Os critérios de aprovação foram definidos antes da execução: erro HTTP abaixo de 1%; p95 do fluxo interativo abaixo de 2 s em carga e 5 s em pico; catraca abaixo de 2 s; validação pública abaixo de 1 s; e PDF abaixo de 5 s. O perfil de estresse não tem critério de aprovação, pois sua função é registrar onde e como o sistema falha.</p>
+
+<h3>3.3 Ambiente e massa de dados</h3>
+<p>Todos os componentes rodaram numa única máquina, um notebook Dell Vostro 15 3510 com processador Intel Core i7-1165G7 (4 núcleos e 8 threads, 2,8 GHz), 16 GB de RAM e SSD NVMe de 512 GB, com Windows 11 Pro, Docker Desktop 29.9.3 sobre WSL 2 (VM de 8 CPUs e 7,6 GB), Node.js v22.23.5 e k6 v2.4.0. Na mesma máquina rodaram o k6, as duas POCs e os seis contêineres do backend, sem ajuste de desempenho. As bases foram geradas por scripts determinísticos: 5 mil e 20 mil alunos no ensino básico (matrículas, frequência, notas e conclusões) e 2 mil alunos na universidade. A utilização de CPU e memória de cada contêiner e de cada processo Node foi amostrada durante todos os ensaios.</p>
+
+<h2>4. Resultados</h2>
+<p>Os resultados são apresentados em três grupos: o backend nas taxas realistas (4.1), os limites sob estresse (4.2) e o comportamento da camada de aplicação da POC (4.3). A Seção 4.4 trata da carga combinada e da estabilidade. A tabela completa de execuções está no Apêndice A.</p>
+
+<h3>4.1 Backend nas taxas realistas</h3>
+<p>Nos perfis de carga e pico, todos os fluxos que exercitam o backend foram aprovados, com 100% de sucesso e 0% de erro HTTP (Figura 2). O fluxo mais custoso é o resgate do ensino básico (G1), que encadeia oferta, troca do código pré-autorizado, prova de posse da chave e emissão assinada. Com base de 5 mil alunos a 4,3 resgates/s, seu p95 foi de 328 ms; com base de 20 mil a 13 resgates/s, de 3,6 s, abaixo do limite de 5 s do perfil de pico. A verificação OID4VP (G3), o fluxo mais frequente no dia a dia, ficou entre 28 e 31 ms, e a catraca do restaurante (U1), entre 30 e 31 ms. A geração de PDF ficou abaixo de 520 ms nos dois cenários, G4 e U4.</p>
+
+<figure><svg id="fig2" viewBox="0 0 680 345" xmlns="http://www.w3.org/2000/svg"></svg></figure>
+<div class="cap"><b>Figura 2.</b> Latência p95 por fluxo nos perfis de carga e pico (escala logarítmica). As linhas tracejadas marcam os limites de aprovação de 2 s (carga) e 5 s (pico). Todos os fluxos ficaram abaixo dos limites. O G1 em pico foi medido com base de 20 mil alunos.</div>
+
+<h3>4.2 Limites sob estresse</h3>
+<p>No perfil de estresse, com taxa crescente até cerca de dez vezes a carga, o comportamento variou por tipo de operação (Figura 3). A verificação (G3, até 50/s) e a catraca (U1, até 20/s, mais 94 totens de fundo) mantiveram 100% de sucesso, com p95 de 32 ms e 214 ms, respectivamente. As operações que envolvem assinatura ou renderização degradaram:</p>
+<ul>
+<li><b>PDF.</b> No G4, o p95 chegou a 19,9 s, com 97,2% de sucesso; no U4, a 41,8 s, com 98,6% de sucesso. O contêiner <code>credentials</code>, que renderiza o PDF com wkhtmltopdf, atingiu 701% de CPU, o equivalente a sete núcleos. Foi o primeiro componente a saturar.</li>
+<li><b>Validação pública junto com PDF.</b> No G4 e no U4, o p95 ficou entre 22,7 s e 29,5 s, com 94,5% a 95,0% de sucesso. A degradação decorre da disputa pelo mesmo serviço com a geração de PDF.</li>
+<li><b>Resgate a 45/s.</b> O G1 caiu para 49,9% de sucesso, com 8,8% de erros HTTP e p95 de 40,7 s. A carga se distribuiu entre identity (147% de CPU), credentials (130%) e oid4vc-service (91%).</li>
+</ul>
+
+<figure><svg id="fig3" viewBox="0 0 680 250" xmlns="http://www.w3.org/2000/svg"></svg></figure>
+<div class="cap"><b>Figura 3.</b> Taxa de sucesso dos fluxos no perfil de estresse, com a latência p95 indicada à direita. A verificação e a catraca não apresentaram ponto de ruptura nas taxas testadas; o PDF e o resgate saturaram perto de dez vezes a carga prevista.</div>
+
+<h3>4.3 Camada de aplicação da POC de gestão escolar</h3>
+<p>As três reprovações da rodada ocorreram em cenários cujo gargalo está na POC de gestão escolar, e não no backend.</p>
+<p><b>Vazão da emissão em lote (G2).</b> Com base de 5 mil alunos, o lote de 5 mil certificados terminou em 689 s, a 435 certificados por minuto e sem falhas. Com base de 20 mil, o lote de 20 mil não terminou na janela de 60 minutos: foram emitidos 9.814 certificados, cerca de 163 por minuto, e 10.186 ficaram na fila. A vazão caiu a 37% enquanto o <code>db.json</code> crescia de cerca de 20 MB para 75 MB (Figura 4). Nesse período, nenhum contêiner do backend passou de 69% de CPU, ao passo que o processo Node da POC ficou próximo de 100% de um núcleo. O limitante, portanto, foi a POC.</p>
+
+<figure><svg id="fig4" viewBox="0 0 680 230" xmlns="http://www.w3.org/2000/svg"></svg></figure>
+<div class="cap"><b>Figura 4.</b> Vazão da emissão em lote (certificados/min) e projeção do tempo para emitir os certificados de 730 mil alunos com um único trabalhador. A queda com a base de 20 mil decorre da regravação integral do arquivo de dados a cada emissão.</div>
+
+<p><b>Consultas dos operadores durante o lote (G5).</b> Com base de 5 mil alunos e apenas 10 leituras/s, 99,3% das requisições falharam por tempo esgotado (60 s). As listas de alunos e de emissões tiveram p95 de 54 s e 52 s; a rota de configuração, que não percorre a base, respondeu em 154 ms. Com base de 20 mil e 30 leituras/s, 99,99% das requisições falharam, a maioria com conexão recusada: o processo Node ficou ocupado durante os 40 minutos e a fila de conexões do sistema operacional se esgotou. Nesse ensaio, o backend teve consumo baixo (o contêiner mais carregado, o PostgreSQL, não passou de 12% de CPU).</p>
+<p><b>Operações administrativas em massa.</b> A preparação do ensaio revelou outros dois efeitos da mesma arquitetura. O reinício da base de 20 mil alunos revoga as cerca de 30 mil credenciais em sequência, uma chamada por credencial, e levou cerca de 13 minutos, mais que o tempo limite de 300 s da requisição. A importação de 160 mil notas levou 221 s, contra poucos segundos com a base de 5 mil.</p>
+
+<div class="box">
+<h3>Diagnóstico da POC v0</h3>
+<p style="margin:0">Os três sintomas (vazão decrescente, consultas sem resposta e operações em massa lentas) têm a mesma origem: um único processo Node atende HTTP e processa a fila; os dados ficam num único arquivo JSON, mantido em memória e regravado por inteiro a cada mudança; e as rotas de listagem recalculam todo o histórico a cada chamada. São escolhas adequadas a um protótipo de demonstração e incompatíveis com a escala estadual. Nenhum desses sintomas foi observado no backend Sunbird RC.</p>
+</div>
+
+<h3>4.4 Carga combinada e estabilidade</h3>
+<p>No ensaio combinado (M1), o lote de 5 mil certificados rodou ao mesmo tempo que o pico do restaurante universitário. A vazão do lote caiu de 435 para 387 certificados por minuto, ou 11%, e a catraca manteve p95 de 78 ms, contra 30 ms isolada, muito abaixo do limite de 2 s. As duas aplicações compartilharam o backend sem que uma comprometesse a outra.</p>
+<p>No ensaio de longa duração (M2), 30 minutos de resgate, verificação e catraca simultâneos, com 64.610 requisições, não houve erros nem deriva de latência. O p95 do último terço ficou entre 1,02 e 1,05 vez o do primeiro (Figura 5). A memória do serviço de credenciais, do PostgreSQL e das POCs ficou estável; os serviços identity e oid4vc cresceram cerca de 25 MB cada no período.</p>
+
+<figure><svg id="fig5" viewBox="0 0 680 220" xmlns="http://www.w3.org/2000/svg"></svg></figure>
+<div class="cap"><b>Figura 5.</b> Latência p95 por terço do ensaio de longa duração (M2, 30 min). As curvas planas indicam ausência de degradação acumulada.</div>
+
+<h2>5. Discussão</h2>
+<h3>5.1 Adequação do backend ao problema</h3>
+<p>A pergunta central da avaliação era se o Sunbird RC sustenta as operações de credenciais educacionais na escala de uma rede estadual. Nas taxas derivadas do contexto real, a resposta foi positiva para todos os fluxos medidos: emissão assinada, resgate por OID4VCI com prova de posse, apresentação seletiva por OID4VP com SD-JWT, validação pública e geração de PDF. A margem até o ponto de ruptura foi de cerca de dez vezes a carga prevista para PDF e resgate, e não houve ruptura na verificação nem na catraca. Esses valores foram obtidos numa única máquina de uso pessoal, sem ajuste de desempenho e sem réplicas, o que sugere margem adicional num ambiente de produção.</p>
+<p>O componente que exigirá atenção primeiro é a renderização de PDF. Como o wkhtmltopdf é síncrono e intensivo em CPU, uma aplicação real deve gerar os PDFs de forma assíncrona e armazená-los após a emissão, em vez de renderizá-los a cada download. Também deve escalar horizontalmente o serviço de credenciais nos períodos de colação e de fim de ano.</p>
+
+<h3>5.2 O papel da POC v0 e o desenvolvimento da aplicação real</h3>
+<p>As POCs cumpriram o papel previsto: exercitar o backend em fluxos completos e realistas, desde a importação de dados escolares até a verificação na carteira, e evidenciar as integrações necessárias. Elas não foram projetadas como base para a aplicação final, e os ensaios confirmam isso de forma quantitativa: a camada de aplicação da gestão escolar deixa de funcionar antes que o backend chegue perto do limite.</p>
+<p>O desenvolvimento da aplicação real deve, portanto, ser iniciado como um projeto próprio, com os seguintes requisitos derivados dos resultados:</p>
+<ol>
+<li><b>Persistência em banco de dados relacional</b>, com índices e transações, em substituição ao arquivo JSON. O PostgreSQL já presente na infraestrutura pode atender a essa necessidade.</li>
+<li><b>Consultas paginadas e agregações mantidas incrementalmente</b>, sem recálculo do histórico completo a cada requisição.</li>
+<li><b>Fila de emissão desacoplada do servidor HTTP</b>, com vários trabalhadores e controle de concorrência ajustado à capacidade do backend, para que o lote de fim de ano, estimado em 28 h com um só trabalhador, possa ser paralelizado.</li>
+<li><b>Operações em massa assíncronas</b> (revogação, reemissão e reinício), com acompanhamento de progresso.</li>
+<li><b>PDF gerado na emissão e servido como arquivo estático</b>, com o serviço de credenciais escalado horizontalmente.</li>
+<li><b>Ensaios de carga como parte do ciclo de desenvolvimento</b>, reaproveitando os cenários e as taxas deste trabalho, executados em ambiente separado do gerador de carga.</li>
+</ol>
+
+<h2>6. Ameaças à validade</h2>
+<p><b>Validade de construto.</b> As taxas dependem de suposições sobre o comportamento dos usuários, como a fração que resgata na primeira semana e a concentração na hora de pico. Algumas quantidades da universidade foram estimadas por falta de dados oficiais. As contas estão registradas para que possam ser revistas com dados reais.</p>
+<p><b>Validade interna.</b> O gerador de carga, as POCs e o backend dividiram a mesma máquina. Assim, parte da CPU usada pelo k6 deixou de estar disponível para o sistema medido, o que torna os números absolutos conservadores. A rodada foi interrompida duas vezes por pressão de memória na máquina. Os ensaios afetados foram descartados e repetidos, e cada bloco passou a rodar isoladamente. Num dos ensaios (G2 pico), o critério automático passou sem amostras porque a única iteração foi interrompida. O resultado foi reclassificado manualmente como reprovado, a partir da contagem de emissões lida no servidor.</p>
+<p><b>Validade externa.</b> Os resultados valem para a configuração avaliada: uma instância de cada serviço, sem réplicas nem balanceamento, e com a revogação por lista de status desligada. O desempenho em produção depende da infraestrutura de implantação, e o ensaio de longa duração de 30 minutos não descarta crescimento lento de memória em períodos de horas.</p>
+
+<h2>7. Conclusão</h2>
+<p>Este relatório avaliou o Sunbird RC como backend de credenciais verificáveis para o ensino básico e superior, por meio de 25 ensaios de carga sobre duas provas de conceito, com taxas derivadas do contexto da rede pública de Alagoas. Nas taxas realistas, o backend atendeu a todos os critérios, com 100% de sucesso. O resgate por OID4VCI ficou abaixo de 3,6 s no pico, a verificação por OID4VP abaixo de 180 ms e a geração de PDF abaixo de 520 ms. Os limites surgiram perto de dez vezes a carga prevista, primeiro na renderização de PDF. As falhas observadas concentraram-se na camada de aplicação da POC v0 de gestão escolar, cuja vazão caiu de 435 para 163 certificados por minuto com o crescimento da base e cujas consultas deixaram de responder durante a emissão em lote.</p>
+<p>A conclusão é que o backend é adequado ao problema e que a aplicação real deve ser desenvolvida como um novo projeto, com banco de dados relacional, fila de emissão com vários trabalhadores, operações em massa assíncronas e PDF pré-gerado. Como trabalhos futuros, propõem-se: repetir os ensaios em ambiente com gerador de carga separado e com réplicas do serviço de credenciais; executar ensaios de longa duração de várias horas; avaliar o custo da revogação por lista de status em larga escala; e comparar o Sunbird RC com outras plataformas de credenciais verificáveis sob os mesmos cenários.</p>
+
+
+<h2 class="pb">Apêndice A. Execuções</h2>
+<table>
+<tr><th>Bloco</th><th>Cenário / perfil</th><th>Base</th><th class="n">Requisições</th><th class="n">p95 do fluxo</th><th class="n">Sucesso</th><th class="n">Erro HTTP</th><th>Veredito</th></tr>
+<tr><td>A</td><td>G1 resgate / carga</td><td>GE 5 mil</td><td class="n">9.933</td><td class="n">328 ms</td><td class="n">100%</td><td class="n">0,00%</td><td class="ok">aprovado</td></tr>
+<tr><td>A</td><td>G3 verificação / carga</td><td>GE 5 mil</td><td class="n">8.495</td><td class="n">31 ms</td><td class="n">100%</td><td class="n">0,00%</td><td class="ok">aprovado</td></tr>
+<tr><td>A</td><td>G2 lote 5.000 / carga</td><td>GE 5 mil</td><td class="n">660</td><td class="n">lote em 689 s</td><td class="n">100%</td><td class="n">0,00%</td><td class="ok">aprovado</td></tr>
+<tr><td>A</td><td>G4 validação + PDF / carga</td><td>GE 5 mil</td><td class="n">2.311</td><td class="n">156 / 479 ms</td><td class="n">100%</td><td class="n">0,00%</td><td class="ok">aprovado</td></tr>
+<tr><td>A</td><td>G4 validação + PDF / pico</td><td>GE 5 mil</td><td class="n">5.670</td><td class="n">149 / 508 ms</td><td class="n">100%</td><td class="n">0,00%</td><td class="ok">aprovado</td></tr>
+<tr><td>A</td><td>G4 validação + PDF / estresse</td><td>GE 5 mil</td><td class="n">18.345</td><td class="n">22,7 / 19,9 s</td><td class="n">95,0 / 97,2%</td><td class="n">1,55%</td><td class="na">limite</td></tr>
+<tr><td>A</td><td>G1 resgate / estresse</td><td>GE 5 mil</td><td class="n">61.265</td><td class="n">40,7 s</td><td class="n">49,9%</td><td class="n">8,77%</td><td class="na">limite</td></tr>
+<tr><td>A</td><td>G3 verificação / estresse</td><td>GE 5 mil</td><td class="n">75.245</td><td class="n">32 ms</td><td class="n">100%</td><td class="n">0,00%</td><td class="na">sem ruptura</td></tr>
+<tr><td>B</td><td>G5 operadores / carga</td><td>GE 5 mil</td><td class="n">4.976</td><td class="n">60 s (timeout)</td><td class="n">0,24%</td><td class="n">99,28%</td><td class="bad">reprovado (POC)</td></tr>
+<tr><td>C</td><td>U1 catraca / carga</td><td>DPI 2 mil</td><td class="n">4.836</td><td class="n">31 ms</td><td class="n">100%</td><td class="n">0,00%</td><td class="ok">aprovado</td></tr>
+<tr><td>C</td><td>U1 catraca / pico</td><td>DPI 2 mil</td><td class="n">9.162</td><td class="n">30 ms</td><td class="n">100%</td><td class="n">0,00%</td><td class="ok">aprovado</td></tr>
+<tr><td>C</td><td>U1 catraca / estresse</td><td>DPI 2 mil</td><td class="n">67.662</td><td class="n">214 ms</td><td class="n">100%</td><td class="n">0,00%</td><td class="na">sem ruptura</td></tr>
+<tr><td>C</td><td>U2 resgate / carga</td><td>DPI 2 mil</td><td class="n">1.148</td><td class="n">160 ms</td><td class="n">100%</td><td class="n">0,00%</td><td class="ok">aprovado</td></tr>
+<tr><td>C</td><td>U2 resgate / pico</td><td>DPI 2 mil</td><td class="n">5.509</td><td class="n">151 ms</td><td class="n">100%</td><td class="n">0,00%</td><td class="ok">aprovado</td></tr>
+<tr><td>C</td><td>U3 candidatura / carga</td><td>DPI 2 mil</td><td class="n">430</td><td class="n">36 ms</td><td class="n">100%</td><td class="n">0,00%</td><td class="ok">aprovado</td></tr>
+<tr><td>C</td><td>U3 candidatura / pico</td><td>DPI 2 mil</td><td class="n">1.675</td><td class="n">32 ms</td><td class="n">100%</td><td class="n">0,00%</td><td class="ok">aprovado</td></tr>
+<tr><td>C</td><td>U4 PDF + validação / carga</td><td>DPI 2 mil</td><td class="n">423</td><td class="n">467 / 152 ms</td><td class="n">100%</td><td class="n">0,00%</td><td class="ok">aprovado</td></tr>
+<tr><td>C</td><td>U4 PDF + validação / pico</td><td>DPI 2 mil</td><td class="n">1.601</td><td class="n">483 / 169 ms</td><td class="n">100%</td><td class="n">0,00%</td><td class="ok">aprovado</td></tr>
+<tr><td>C</td><td>U4 PDF + validação / estresse</td><td>DPI 2 mil</td><td class="n">7.100</td><td class="n">41,8 / 29,5 s</td><td class="n">98,6 / 94,5%</td><td class="n">0,48%</td><td class="na">limite</td></tr>
+<tr><td>D</td><td>G1 resgate / pico</td><td>GE 20 mil</td><td class="n">28.392</td><td class="n">3,6 s</td><td class="n">100%</td><td class="n">0,00%</td><td class="ok">aprovado</td></tr>
+<tr><td>D</td><td>G3 verificação / pico</td><td>GE 20 mil</td><td class="n">23.870</td><td class="n">28 ms</td><td class="n">100%</td><td class="n">0,00%</td><td class="ok">aprovado</td></tr>
+<tr><td>D</td><td>G2 lote 20.000 / pico</td><td>GE 20 mil</td><td class="n">2.081</td><td class="n">9.814 em 60 min</td><td class="n">49% emitido</td><td class="n">0,00%</td><td class="bad">reprovado (POC)</td></tr>
+<tr><td>D</td><td>G5 operadores / pico</td><td>GE 20 mil</td><td class="n">72.280</td><td class="n">conexão recusada</td><td class="n">0,00%</td><td class="n">99,99%</td><td class="bad">reprovado (POC)</td></tr>
+<tr><td>E</td><td>M1 U1 pico + lote 5.000</td><td>GE 5 mil + DPI</td><td class="n">18.363</td><td class="n">78 ms (U1)</td><td class="n">100%</td><td class="n">0,00%</td><td class="ok">aprovado</td></tr>
+<tr><td>E</td><td>M2 longa duração (30 min)</td><td>GE 5 mil + DPI</td><td class="n">64.610</td><td class="n">303 / 175 / 42 ms</td><td class="n">100%</td><td class="n">0,00%</td><td class="ok">aprovado</td></tr>
+</table>
+<div class="cap"><b>Tabela A1.</b> Execuções válidas da rodada, sem contar as de verificação de scripts (smoke). Nos fluxos duplos, o p95 e o sucesso aparecem na ordem do nome. No M2, o p95 é o de G1, G3 e U1. "Limite" indica degradação no perfil de estresse, que não tem critério de aprovação. Os números foram copiados dos resumos do k6 em <code>load-tests/resultados/</code>.</div>
+
+<script>
+const NS = 'http://www.w3.org/2000/svg';
+const C = { a:'#1f4e79', b:'#c55a11', ok:'#2e7d32', bad:'#b3261e', mut:'#5a5a62', ln:'#d4d4da', tx:'#1d1d1f' };
+function el(svg, tag, at, txt) { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); if (txt != null) e.textContent = txt; svg.appendChild(e); return e; }
+function t(svg, x, y, s, at={}) { return el(svg, 'text', Object.assign({ x, y, 'font-family':'Arial, sans-serif', 'font-size':11, fill:C.tx }, at), s); }
+const fmt = (ms) => ms >= 1000 ? (ms/1000).toLocaleString('pt-BR',{maximumFractionDigits:1}) + ' s' : Math.round(ms) + ' ms';
+
+// Figura 2: p95 carga x pico, escala log
+(function () {
+  const svg = document.getElementById('fig2');
+  const d = [
+    ['G1 resgate (OID4VCI)', 328, 3595], ['G3 verificação (OID4VP)', 31, 28], ['G4 validação pública', 156, 149],
+    ['G4 PDF do certificado', 479, 508], ['U1 catraca do RU', 31, 30], ['U2 resgate acadêmico', 160, 151],
+    ['U3 candidatura (histórico)', 36, 32], ['U4 PDF do diploma', 467, 483], ['U4 validação do diploma', 152, 169],
+  ];
+  const x0 = 175, x1 = 660, lo = Math.log10(10), hi = Math.log10(10000);
+  const X = (v) => x0 + (Math.log10(v) - lo) / (hi - lo) * (x1 - x0);
+  const top = 30, rowH = 30;
+  [10, 100, 1000, 10000].forEach(v => { el(svg,'line',{x1:X(v),x2:X(v),y1:top-6,y2:top+d.length*rowH,stroke:C.ln}); t(svg,X(v),top+d.length*rowH+14,fmt(v),{'text-anchor':'middle','font-size':10,fill:C.mut}); });
+  [[2000,'limite carga 2 s','end'],[5000,'limite pico 5 s','start']].forEach(([v,l,a]) => { el(svg,'line',{x1:X(v),x2:X(v),y1:top-10,y2:top+d.length*rowH,stroke:C.bad,'stroke-dasharray':'4 3'}); t(svg,X(v)+(a==='end'?-3:3),top-13,l,{'text-anchor':a,'font-size':9.5,fill:C.bad}); });
+  d.forEach(([nome, c, p], i) => {
+    const y = top + i*rowH;
+    t(svg, x0-8, y+17, nome, {'text-anchor':'end','font-size':10.5});
+    el(svg,'rect',{x:x0,y:y+4,width:X(c)-x0,height:10,fill:C.a,rx:1.5}); t(svg,X(c)+4,y+13,fmt(c),{'font-size':9.5,fill:C.mut,'paint-order':'stroke',stroke:'#fff','stroke-width':3});
+    el(svg,'rect',{x:x0,y:y+15,width:X(p)-x0,height:10,fill:C.b,rx:1.5}); t(svg,X(p)+4,y+24,fmt(p),{'font-size':9.5,fill:C.mut,'paint-order':'stroke',stroke:'#fff','stroke-width':3});
+  });
+  const ly = top + d.length*rowH + 30;
+  el(svg,'rect',{x:x0,y:ly-9,width:12,height:10,fill:C.a}); t(svg,x0+17,ly,'carga',{'font-size':10});
+  el(svg,'rect',{x:x0+70,y:ly-9,width:12,height:10,fill:C.b}); t(svg,x0+87,ly,'pico',{'font-size':10});
+})();
+
+// Figura 3: sucesso no estresse
+(function () {
+  const svg = document.getElementById('fig3');
+  const d = [
+    ['G3 verificação (até 50/s)', 100, 32], ['U1 catraca (até 20/s)', 100, 214], ['U4 PDF do diploma', 98.60, 41797],
+    ['G4 PDF do certificado', 97.17, 19915], ['G4 validação pública', 95.02, 22691], ['U4 validação do diploma', 94.52, 29498],
+    ['G1 resgate (até 45/s)', 49.93, 40704],
+  ];
+  const x0 = 175, x1 = 560, X = (v) => x0 + v/100*(x1-x0), top = 20, rowH = 28;
+  [0,25,50,75,100].forEach(v => { el(svg,'line',{x1:X(v),x2:X(v),y1:top-4,y2:top+d.length*rowH,stroke:C.ln}); t(svg,X(v),top+d.length*rowH+14,v+'%',{'text-anchor':'middle','font-size':10,fill:C.mut}); });
+  t(svg, 618, top-6, 'p95', {'text-anchor':'middle','font-size':10,fill:C.mut,'font-weight':'bold'});
+  d.forEach(([nome, s, p], i) => {
+    const y = top + i*rowH, cor = s >= 99.9 ? C.ok : s >= 90 ? C.b : C.bad;
+    t(svg, x0-8, y+17, nome, {'text-anchor':'end','font-size':10.5});
+    el(svg,'rect',{x:x0,y:y+6,width:X(s)-x0,height:15,fill:cor,rx:1.5});
+    t(svg, X(s)-4, y+17.5, s.toLocaleString('pt-BR',{maximumFractionDigits:1})+'%', {'text-anchor':'end','font-size':9.5,fill:'#fff','font-weight':'bold'});
+    t(svg, 618, y+17, fmt(p), {'text-anchor':'middle','font-size':10});
+  });
+})();
+
+// Figura 4: vazão e projeção
+(function () {
+  const svg = document.getElementById('fig4');
+  const d = [['Lote 5.000, base 5 mil', 435.2], ['Lote 5.000 + RU em pico (M1)', 387.0], ['Lote 20.000, base 20 mil', 163]];
+  const x0 = 200, x1 = 470, X = (v) => x0 + v/500*(x1-x0), top = 30, rowH = 50;
+  t(svg, x0, 16, 'certificados por minuto', {'font-size':10,fill:C.mut});
+  t(svg, 590, 16, 'projeção para 730 mil', {'text-anchor':'middle','font-size':10,fill:C.mut});
+  [0,100,200,300,400,500].forEach(v => { el(svg,'line',{x1:X(v),x2:X(v),y1:top-4,y2:top+d.length*rowH,stroke:C.ln}); t(svg,X(v),top+d.length*rowH+14,v,{'text-anchor':'middle','font-size':10,fill:C.mut}); });
+  d.forEach(([nome, v], i) => {
+    const y = top + i*rowH, cor = i === 2 ? C.bad : C.a, h = 730000 / v / 60;
+    t(svg, x0-8, y+24, nome, {'text-anchor':'end','font-size':10.5});
+    el(svg,'rect',{x:x0,y:y+12,width:X(v)-x0,height:18,fill:cor,rx:1.5});
+    t(svg, X(v)+5, y+25, Math.round(v), {'font-size':10.5,'font-weight':'bold'});
+    t(svg, 590, y+25, '≈ ' + h.toLocaleString('pt-BR',{maximumFractionDigits:0}) + ' h' + (i===2 ? ' ou mais' : ''), {'text-anchor':'middle','font-size':11,'font-weight':'bold',fill:cor});
+  });
+})();
+
+// Figura 5: deriva no soak
+(function () {
+  const svg = document.getElementById('fig5');
+  const s = [['G1 resgate', [291,311,304], C.a], ['G3 verificação', [173,175,177], C.b], ['U1 catraca', [41,44,43], C.ok]];
+  const x0 = 80, x1 = 470, y0 = 180, y1 = 20, Y = (v) => y0 - v/350*(y0-y1), X = (i) => x0 + i*(x1-x0)/2;
+  [0,100,200,300].forEach(v => { el(svg,'line',{x1:x0,x2:x1,y1:Y(v),y2:Y(v),stroke:C.ln}); t(svg,x0-8,Y(v)+4,v+' ms',{'text-anchor':'end','font-size':10,fill:C.mut}); });
+  ['1º terço (0–10 min)','2º terço (10–20 min)','3º terço (20–30 min)'].forEach((l,i) => t(svg,X(i),y0+18,l,{'text-anchor':'middle','font-size':10,fill:C.mut}));
+  s.forEach(([nome, v, cor], k) => {
+    el(svg,'polyline',{points:v.map((p,i)=>X(i)+','+Y(p)).join(' '),fill:'none',stroke:cor,'stroke-width':2.2});
+    v.forEach((p,i) => { el(svg,'circle',{cx:X(i),cy:Y(p),r:3.5,fill:cor}); t(svg,X(i),Y(p)-8,p,{'text-anchor':'middle','font-size':9.5,fill:cor}); });
+    t(svg, 500, 60 + k*26, nome + '  (' + (v[2]/v[0]).toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2}) + 'x)', {'font-size':10.5,fill:cor,'font-weight':'bold'});
+  });
+  t(svg, 500, 40, 'último / primeiro terço', {'font-size':10,fill:C.mut});
+})();
+</script>
+</body>
+</html>
