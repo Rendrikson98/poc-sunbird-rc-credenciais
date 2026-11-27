@@ -1,0 +1,22 @@
+g3 / perfil smoke
+duração do teste: 15.29 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_g3_validacao_ms                  18.67 / 20.00 / 20.00 / 20.00 / 20.00 / 20.00
+  http_req_duration                      57.49 / 8.97 / 155 / 235 / 304 / 4186
+
+Contadores e taxas
+  checks                                 0.00 %
+  data_received                          547048 (35778/s)
+  data_sent                              110127 (7203/s)
+  fluxo_g3_validacao_ok                  0.00 %
+  http_req_failed                        1.16 %
+  http_reqs                              259 (16.94/s)
+  iterations                             3.00 (0.20/s)
+
+Thresholds
+  OK     fluxo_g3_validacao_ms  p(95)<2000
+  FALHOU fluxo_g3_validacao_ok  rate>0.99
+  FALHOU http_req_failed  rate<0.01
+
+RESULTADO: REPROVADO (2 threshold(s))

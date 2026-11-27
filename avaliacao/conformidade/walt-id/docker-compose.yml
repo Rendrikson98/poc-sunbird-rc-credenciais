@@ -1,0 +1,17 @@
+# Wallets walt.id para teste de interoperabilidade (tags fixas v1.2.0).
+name: waltid-avaliacao
+services:
+  wallet-api2:
+    image: waltid/wallet-api2:1.2.0
+    ports: ["7006:7006"]
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    volumes:
+      - ./config-v2:/waltid-wallet-api2/config
+      - ./data/wallet-api2:/waltid-wallet-api2/data
+  wallet-api:  # v1 legado (deprecado)
+    image: waltid/wallet-api:1.2.0
+    ports: ["7001:7001"]
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    volumes:
+      - ./config-v1:/waltid-wallet-api/config
+      - ./data/wallet-api:/waltid-wallet-api/data

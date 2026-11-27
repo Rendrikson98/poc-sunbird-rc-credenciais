@@ -1,0 +1,2089 @@
+{
+ "config": "A",
+ "estado": 4,
+ "fonte": "cache local",
+ "containers": {
+  "credential": "exited",
+  "identity": "exited"
+ },
+ "porFormato": {
+  "ldp_vc": {
+   "total": 51,
+   "agregado": {
+    "assinatura": {
+     "contagem": {
+      "ok": 51
+     },
+     "motivos": {
+      "ok": "ok"
+     }
+    },
+    "revogacao": {
+     "contagem": {
+      "nao_verificavel": 51
+     },
+     "motivos": {
+      "nao_verificavel": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+     }
+    },
+    "sunbird": {
+     "contagem": {
+      "indisponivel": 51
+     },
+     "motivos": {
+      "indisponivel": "GET verify: ECONNREFUSED"
+     }
+    }
+   },
+   "destaque": {
+    "revogada": {
+     "id": "did:rcw:9aa060bc-7c4d-448a-bdab-f8bb0afd9c70",
+     "formato": "ldp_vc",
+     "revogada": true,
+     "adulterada": false,
+     "assinatura": {
+      "r": "ok",
+      "motivo": "ok"
+     },
+     "revogacaoExterna": "nao_verificavel",
+     "revogacao": {
+      "r": "nao_verificavel",
+      "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+     },
+     "sunbird": {
+      "r": "indisponivel",
+      "motivo": "GET verify: ECONNREFUSED"
+     }
+    },
+    "integra": {
+     "id": "did:rcw:6ec8c0a4-f9e6-4521-b767-19f9fe98d2a0",
+     "formato": "ldp_vc",
+     "revogada": false,
+     "adulterada": false,
+     "assinatura": {
+      "r": "ok",
+      "motivo": "ok"
+     },
+     "revogacaoExterna": "nao_verificavel",
+     "revogacao": {
+      "r": "nao_verificavel",
+      "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+     },
+     "sunbird": {
+      "r": "indisponivel",
+      "motivo": "GET verify: ECONNREFUSED"
+     }
+    }
+   }
+  },
+  "vc+sd-jwt": {
+   "total": 51,
+   "agregado": {
+    "assinatura": {
+     "contagem": {
+      "ok": 51
+     },
+     "motivos": {
+      "ok": "ok"
+     }
+    },
+    "revogacao": {
+     "contagem": {
+      "nao_verificavel": 51
+     },
+     "motivos": {
+      "nao_verificavel": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+     }
+    },
+    "sunbird": {
+     "contagem": {
+      "indisponivel": 51
+     },
+     "motivos": {
+      "indisponivel": "GET verify: ECONNREFUSED"
+     }
+    }
+   },
+   "destaque": {
+    "revogada": {
+     "id": "did:rcw:9cd1e928-1689-4bdb-9d1b-1791e7c467ee",
+     "formato": "vc+sd-jwt",
+     "revogada": true,
+     "adulterada": false,
+     "assinatura": {
+      "r": "ok",
+      "motivo": "ok"
+     },
+     "revogacaoExterna": "nao_verificavel",
+     "revogacao": {
+      "r": "nao_verificavel",
+      "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+     },
+     "sunbird": {
+      "r": "indisponivel",
+      "motivo": "GET verify: ECONNREFUSED"
+     }
+    },
+    "integra": {
+     "id": "did:rcw:f20a26ea-d623-43da-890e-6a2626bc21f9",
+     "formato": "vc+sd-jwt",
+     "revogada": false,
+     "adulterada": false,
+     "assinatura": {
+      "r": "ok",
+      "motivo": "ok"
+     },
+     "revogacaoExterna": "nao_verificavel",
+     "revogacao": {
+      "r": "nao_verificavel",
+      "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+     },
+     "sunbird": {
+      "r": "indisponivel",
+      "motivo": "GET verify: ECONNREFUSED"
+     }
+    }
+   }
+  }
+ },
+ "itens": [
+  {
+   "id": "did:rcw:6ec8c0a4-f9e6-4521-b767-19f9fe98d2a0",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:084f428f-5ef4-42f8-9960-8130e54636d5",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:24ddfa7d-cc48-40ae-a3ea-e3c388a25a13",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:9aa060bc-7c4d-448a-bdab-f8bb0afd9c70",
+   "formato": "ldp_vc",
+   "revogada": true,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:57eed47e-bfdb-4725-8a28-7e63e18d9e68",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:9ccf6bf5-38f3-44c8-9058-05a45005a394",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:bbda20fc-3fd8-4cea-84c1-e9ac0e8d0f56",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:359c619b-5ef6-437f-ac06-b9b95f076f75",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:ea4d5505-7bf1-458b-9f5a-40e330d88fd9",
+   "formato": "ldp_vc",
+   "revogada": true,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:e3e92a60-a136-4935-b8ac-be34a586d649",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:5840172c-2dbc-4130-8c7b-986da475e774",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:b98fe66d-66ea-4df3-acb4-707dae3e589d",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:1899313f-1100-4471-bf7e-a528b00f68ce",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:2f557033-d5c7-4635-aa6f-7931432b6905",
+   "formato": "ldp_vc",
+   "revogada": true,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:0bc095e2-1584-40c8-bcea-4862c241fa57",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:13190f55-07c9-41a2-9b4a-f6fb454c0eb8",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:d568e421-3d41-41af-a7a9-c497a7b23367",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:f13ffd23-9ce0-4639-95c4-bbcf176efcf0",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:a6d3b4c9-77eb-4710-8ff4-f416da4bd276",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:d859ed12-8d27-4591-839b-fcd77f599725",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:cdf8fed4-a1f8-48b9-8e72-f4871c4be9cf",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:f182d67a-658e-4999-bbdd-7472aa18d7ac",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:bf1fba56-6fdf-4b2f-aad5-74ba04c711fd",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:f19b0ee5-ad40-45b5-9631-240eda21a528",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:627d3785-aa7e-4300-91dc-336d3d6d3b27",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:8ecf1b39-e362-4781-a7b6-b176bc56260b",
+   "formato": "ldp_vc",
+   "revogada": true,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:5fdb30f3-7ba9-451d-8f56-5261760691a7",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:22b73d6e-c58e-400f-9997-6b62041a7e3b",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:91e7c6f9-69c5-4cac-a9be-69f230638790",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:ff89f518-cdd2-4c19-81b9-45de3bb828a1",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:ac47ffee-9369-482e-8bc1-fa7c5282f967",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:29139998-51a8-486c-addf-a7fe983ae69c",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:c7010434-ed4c-4d3a-9d66-b66e659cb48a",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:8c659f49-2eca-46e1-8734-0d7269380bc5",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:8aefc75b-9d59-4f70-be35-2b65d6c36c9a",
+   "formato": "ldp_vc",
+   "revogada": true,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:dc99f7de-3220-4e2c-a734-6816c9099d0c",
+   "formato": "ldp_vc",
+   "revogada": true,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:2224a9ec-2821-4697-962c-6502247cd85d",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:674be96b-1c43-4431-bf92-1479b83d41ba",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:ab4c1299-3b68-451c-9bf8-c0661e23b86c",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:283a1f62-3c52-4868-b62a-4a2603478718",
+   "formato": "ldp_vc",
+   "revogada": true,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:99b48bd9-232e-41db-a8e7-06d6e41086eb",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:f5589ae7-a85d-411e-9214-70789f8a8b0f",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:7889ce16-30c3-4d99-a715-1cc479ac5c69",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:35134dfb-0da7-4d43-8058-593728635a12",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:8f845801-732a-4bbd-8c9c-b99f34187486",
+   "formato": "ldp_vc",
+   "revogada": true,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:482ffce3-1d3c-4b91-992c-99d4b552e2f9",
+   "formato": "ldp_vc",
+   "revogada": true,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:e2811599-843f-45ea-8b2c-2267044f0184",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:6494a86a-2232-443b-bf5a-b917b1c7fb65",
+   "formato": "ldp_vc",
+   "revogada": true,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:16a7750d-347c-4f0e-8ca8-09b1777e4412",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:aba3c1af-7d40-4ef0-974e-f10249440b1d",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:f20a26ea-d623-43da-890e-6a2626bc21f9",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:1a47eb07-0e13-487a-ab3b-3aeda3bb1300",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:8cb575b8-73fa-4749-a2c5-1e86f080c732",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:29dbffb4-6758-43ce-817e-6509f796d903",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:9cd1e928-1689-4bdb-9d1b-1791e7c467ee",
+   "formato": "vc+sd-jwt",
+   "revogada": true,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:3e90d26c-cad6-4943-9ae5-1be5b5cb9ef1",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:7a666024-217a-4abe-9136-b5c6fb2d397d",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:120addce-f27a-42b1-b158-0d5d3bbc2e49",
+   "formato": "vc+sd-jwt",
+   "revogada": true,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:eebf7b73-acba-41ee-883e-1c7895d6d67b",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:3cdf8083-c8ad-4c0e-a961-679fe4f8c996",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:cea1b408-2f0a-42df-8f5e-ca8bba3e8f6d",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:94c51835-f5fa-4c6f-9a14-97b189da8455",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:729d655b-15e4-48bd-88c1-74f263d9e0e3",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:70aa899e-603c-4cf6-be2d-5262bcf0743d",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:0e57c62e-74a0-420f-b584-b8783584fe33",
+   "formato": "vc+sd-jwt",
+   "revogada": true,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:f50713ff-0ee6-4f5a-bc34-40befdf70161",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:f33165fb-b696-41de-94e9-ca074ddc326d",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:91e33613-de55-4e81-a27b-617beff0bf29",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:79f75dea-c819-4ca2-8043-3983f5e61cc1",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:9079d114-b909-4ea5-a576-4cf71ac40c47",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:b8b1ebe0-ce90-4474-a00a-920d09cef3cd",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:420a25c0-f6d7-45cf-8f2f-778342d79f65",
+   "formato": "vc+sd-jwt",
+   "revogada": true,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:5d2b737c-ade2-4f64-bac0-3b8cf423e9f2",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:d0fdd807-baa3-490d-8850-580bd1d39f82",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:8ae6a32f-fe39-4836-8397-a8f7591fb223",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:0af8a5d3-54b6-4bf6-91cb-fcb74291e3d8",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:aafb33ed-4179-4834-be53-03f10cb6197a",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:637646cf-fb9b-4ce1-bed3-0458c26edbdf",
+   "formato": "vc+sd-jwt",
+   "revogada": true,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:f9a63dd1-2cc0-4f2a-a0eb-c43a6083945b",
+   "formato": "vc+sd-jwt",
+   "revogada": true,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:098435dc-0a3a-471f-9038-695258a8ae6d",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:ff803a62-11b5-4c59-9bba-a052323e50c8",
+   "formato": "vc+sd-jwt",
+   "revogada": true,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:daed319c-8875-45d3-95e6-7d1991deac9e",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:661603f7-3429-4e7e-bb3e-fdf6367ef18a",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:73ef5aa5-17c4-418d-917d-3aad8dbbe22c",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:af995f61-0c14-4a50-a38e-ac1ecdbc23d1",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:a88f8e77-c384-45ae-8276-602448d87531",
+   "formato": "vc+sd-jwt",
+   "revogada": true,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:7943ad0b-33d1-4e4c-b687-ea9a91abc8d4",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:1fb0132b-6ea8-4eb2-afcc-ff907c01ec9d",
+   "formato": "vc+sd-jwt",
+   "revogada": true,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:2abe5b8a-8dd2-44c8-b9da-c7b6072f2c20",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:94da0b35-1c69-40e2-ac95-f490487f8523",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:a6a16ca3-add2-4fe0-a87d-d7c86b489ff7",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:4b61e875-15ca-45cf-853f-4cf38e070828",
+   "formato": "vc+sd-jwt",
+   "revogada": true,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:2efa61be-5237-4f72-8b13-5c98dde19099",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:91159437-ef45-4c89-ab0c-9fec906537c5",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:0e8355f0-921d-4ca3-84be-5d3ba16a9b56",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:c2275b5f-d56a-4027-92ec-cd78ce21eb5e",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:b89cb298-0024-4d12-8b38-643d0d12c99d",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:82e6ea9a-d992-45af-aa32-1738d11ae59f",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:0d8db731-a579-4955-90b9-e8ddfdff42c6",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:53df739f-92d6-423a-84f5-b6f0b5ce4aa8",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": false,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "ok"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:6ec8c0a4-f9e6-4521-b767-19f9fe98d2a0#adulterada",
+   "formato": "ldp_vc",
+   "revogada": false,
+   "adulterada": true,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "assinatura Ed25519 não confere"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  },
+  {
+   "id": "did:rcw:f20a26ea-d623-43da-890e-6a2626bc21f9#adulterada",
+   "formato": "vc+sd-jwt",
+   "revogada": false,
+   "adulterada": true,
+   "assinatura": {
+    "r": "ok",
+    "motivo": "divulgação #0 sem digest correspondente em _sd"
+   },
+   "revogacaoExterna": "nao_verificavel",
+   "revogacao": {
+    "r": "nao_verificavel",
+    "motivo": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+   },
+   "sunbird": {
+    "r": "indisponivel",
+    "motivo": "GET verify: ECONNREFUSED"
+   }
+  }
+ ]
+}

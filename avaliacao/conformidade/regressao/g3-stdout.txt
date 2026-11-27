@@ -1,0 +1,91 @@
+time="2026-11-27T10:57:29-03:00" level=warning msg="\"cli\" level configuration overrode scenarios configuration entirely"
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: cenarios/g3.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 1 max VUs, 10m30s max duration (incl. graceful stop):
+              * default: 3 iterations shared among 1 VUs (maxDuration: 10m0s, gracefulStop: 30s)
+
+
+Run       [ 100% ] setup()
+default   [   0% ]
+
+Run       [ 100% ] setup()
+default   [   0% ]
+
+Run       [ 100% ] setup()
+default   [   0% ]
+
+Run       [ 100% ] setup()
+default   [   0% ]
+
+Run       [ 100% ] setup()
+default   [   0% ]
+
+Run       [ 100% ] setup()
+default   [   0% ]
+
+Run       [ 100% ] setup()
+default   [   0% ]
+
+Run       [ 100% ] setup()
+default   [   0% ]
+
+Run       [ 100% ] setup()
+default   [   0% ]
+
+Run       [ 100% ] setup()
+default   [   0% ]
+
+Run       [ 100% ] setup()
+default   [   0% ]
+
+Run       [ 100% ] setup()
+default   [   0% ]
+
+Run       [ 100% ] setup()
+default   [   0% ]
+
+Run       [ 100% ] setup()
+default   [   0% ]
+
+Run       [ 100% ] setup()
+default   [   0% ]
+time="2026-11-27T10:57:44-03:00" level=error msg="g3: [oid4vp_resposta] POST http://localhost:5070/api/oid4vc/vp/response -> HTTP 403: {\"verified\":false,\"checks\":{\"holderSignature\":\"OK\",\"nonce\":\"OK\",\"audience\":\"OK\",\"credentialSignatures\":\"OK\",\"holderBinding\":\"OK\",\"revocation\":\"OK\"},\"error\":\"Error: DCQL not satisfied: no credential matched query cred\"}" source=console
+time="2026-11-27T10:57:44-03:00" level=error msg="g3: [oid4vp_resposta] POST http://localhost:5070/api/oid4vc/vp/response -> HTTP 403: {\"verified\":false,\"checks\":{\"holderSignature\":\"OK\",\"nonce\":\"OK\",\"audience\":\"OK\",\"credentialSignatures\":\"OK\",\"holderBinding\":\"OK\",\"revocation\":\"OK\"},\"error\":\"Error: DCQL not satisfied: no credential matched query cred\"}" source=console
+time="2026-11-27T10:57:44-03:00" level=error msg="g3: [oid4vp_resposta] POST http://localhost:5070/api/oid4vc/vp/response -> HTTP 403: {\"verified\":false,\"checks\":{\"holderSignature\":\"OK\",\"nonce\":\"OK\",\"audience\":\"OK\",\"credentialSignatures\":\"OK\",\"holderBinding\":\"OK\",\"revocation\":\"OK\"},\"error\":\"Error: DCQL not satisfied: no credential matched query cred\"}" source=console
+
+g3 / perfil smoke
+duração do teste: 15.29 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_g3_validacao_ms                  18.67 / 20.00 / 20.00 / 20.00 / 20.00 / 20.00
+  http_req_duration                      57.49 / 8.97 / 155 / 235 / 304 / 4186
+
+Contadores e taxas
+  checks                                 0.00 %
+  data_received                          547048 (35778/s)
+  data_sent                              110127 (7203/s)
+  fluxo_g3_validacao_ok                  0.00 %
+  http_req_failed                        1.16 %
+  http_reqs                              259 (16.94/s)
+  iterations                             3.00 (0.20/s)
+
+Thresholds
+  OK     fluxo_g3_validacao_ms  p(95)<2000
+  FALHOU fluxo_g3_validacao_ok  rate>0.99
+  FALHOU http_req_failed  rate<0.01
+
+RESULTADO: REPROVADO (2 threshold(s))
+
+running (00m15.3s), 0/1 VUs, 3 complete and 0 interrupted iterations
+default ✓ [ 100% ] 1 VUs  00m00.1s/10m0s  3/3 shared iters
+time="2026-11-27T10:57:44-03:00" level=error msg="thresholds on metrics 'fluxo_g3_validacao_ok, http_req_failed' have been crossed"

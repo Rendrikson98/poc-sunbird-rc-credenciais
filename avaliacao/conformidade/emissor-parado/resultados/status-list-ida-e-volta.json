@@ -1,0 +1,41 @@
+{
+ "credentialStatus": {
+  "id": "did:rcw:ae86464d-5945-4268-a804-b822f8db349d#1",
+  "type": "RevocationList2020Status",
+  "revocationListIndex": "1",
+  "revocationListCredential": "did:rcw:ae86464d-5945-4268-a804-b822f8db349d"
+ },
+ "lista_depois": {
+  "id": "did:rcw:ae86464d-5945-4268-a804-b822f8db349d",
+  "type": [
+   "VerifiableCredential",
+   "RevocationList2020Credential"
+  ],
+  "proof": {
+   "type": "Ed25519Signature2020",
+   "created": "2026-11-27T14:20:20Z",
+   "proofValue": "z4L7JjiB8ouLZ4tJUetNnWxgScXMhEwJeGonSNvHBaRFRdY76J2yXV15cDG2pcDe53SRtQZTf75Bzbp7n1cyLn7FJ",
+   "proofPurpose": "assertionMethod",
+   "verificationMethod": "did:issuer:17c7c39b-5855-4b26-9c35-44dbd559c59d#key-0"
+  },
+  "issuer": "did:issuer:17c7c39b-5855-4b26-9c35-44dbd559c59d",
+  "@context": [
+   "https://www.w3.org/2018/credentials/v1",
+   "https://w3id.org/vc-revocation-list-2020/v1",
+   "https://w3id.org/security/suites/ed25519-2020/v1"
+  ],
+  "issuanceDate": "2026-11-27T14:20:20.125Z",
+  "credentialSubject": {
+   "id": "did:rcw:ae86464d-5945-4268-a804-b822f8db349d",
+   "type": "RevocationList2020",
+   "encodedList": "H4sIAAAAAAAAA-3BIQEAAAACIP-vcpovTEADAAAAAAAAAAAAAADwN3I-vNnUMAAA"
+  }
+ },
+ "verificador": {
+  "id": "did:rcw:cc78fe7c-238a-4ab3-82bf-ce37f44cd17a",
+  "formato": "ldp_vc",
+  "assinatura": "valida",
+  "motivo": "ok",
+  "revogacao": "revogada"
+ }
+}

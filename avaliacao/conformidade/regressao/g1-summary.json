@@ -1,0 +1,159 @@
+{
+    "metrics": {
+        "data_sent": {
+            "count": 7284,
+            "rate": 1549.557009434109
+        },
+        "iterations": {
+            "count": 3,
+            "rate": 0.6382030516614946
+        },
+        "http_req_failed": {
+            "passes": 0,
+            "fails": 21,
+            "thresholds": {
+                "rate<0.01": false
+            },
+            "value": 0
+        },
+        "http_req_connecting": {
+            "min": 0,
+            "med": 0,
+            "max": 1.5654,
+            "p(90)": 0,
+            "p(95)": 0,
+            "p(99)": 1.252320000000001,
+            "avg": 0.07454285714285713
+        },
+        "fluxo_g1_resgate_ok": {
+            "passes": 3,
+            "fails": 0,
+            "thresholds": {
+                "rate>0.99": false
+            },
+            "value": 1
+        },
+        "http_req_sending": {
+            "med": 0,
+            "max": 0.5306,
+            "p(90)": 0,
+            "p(95)": 0,
+            "p(99)": 0.42448000000000036,
+            "avg": 0.025266666666666666,
+            "min": 0
+        },
+        "http_req_blocked": {
+            "avg": 0.7935476190476191,
+            "min": 0,
+            "med": 0,
+            "max": 16.6645,
+            "p(90)": 0,
+            "p(95)": 0,
+            "p(99)": 13.331600000000012
+        },
+        "http_req_receiving": {
+            "p(99)": 5.649580000000002,
+            "avg": 0.8663380952380952,
+            "min": 0,
+            "med": 0,
+            "max": 6.3663,
+            "p(90)": 1.9725,
+            "p(95)": 2.7827
+        },
+        "fluxo_g1_resgate_ms": {
+            "avg": 1565.6666666666667,
+            "min": 200,
+            "med": 246,
+            "max": 4251,
+            "p(90)": 3450,
+            "p(95)": 3850.4999999999995,
+            "p(99)": 4170.9,
+            "thresholds": {
+                "p(95)<2000": true
+            }
+        },
+        "http_req_tls_handshaking": {
+            "avg": 0,
+            "min": 0,
+            "med": 0,
+            "max": 0,
+            "p(90)": 0,
+            "p(95)": 0,
+            "p(99)": 0
+        },
+        "http_req_waiting": {
+            "p(99)": 3347.7004600000023,
+            "avg": 219.84326190476193,
+            "min": 0.5384,
+            "med": 6.5417,
+            "max": 4134.8087,
+            "p(90)": 161.6738,
+            "p(95)": 199.2675
+        },
+        "checks": {
+            "fails": 0,
+            "passes": 3,
+            "value": 1
+        },
+        "iteration_duration": {
+            "avg": 1566.2469333333331,
+            "min": 199.9769,
+            "med": 246.7017,
+            "max": 4252.0622,
+            "p(90)": 3450.9901000000004,
+            "p(95)": 3851.52615,
+            "p(99)": 4171.95499
+        },
+        "http_reqs": {
+            "count": 21,
+            "rate": 4.467421361630462
+        },
+        "data_received": {
+            "count": 34819,
+            "rate": 7407.197351933861
+        },
+        "http_req_duration": {
+            "avg": 220.73486666666673,
+            "min": 0.5384,
+            "med": 7.8702,
+            "max": 4134.8087,
+            "p(90)": 162.1276,
+            "p(95)": 205.6338,
+            "p(99)": 3348.9737200000027
+        },
+        "vus_max": {
+            "value": 1,
+            "min": 1,
+            "max": 1
+        },
+        "vus": {
+            "value": 1,
+            "min": 1,
+            "max": 1
+        },
+        "http_req_duration{expected_response:true}": {
+            "avg": 220.73486666666673,
+            "min": 0.5384,
+            "med": 7.8702,
+            "max": 4134.8087,
+            "p(90)": 162.1276,
+            "p(95)": 205.6338,
+            "p(99)": 3348.9737200000027
+        }
+    },
+    "root_group": {
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+            "resgate completo": {
+                "passes": 3,
+                "fails": 0,
+                "name": "resgate completo",
+                "path": "::resgate completo",
+                "id": "5cadb8e2e48bb3b0105c38c2dd2d6553"
+            }
+        },
+        "name": "",
+        "path": ""
+    }
+}

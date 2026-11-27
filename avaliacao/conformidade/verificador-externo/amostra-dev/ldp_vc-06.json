@@ -1,0 +1,67 @@
+{
+  "id": "did:rcw:cc390611-f7ef-4913-9427-c6b68f0136ad",
+  "type": [
+    "VerifiableCredential",
+    "CertificadoConclusao"
+  ],
+  "proof": {
+    "type": "Ed25519Signature2020",
+    "created": "2026-11-26T14:34:57Z",
+    "proofValue": "z5Z1U5cJWVUPMdjEfDrp9VkVswvycKEGvNjBYSs2usfQ3VAtKydibtqboR3F7fKt61m28aJMZnm4zbD7zbEmcVkCh",
+    "proofPurpose": "assertionMethod",
+    "verificationMethod": "did:issuer:17c7c39b-5855-4b26-9c35-44dbd559c59d#key-0"
+  },
+  "issuer": "did:issuer:17c7c39b-5855-4b26-9c35-44dbd559c59d",
+  "@context": [
+    "https://www.w3.org/2018/credentials/v1",
+    {
+      "@vocab": "https://gestao-escolar.example/vocab#"
+    },
+    "https://w3id.org/security/suites/ed25519-2020/v1"
+  ],
+  "issuanceDate": "2026-11-26T14:34:57.131Z",
+  "credentialSubject": {
+    "id": "urn:ge:matricula:2025-009995",
+    "cpf": "91000499561",
+    "etapa": "Ensino Fundamental",
+    "serie": "9º ano",
+    "turma": "9º ano A (manhã)",
+    "escola": "Escola Municipal Barão Geraldo",
+    "estado": "São Paulo",
+    "historico": [
+      {
+        "etapa": "Ensino Fundamental",
+        "serie": "9º ano",
+        "escola": "Escola Municipal Barão Geraldo",
+        "anoLetivo": 2025,
+        "disciplinas": [
+          {
+            "nota": 8.7,
+            "disciplina": "Língua Portuguesa"
+          },
+          {
+            "nota": 4.6,
+            "disciplina": "Matemática"
+          },
+          {
+            "nota": 6.2,
+            "disciplina": "Ciências"
+          },
+          {
+            "nota": 5.3,
+            "disciplina": "História"
+          }
+        ]
+      }
+    ],
+    "municipio": "Campinas",
+    "instituicao": "Sistema de Gestão Escolar",
+    "nomeCompleto": "Rafael Rodrigues Cardoso",
+    "dataConclusao": "2025-12-18",
+    "dataNascimento": "2011-12-23",
+    "numeroRegistro": "CC-2026-004995",
+    "numeroMatricula": "2025-009995",
+    "anoLetivoConcluido": 2025,
+    "historicoConsolidadoEm": "2026-11-26T14:34:57.131Z"
+  }
+}

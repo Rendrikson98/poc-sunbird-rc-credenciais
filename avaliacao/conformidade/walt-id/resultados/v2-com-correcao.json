@@ -1,0 +1,23 @@
+{
+  "quando": "2026-11-27T13:54:29.463Z",
+  "versao": "1.2.0",
+  "walletId": "9a8cf14e-b990-471c-99bd-8efd45001b1a",
+  "preparacao": [],
+  "offerUrl": "openid-credential-offer://?credential_offer_uri=http%3A%2F%2Fhost.docker.internal%3A3401%2Foid4vc%2Foffer%2F361c1e6c-2de5-4d9c-9bb9-cc7b101ba1b2",
+  "http_status": 200,
+  "resposta": {
+    "credentialIds": [
+      "b4a46bb1-a7de-4ce2-abb9-a1ec22d0f23f"
+    ],
+    "deferredTransactionIds": {}
+  },
+  "credenciais_apos": [
+    {
+      "id": "b4a46bb1-a7de-4ce2-abb9-a1ec22d0f23f",
+      "format": "dc+sd-jwt",
+      "issuer": "did:issuer:17c7c39b-5855-4b26-9c35-44dbd559c59d",
+      "addedAt": "2026-11-27T13:54:26.799Z"
+    }
+  ],
+  "logs_container_ultimas_80_linhas": "METHOD: GET\nCOMMON HEADERS\n-> Accept: application/json; application/json\n-> User-Agent: walt.id WebDataFetcher\nCONTENT HEADERS\n-> Content-Length: 0\n13:54:23.185433845  INFO [          D-worker-8] :     i.k.c.HttpClient : RESPONSE: 200 OK\nMETHOD: GET\nFROM: http://host.docker.internal:3401/.well-known/openid-configuration\nCOMMON HEADERS\n-> access-control-allow-origin: *\n-> connection: keep-alive\n-> content-length: 345\n-> content-type: application/json; charset=utf-8\n-> date: Fri, 27 Nov 2026 13:54:23 GMT\n-> keep-alive: timeout=72\n-> vary: Origin\n13:54:23.188574995  INFO [          D-worker-8] : i.w.o.w.t.TokenReque : Exchanging pre-authorized code for access token\n13:54:23.206854872  INFO [          D-worker-8] :     i.k.c.HttpClient : REQUEST: http://host.docker.internal:3401/oid4vc/token\nMETHOD: POST\nCOMMON HEADERS\n-> Accept: application/json; application/json\n-> User-Agent: walt.id WebDataFetcher\nCONTENT HEADERS\n-> Content-Length: 171\n-> Content-Type: application/x-www-form-urlencoded\n13:54:23.734347408  INFO [          D-worker-2] :     i.k.c.HttpClient : RESPONSE: 200 OK\nMETHOD: POST\nFROM: http://host.docker.internal:3401/oid4vc/token\nCOMMON HEADERS\n-> access-control-allow-origin: *\n-> connection: keep-alive\n-> content-length: 663\n-> content-type: application/json; charset=utf-8\n-> date: Fri, 27 Nov 2026 13:54:23 GMT\n-> keep-alive: timeout=72\n-> vary: Origin\n13:54:23.736399354  INFO [          D-worker-2] : i.w.o.w.t.TokenReque : Successfully obtained access token - Type: Bearer, Expires in: 300 seconds, Refresh token: none\n13:54:23.751042074  INFO [          D-worker-2] :     i.k.c.HttpClient : REQUEST: http://host.docker.internal:3401/oid4vc/nonce\nMETHOD: POST\nCOMMON HEADERS\n-> Accept: application/json\n-> Content-Type: application/json\n-> User-Agent: walt.id WebDataFetcher\nCONTENT HEADERS\n-> Content-Length: 0\n13:54:23.833684676  INFO [          D-worker-5] :     i.k.c.HttpClient : RESPONSE: 200 OK\nMETHOD: POST\nFROM: http://host.docker.internal:3401/oid4vc/nonce\nCOMMON HEADERS\n-> access-control-allow-origin: *\n-> connection: keep-alive\n-> content-length: 46\n-> content-type: application/json; charset=utf-8\n-> date: Fri, 27 Nov 2026 13:54:23 GMT\n-> keep-alive: timeout=72\n-> vary: Origin\n13:54:23.861082278  INFO [          D-worker-5] :     i.k.c.HttpClient : REQUEST: http://host.docker.internal:3401/oid4vc/credential\nMETHOD: POST\nCOMMON HEADERS\n-> Accept: application/json; application/json\n-> Authorization: Bearer eyJ0eXAiOiJhdCtqd3QiLCJhbGciOiJFUzI1NiIsImtpZCI6ImRpZDpyY3c6MmQ0YzcyMWItOGUwMi00ZGM1LTllNTAtNDI1OWJhMzUwMzliI2p3dC1rZXktMSJ9.eyJpc3MiOiJodHRwOi8vaG9zdC5kb2NrZXIuaW50ZXJuYWw6MzQwMSIsImF1ZCI6Imh0dHA6Ly9ob3N0LmRvY2tlci5pbnRlcm5hbDozNDAxIiwiaWF0IjoxNzk1Nzg3NjYzLCJleHAiOjE3OTU3ODc5NjMsInN1YiI6IjM2MWMxZTZjLTJkZTUtNGQ5Yy05YmI5LWNjN2IxMDFiYTFiMiIsImNyZWRlbnRpYWxfY29uZmlndXJhdGlvbl9pZCI6ImRpZDpzY2hlbWE6MzQ0YmJlZjQtNjNhMy00MTA3LTk0NjctZWI3NWVlMDE4YjA5In0.1rBSkH_Bt7wnox4jz9g7T_y7HiXWLjNDT1zjNmC23qZl2Z4-W5FVfiPGV_Euc1Z6isxelMuEMr9mGkcb6DNZdg\n-> User-Agent: walt.id WebDataFetcher\nCONTENT HEADERS\n-> Content-Length: 659\n-> Content-Type: application/json\n13:54:26.116703892  INFO [         D-worker-11] :     i.k.c.HttpClient : RESPONSE: 200 OK\nMETHOD: POST\nFROM: http://host.docker.internal:3401/oid4vc/credential\nCOMMON HEADERS\n-> access-control-allow-origin: *\n-> connection: keep-alive\n-> content-length: 7325\n-> content-type: application/json; charset=utf-8\n-> date: Fri, 27 Nov 2026 13:54:26 GMT\n-> keep-alive: timeout=72\n-> vary: Origin\n13:54:27.876542338  INFO [         D-worker-11] :    i.k.s.Application : 200 OK: POST - /wallet/9a8cf14e-b990-471c-99bd-8efd45001b1a/credentials/receive in 5327ms\n13:54:29.463160030  INFO [          D-worker-5] :    i.k.s.Application : 200 OK: GET - /wallet/9a8cf14e-b990-471c-99bd-8efd45001b1a/credentials in 70ms\n"
+}

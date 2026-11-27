@@ -1,0 +1,42 @@
+time="2026-11-27T11:35:25-03:00" level=warning msg="\"cli\" level configuration overrode scenarios configuration entirely"
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: cenarios/g1.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 1 max VUs, 10m30s max duration (incl. graceful stop):
+              * default: 3 iterations shared among 1 VUs (maxDuration: 10m0s, gracefulStop: 30s)
+
+
+g1 / perfil smoke
+duração do teste: 0.95 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_g1_resgate_ms                    316 / 269 / 441 / 463 / 480 / 484
+  http_req_duration                      43.13 / 6.74 / 163 / 238 / 317 / 337
+
+Contadores e taxas
+  checks                                 100.00 %
+  data_received                          34582 (36305/s)
+  data_sent                              7155 (7512/s)
+  fluxo_g1_resgate_ok                    100.00 %
+  http_req_failed                        0.00 %
+  http_reqs                              21.00 (22.05/s)
+  iterations                             3.00 (3.15/s)
+
+Thresholds
+  OK     fluxo_g1_resgate_ms  p(95)<2000
+  OK     fluxo_g1_resgate_ok  rate>0.99
+  OK     http_req_failed  rate<0.01
+
+RESULTADO: sem thresholds violados
+
+running (00m01.0s), 0/1 VUs, 3 complete and 0 interrupted iterations
+default ✓ [ 100% ] 1 VUs  00m01.0s/10m0s  3/3 shared iters

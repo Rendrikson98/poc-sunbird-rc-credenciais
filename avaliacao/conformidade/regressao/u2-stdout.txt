@@ -1,0 +1,47 @@
+time="2026-11-27T10:57:26-03:00" level=warning msg="\"cli\" level configuration overrode scenarios configuration entirely"
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: cenarios/u2.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 1 max VUs, 10m30s max duration (incl. graceful stop):
+              * default: 3 iterations shared among 1 VUs (maxDuration: 10m0s, gracefulStop: 30s)
+
+
+running (00m00.5s), 1/1 VUs, 0 complete and 0 interrupted iterations
+default   [   0% ] 1 VUs  00m00.5s/10m0s  0/3 shared iters
+
+running (00m01.5s), 1/1 VUs, 2 complete and 0 interrupted iterations
+default   [  67% ] 1 VUs  00m01.5s/10m0s  2/3 shared iters
+
+u2 / perfil smoke
+duração do teste: 1.59 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_u2_resgate_ms                    528 / 202 / 1004 / 1104 / 1184 / 1204
+  http_req_duration                      72.90 / 13.26 / 110 / 113 / 748 / 906
+
+Contadores e taxas
+  data_received                          56245 (35427/s)
+  data_sent                              17925 (11290/s)
+  fluxo_u2_resgate_ok                    100.00 %
+  http_req_failed                        0.00 %
+  http_reqs                              21.00 (13.23/s)
+  iterations                             3.00 (1.89/s)
+
+Thresholds
+  OK     fluxo_u2_resgate_ms  p(95)<2000
+  OK     fluxo_u2_resgate_ok  rate>0.99
+  OK     http_req_failed  rate<0.01
+
+RESULTADO: sem thresholds violados
+
+running (00m01.6s), 0/1 VUs, 3 complete and 0 interrupted iterations
+default ✓ [ 100% ] 1 VUs  00m01.6s/10m0s  3/3 shared iters

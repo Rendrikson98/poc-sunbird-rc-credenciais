@@ -1,0 +1,91 @@
+{
+ "rotulo": "depois",
+ "quando": "2026-11-27T14:16:21.104Z",
+ "STATUS_LIST_ENABLED_no_container": "true",
+ "credencialId": "did:rcw:20dd9d2c-6c4e-44e9-8975-461a0df11bd1",
+ "tem_credentialStatus": true,
+ "credentialStatus": {
+  "id": "did:rcw:ae86464d-5945-4268-a804-b822f8db349d#0",
+  "type": "RevocationList2020Status",
+  "revocationListIndex": "0",
+  "revocationListCredential": "did:rcw:ae86464d-5945-4268-a804-b822f8db349d"
+ },
+ "log_relevante": [
+  "[Nest] 18  - 11/27/2026, 2:16:15 PM     LOG [InstanceLoader] RevocationListModule dependencies initialized +2ms",
+  "[Nest] 18  - 11/27/2026, 2:16:16 PM     LOG [RouterExplorer] Mapped {/credentials/status-list/:id, GET} route +2ms",
+  "[Nest] 18  - 11/27/2026, 2:16:16 PM     LOG [RouterExplorer] Mapped {/credentials/revocation-list, GET} route +2ms"
+ ],
+ "credencial": {
+  "id": "did:rcw:20dd9d2c-6c4e-44e9-8975-461a0df11bd1",
+  "type": [
+   "VerifiableCredential",
+   "CertificadoConclusao"
+  ],
+  "proof": {
+   "type": "Ed25519Signature2020",
+   "created": "2026-11-27T14:16:19Z",
+   "proofValue": "z44teATzFGTpJoekE5dMgmDzztHqQPDi6fzJodaeDdojfWvCpUVo6F4vUcSY2pMupfyywfv1PhYQdngDL6naBFXtK",
+   "proofPurpose": "assertionMethod",
+   "verificationMethod": "did:issuer:17c7c39b-5855-4b26-9c35-44dbd559c59d#key-0"
+  },
+  "issuer": "did:issuer:17c7c39b-5855-4b26-9c35-44dbd559c59d",
+  "@context": [
+   "https://www.w3.org/2018/credentials/v1",
+   {
+    "@vocab": "https://gestao-escolar.example/vocab#"
+   },
+   "https://w3id.org/security/suites/ed25519-2020/v1"
+  ],
+  "issuanceDate": "2026-11-27T14:16:17.444Z",
+  "credentialStatus": {
+   "id": "did:rcw:ae86464d-5945-4268-a804-b822f8db349d#0",
+   "type": "RevocationList2020Status",
+   "revocationListIndex": "0",
+   "revocationListCredential": "did:rcw:ae86464d-5945-4268-a804-b822f8db349d"
+  },
+  "credentialSubject": {
+   "id": "urn:ge:matricula:2025-008191",
+   "cpf": "91000319172",
+   "etapa": "Ensino Fundamental",
+   "serie": "9º ano",
+   "turma": "9º ano B (tarde)",
+   "escola": "Escola Estadual Taquaral",
+   "estado": "São Paulo",
+   "historico": [
+    {
+     "etapa": "Ensino Fundamental",
+     "serie": "9º ano",
+     "escola": "Escola Estadual Taquaral",
+     "anoLetivo": 2025,
+     "disciplinas": [
+      {
+       "nota": 9.6,
+       "disciplina": "Língua Portuguesa"
+      },
+      {
+       "nota": 9.1,
+       "disciplina": "Matemática"
+      },
+      {
+       "nota": 9.7,
+       "disciplina": "Ciências"
+      },
+      {
+       "nota": 6.5,
+       "disciplina": "História"
+      }
+     ]
+    }
+   ],
+   "municipio": "Campinas",
+   "instituicao": "Sistema de Gestão Escolar",
+   "nomeCompleto": "Juliana Costa Martins",
+   "dataConclusao": "2025-12-18",
+   "dataNascimento": "2011-03-04",
+   "numeroRegistro": "CC-2026-003191",
+   "numeroMatricula": "2025-008191",
+   "anoLetivoConcluido": 2025,
+   "historicoConsolidadoEm": "2026-11-26T14:30:37.020Z"
+  }
+ }
+}

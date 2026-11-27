@@ -1,0 +1,68 @@
+{
+  "quando": "2026-11-27T13:32:39.146Z",
+  "qr_data": "openid-credential-offer://?credential_offer_uri=http%3A%2F%2Fhost.docker.internal%3A3400%2Foid4vc%2Foffer%2Fea334820-3c07-438f-b67e-7fa148978ab8",
+  "formato": "vc+sd-jwt",
+  "chaves_resposta_credential_endpoint": [
+    "credential",
+    "c_nonce",
+    "format"
+  ],
+  "chaves_oferta": [
+    "credential_issuer",
+    "credential_configuration_ids",
+    "grants"
+  ],
+  "credential_issuer": "http://host.docker.internal:3400",
+  "sdjwt": {
+    "header": {
+      "typ": "vc+sd-jwt",
+      "alg": "ES256",
+      "kid": "did:issuer:17c7c39b-5855-4b26-9c35-44dbd559c59d#jwt-key-1"
+    },
+    "iss": "did:issuer:17c7c39b-5855-4b26-9c35-44dbd559c59d",
+    "vct": "http://host.docker.internal:3400/vct/credencialescolar",
+    "cnf": {
+      "jwk": {
+        "kty": "EC",
+        "crv": "P-256",
+        "x": "MkxzFJsIFpaoWOJx45RpodTRjYqTFK7JidxjLPIJ3-k",
+        "y": "bDVG_gx84xFbvCtCumpewilljVU7weXZNzNSu5jHtpU"
+      }
+    },
+    "claims_no_payload": [
+      "iss",
+      "sub",
+      "iat",
+      "vct",
+      "jti",
+      "cnf",
+      "_sd",
+      "_sd_alg"
+    ],
+    "revelacoes": [
+      "numeroMatricula",
+      "nomeCompleto",
+      "cpf",
+      "dataNascimento",
+      "escola",
+      "municipio",
+      "estado",
+      "etapa",
+      "serie",
+      "turma",
+      "turno",
+      "anoLetivo",
+      "situacaoMatricula",
+      "validoAte",
+      "historicoConsolidadoEm",
+      "historico"
+    ]
+  },
+  "proxy_poc": {
+    "uri_oferta_original": "http://host.docker.internal:3400/oid4vc/offer/af793908-0b03-473a-8f15-c6d9eef2a7e5",
+    "url_proxy": "http://localhost:5070/api/oid4vc/oid4vc/offer/af793908-0b03-473a-8f15-c6d9eef2a7e5",
+    "status": 200,
+    "tem_pre_authorized_code": true,
+    "amostra": "{\"credential_issuer\":\"http://host.docker.internal:3400\",\"credential_configuration_ids\":[\"did:schema:344bbef4-63a3-4107-9467-eb75ee018b09\"],\"grants\":{\"urn:ietf:params:oauth:grant-type:pre-authorized_co"
+  }
+}

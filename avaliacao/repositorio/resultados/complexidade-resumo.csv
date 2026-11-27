@@ -1,0 +1,11 @@
+conjunto,componente,n_funcoes,mediana,p90,maximo,pct_acima_10,pct_acima_20
+POC,TOTAL,1072,2,7,81,4.94,0.84
+POC,carteira,261,2,7,31,6.13,1.15
+POC,emissao,391,2,6,81,3.58,0.26
+POC,suporte,244,2,6,29,4.51,1.23
+POC,verificador,176,2,8,25,6.82,1.14
+SUNBIRD,TOTAL,393,2,7,66,4.07,1.02
+SUNBIRD,credential-schema,59,1,5,26,3.39,1.69
+SUNBIRD,credentials-service,105,2,6,19,5.71,0
+SUNBIRD,identity-service,90,1,7,24,1.11,1.11
+SUNBIRD,oid4vc-service,139,2,7,66,5.04,1.44

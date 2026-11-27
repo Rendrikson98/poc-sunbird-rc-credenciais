@@ -1,0 +1,41 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/did/v1"
+  ],
+  "id": "did:issuer:17c7c39b-5855-4b26-9c35-44dbd559c59d",
+  "alsoKnownAs": [
+    "Sistema de Gestão Escolar"
+  ],
+  "service": [],
+  "verificationMethod": [
+    {
+      "id": "did:issuer:17c7c39b-5855-4b26-9c35-44dbd559c59d#key-0",
+      "type": "Ed25519VerificationKey2020",
+      "@context": "https://w3id.org/security/suites/ed25519-2020/v1",
+      "controller": "did:issuer:17c7c39b-5855-4b26-9c35-44dbd559c59d",
+      "publicKeyMultibase": "z6MkkeUYdXKffJaKWda7nr7Tfj8DnTChCXAALmA5C8jH24Bw"
+    },
+    {
+      "id": "did:issuer:17c7c39b-5855-4b26-9c35-44dbd559c59d#jwt-key-1",
+      "type": "JsonWebKey2020",
+      "controller": "did:issuer:17c7c39b-5855-4b26-9c35-44dbd559c59d",
+      "publicKeyJwk": {
+        "kty": "EC",
+        "x": "_yBuIjgNNQMV0eYF7zM-7Hi4ESOUjEnwW1VKELA-nt8",
+        "y": "QOFvKo2MwETQLZf0KObabNHioc2gU6LWjaqMTkuFDug",
+        "crv": "P-256",
+        "alg": "ES256",
+        "use": "sig",
+        "kid": "did:issuer:17c7c39b-5855-4b26-9c35-44dbd559c59d#jwt-key-1"
+      }
+    }
+  ],
+  "authentication": [
+    "did:issuer:17c7c39b-5855-4b26-9c35-44dbd559c59d#key-0",
+    "did:issuer:17c7c39b-5855-4b26-9c35-44dbd559c59d#jwt-key-1"
+  ],
+  "assertionMethod": [
+    "did:issuer:17c7c39b-5855-4b26-9c35-44dbd559c59d#key-0",
+    "did:issuer:17c7c39b-5855-4b26-9c35-44dbd559c59d#jwt-key-1"
+  ]
+}

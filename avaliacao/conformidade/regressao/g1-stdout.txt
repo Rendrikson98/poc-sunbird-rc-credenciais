@@ -1,0 +1,55 @@
+time="2026-11-27T10:57:19-03:00" level=warning msg="\"cli\" level configuration overrode scenarios configuration entirely"
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: cenarios/g1.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 1 max VUs, 10m30s max duration (incl. graceful stop):
+              * default: 3 iterations shared among 1 VUs (maxDuration: 10m0s, gracefulStop: 30s)
+
+
+running (00m01.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+default   [   0% ] 1 VUs  00m01.0s/10m0s  0/3 shared iters
+
+running (00m02.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+default   [   0% ] 1 VUs  00m02.0s/10m0s  0/3 shared iters
+
+running (00m03.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+default   [   0% ] 1 VUs  00m03.0s/10m0s  0/3 shared iters
+
+running (00m04.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+default   [   0% ] 1 VUs  00m04.0s/10m0s  0/3 shared iters
+
+g1 / perfil smoke
+duração do teste: 4.70 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_g1_resgate_ms                    1566 / 246 / 3450 / 3850 / 4171 / 4251
+  http_req_duration                      221 / 7.87 / 162 / 206 / 3349 / 4135
+
+Contadores e taxas
+  checks                                 100.00 %
+  data_received                          34819 (7407/s)
+  data_sent                              7284 (1550/s)
+  fluxo_g1_resgate_ok                    100.00 %
+  http_req_failed                        0.00 %
+  http_reqs                              21.00 (4.47/s)
+  iterations                             3.00 (0.64/s)
+
+Thresholds
+  FALHOU fluxo_g1_resgate_ms  p(95)<2000
+  OK     fluxo_g1_resgate_ok  rate>0.99
+  OK     http_req_failed  rate<0.01
+
+RESULTADO: REPROVADO (1 threshold(s))
+
+running (00m04.7s), 0/1 VUs, 3 complete and 0 interrupted iterations
+default ✓ [ 100% ] 1 VUs  00m04.7s/10m0s  3/3 shared iters
+time="2026-11-27T10:57:25-03:00" level=error msg="thresholds on metrics 'fluxo_g1_resgate_ms' have been crossed"

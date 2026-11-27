@@ -1,0 +1,21 @@
+u2 / perfil smoke
+duração do teste: 2.29 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_u2_resgate_ms                    764 / 262 / 1476 / 1627 / 1749 / 1779
+  http_req_duration                      107 / 14.96 / 142 / 173 / 1195 / 1450
+
+Contadores e taxas
+  data_received                          56634 (24691/s)
+  data_sent                              17746 (7737/s)
+  fluxo_u2_resgate_ok                    100.00 %
+  http_req_failed                        0.00 %
+  http_reqs                              21.00 (9.16/s)
+  iterations                             3.00 (1.31/s)
+
+Thresholds
+  OK     fluxo_u2_resgate_ms  p(95)<2000
+  OK     fluxo_u2_resgate_ok  rate>0.99
+  OK     http_req_failed  rate<0.01
+
+RESULTADO: sem thresholds violados

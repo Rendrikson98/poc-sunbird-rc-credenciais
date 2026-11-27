@@ -1,0 +1,18 @@
+{
+  "name": "conformidade-avaliacao",
+  "private": true,
+  "type": "module",
+  "description": "Avaliação de conformidade: verificador externo independente de credenciais Sunbird RC",
+  "scripts": {
+    "test": "node --test verificador-externo/",
+    "auditar": "node verificador-externo/auditar-dependencias.mjs"
+  },
+  "dependencies": {
+    "@noble/curves": "2.4.0",
+    "@noble/hashes": "2.4.0",
+    "@scure/base": "2.4.0",
+    "jsonld-streaming-parser": "5.0.2",
+    "n3": "1.26.0",
+    "rdfjs-c14n": "3.1.4"
+  }
+}

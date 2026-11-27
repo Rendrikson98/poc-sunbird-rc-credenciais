@@ -1,0 +1,67 @@
+{
+  "id": "did:rcw:db15da4e-9d45-40c7-b5ee-c377ffd7a22d",
+  "type": [
+    "VerifiableCredential",
+    "CertificadoConclusao"
+  ],
+  "proof": {
+    "type": "Ed25519Signature2020",
+    "created": "2026-11-26T14:34:57Z",
+    "proofValue": "z2EsJEqMdVw6HHKBSN1xzHcsEnVJ6rf3ZY9YqRgtpsM6VhcLYhB9kVZH7r85yt1Aaix12fpggVSwTKq5stiFYG8nN",
+    "proofPurpose": "assertionMethod",
+    "verificationMethod": "did:issuer:17c7c39b-5855-4b26-9c35-44dbd559c59d#key-0"
+  },
+  "issuer": "did:issuer:17c7c39b-5855-4b26-9c35-44dbd559c59d",
+  "@context": [
+    "https://www.w3.org/2018/credentials/v1",
+    {
+      "@vocab": "https://gestao-escolar.example/vocab#"
+    },
+    "https://w3id.org/security/suites/ed25519-2020/v1"
+  ],
+  "issuanceDate": "2026-11-26T14:34:57.334Z",
+  "credentialSubject": {
+    "id": "urn:ge:matricula:2025-009997",
+    "cpf": "91000499723",
+    "etapa": "Ensino Fundamental",
+    "serie": "9º ano",
+    "turma": "9º ano B (tarde)",
+    "escola": "Escola Estadual Taquaral",
+    "estado": "São Paulo",
+    "historico": [
+      {
+        "etapa": "Ensino Fundamental",
+        "serie": "9º ano",
+        "escola": "Escola Estadual Taquaral",
+        "anoLetivo": 2025,
+        "disciplinas": [
+          {
+            "nota": 8.5,
+            "disciplina": "Língua Portuguesa"
+          },
+          {
+            "nota": 9.2,
+            "disciplina": "Matemática"
+          },
+          {
+            "nota": 4.2,
+            "disciplina": "Ciências"
+          },
+          {
+            "nota": 8.8,
+            "disciplina": "História"
+          }
+        ]
+      }
+    ],
+    "municipio": "Campinas",
+    "instituicao": "Sistema de Gestão Escolar",
+    "nomeCompleto": "Sofia Ribeiro Nascimento",
+    "dataConclusao": "2025-12-16",
+    "dataNascimento": "2011-08-25",
+    "numeroRegistro": "CC-2026-004997",
+    "numeroMatricula": "2025-009997",
+    "anoLetivoConcluido": 2025,
+    "historicoConsolidadoEm": "2026-11-26T14:34:57.334Z"
+  }
+}

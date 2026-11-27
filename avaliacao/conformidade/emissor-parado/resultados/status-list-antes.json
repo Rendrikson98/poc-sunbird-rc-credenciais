@@ -1,0 +1,82 @@
+{
+ "rotulo": "antes",
+ "quando": "2026-11-27T14:11:42.082Z",
+ "STATUS_LIST_ENABLED_no_container": "true",
+ "credencialId": "did:rcw:f1cc57a9-cb66-4e70-9594-9f3b3825ecfe",
+ "tem_credentialStatus": false,
+ "credentialStatus": null,
+ "log_relevante": [
+  "[Nest] 18  - 11/27/2026, 2:11:38 PM     LOG [InstanceLoader] RevocationListModule dependencies initialized +1ms",
+  "[Nest] 18  - 11/27/2026, 2:11:38 PM     LOG [RouterExplorer] Mapped {/credentials/status-list/:id, GET} route +1ms",
+  "[Nest] 18  - 11/27/2026, 2:11:38 PM     LOG [RouterExplorer] Mapped {/credentials/revocation-list, GET} route +1ms",
+  "[Nest] 18  - 11/27/2026, 2:11:40 PM   ERROR [CredentialsService] Error allocating status list index",
+  "[Nest] 18  - 11/27/2026, 2:11:40 PM   ERROR [CredentialsService] TypeError: base64url.encode is not a function"
+ ],
+ "credencial": {
+  "id": "did:rcw:f1cc57a9-cb66-4e70-9594-9f3b3825ecfe",
+  "type": [
+   "VerifiableCredential",
+   "CertificadoConclusao"
+  ],
+  "proof": {
+   "type": "Ed25519Signature2020",
+   "created": "2026-11-27T14:11:40Z",
+   "proofValue": "z3qmXrqPaFY5HLcDURAbLKUUAR4L1XpqAoYDBgeUjqxz4iMsiXpYbHZLNstnkPQjYf4wGGdwRdpnrv2wVEfsie6jz",
+   "proofPurpose": "assertionMethod",
+   "verificationMethod": "did:issuer:17c7c39b-5855-4b26-9c35-44dbd559c59d#key-0"
+  },
+  "issuer": "did:issuer:17c7c39b-5855-4b26-9c35-44dbd559c59d",
+  "@context": [
+   "https://www.w3.org/2018/credentials/v1",
+   {
+    "@vocab": "https://gestao-escolar.example/vocab#"
+   },
+   "https://w3id.org/security/suites/ed25519-2020/v1"
+  ],
+  "issuanceDate": "2026-11-27T14:11:39.859Z",
+  "credentialSubject": {
+   "id": "urn:ge:matricula:2025-008191",
+   "cpf": "91000319172",
+   "etapa": "Ensino Fundamental",
+   "serie": "9º ano",
+   "turma": "9º ano B (tarde)",
+   "escola": "Escola Estadual Taquaral",
+   "estado": "São Paulo",
+   "historico": [
+    {
+     "etapa": "Ensino Fundamental",
+     "serie": "9º ano",
+     "escola": "Escola Estadual Taquaral",
+     "anoLetivo": 2025,
+     "disciplinas": [
+      {
+       "nota": 9.6,
+       "disciplina": "Língua Portuguesa"
+      },
+      {
+       "nota": 9.1,
+       "disciplina": "Matemática"
+      },
+      {
+       "nota": 9.7,
+       "disciplina": "Ciências"
+      },
+      {
+       "nota": 6.5,
+       "disciplina": "História"
+      }
+     ]
+    }
+   ],
+   "municipio": "Campinas",
+   "instituicao": "Sistema de Gestão Escolar",
+   "nomeCompleto": "Juliana Costa Martins",
+   "dataConclusao": "2025-12-18",
+   "dataNascimento": "2011-03-04",
+   "numeroRegistro": "CC-2026-003191",
+   "numeroMatricula": "2025-008191",
+   "anoLetivoConcluido": 2025,
+   "historicoConsolidadoEm": "2026-11-26T14:30:37.020Z"
+  }
+ }
+}

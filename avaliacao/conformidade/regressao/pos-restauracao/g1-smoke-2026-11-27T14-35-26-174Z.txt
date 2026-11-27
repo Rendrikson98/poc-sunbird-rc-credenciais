@@ -1,0 +1,22 @@
+g1 / perfil smoke
+duração do teste: 0.95 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_g1_resgate_ms                    316 / 269 / 441 / 463 / 480 / 484
+  http_req_duration                      43.13 / 6.74 / 163 / 238 / 317 / 337
+
+Contadores e taxas
+  checks                                 100.00 %
+  data_received                          34582 (36305/s)
+  data_sent                              7155 (7512/s)
+  fluxo_g1_resgate_ok                    100.00 %
+  http_req_failed                        0.00 %
+  http_reqs                              21.00 (22.05/s)
+  iterations                             3.00 (3.15/s)
+
+Thresholds
+  OK     fluxo_g1_resgate_ms  p(95)<2000
+  OK     fluxo_g1_resgate_ok  rate>0.99
+  OK     http_req_failed  rate<0.01
+
+RESULTADO: sem thresholds violados

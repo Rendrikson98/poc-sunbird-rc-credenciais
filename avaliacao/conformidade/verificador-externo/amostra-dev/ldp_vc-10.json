@@ -1,0 +1,67 @@
+{
+  "id": "did:rcw:f0654aec-3841-4aa2-bf47-807b0bad78d9",
+  "type": [
+    "VerifiableCredential",
+    "CertificadoConclusao"
+  ],
+  "proof": {
+    "type": "Ed25519Signature2020",
+    "created": "2026-11-26T14:34:56Z",
+    "proofValue": "z45k2wSLA6JmPYDvkXjQgrLdsTVYuU9Vf4uQFTjvxtggMFdGrSb9bCnPPp6QRBk8BMfJNdJ2i28fKFFWiRLQ8cG9S",
+    "proofPurpose": "assertionMethod",
+    "verificationMethod": "did:issuer:17c7c39b-5855-4b26-9c35-44dbd559c59d#key-0"
+  },
+  "issuer": "did:issuer:17c7c39b-5855-4b26-9c35-44dbd559c59d",
+  "@context": [
+    "https://www.w3.org/2018/credentials/v1",
+    {
+      "@vocab": "https://gestao-escolar.example/vocab#"
+    },
+    "https://w3id.org/security/suites/ed25519-2020/v1"
+  ],
+  "issuanceDate": "2026-11-26T14:34:56.641Z",
+  "credentialSubject": {
+    "id": "urn:ge:matricula:2025-009991",
+    "cpf": "91000499138",
+    "etapa": "Ensino Fundamental",
+    "serie": "9º ano",
+    "turma": "9º ano A (manhã)",
+    "escola": "Escola Municipal Barão Geraldo",
+    "estado": "São Paulo",
+    "historico": [
+      {
+        "etapa": "Ensino Fundamental",
+        "serie": "9º ano",
+        "escola": "Escola Municipal Barão Geraldo",
+        "anoLetivo": 2025,
+        "disciplinas": [
+          {
+            "nota": 4.2,
+            "disciplina": "Língua Portuguesa"
+          },
+          {
+            "nota": 4.5,
+            "disciplina": "Matemática"
+          },
+          {
+            "nota": 9.6,
+            "disciplina": "Ciências"
+          },
+          {
+            "nota": 6.1,
+            "disciplina": "História"
+          }
+        ]
+      }
+    ],
+    "municipio": "Campinas",
+    "instituicao": "Sistema de Gestão Escolar",
+    "nomeCompleto": "Otávio Moreira Ferreira",
+    "dataConclusao": "2025-12-14",
+    "dataNascimento": "2011-03-14",
+    "numeroRegistro": "CC-2026-004991",
+    "numeroMatricula": "2025-009991",
+    "anoLetivoConcluido": 2025,
+    "historicoConsolidadoEm": "2026-11-26T14:34:56.641Z"
+  }
+}

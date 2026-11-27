@@ -1,0 +1,81 @@
+time="2026-11-27T11:35:32-03:00" level=warning msg="\"cli\" level configuration overrode scenarios configuration entirely"
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: cenarios/g3.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 1 max VUs, 10m30s max duration (incl. graceful stop):
+              * default: 3 iterations shared among 1 VUs (maxDuration: 10m0s, gracefulStop: 30s)
+
+
+Run       [ 100% ] setup()
+default   [   0% ]
+
+Run       [ 100% ] setup()
+default   [   0% ]
+
+Run       [ 100% ] setup()
+default   [   0% ]
+
+Run       [ 100% ] setup()
+default   [   0% ]
+
+Run       [ 100% ] setup()
+default   [   0% ]
+
+Run       [ 100% ] setup()
+default   [   0% ]
+
+Run       [ 100% ] setup()
+default   [   0% ]
+
+Run       [ 100% ] setup()
+default   [   0% ]
+
+Run       [ 100% ] setup()
+default   [   0% ]
+
+Run       [ 100% ] setup()
+default   [   0% ]
+
+Run       [ 100% ] setup()
+default   [   0% ]
+
+Run       [ 100% ] setup()
+default   [   0% ]
+
+Run       [ 100% ] setup()
+default   [   0% ]
+
+g3 / perfil smoke
+duração do teste: 13.31 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_g3_validacao_ms                  42.67 / 46.00 / 47.60 / 47.80 / 47.96 / 48.00
+  http_req_duration                      48.68 / 9.58 / 216 / 263 / 295 / 328
+
+Contadores e taxas
+  checks                                 100.00 %
+  data_received                          544595 (40925/s)
+  data_sent                              108704 (8169/s)
+  fluxo_g3_validacao_ok                  100.00 %
+  http_req_failed                        0.00 %
+  http_reqs                              265 (19.91/s)
+  iterations                             3.00 (0.23/s)
+
+Thresholds
+  OK     fluxo_g3_validacao_ms  p(95)<2000
+  OK     fluxo_g3_validacao_ok  rate>0.99
+  OK     http_req_failed  rate<0.01
+
+RESULTADO: sem thresholds violados
+
+running (00m13.3s), 0/1 VUs, 3 complete and 0 interrupted iterations
+default ✓ [ 100% ] 1 VUs  00m00.1s/10m0s  3/3 shared iters

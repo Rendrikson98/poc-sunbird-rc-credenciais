@@ -1,0 +1,165 @@
+{
+  "quando": "2026-11-27T14:33:51.082Z",
+  "modo": "nao assinado (redirect_uri:)",
+  "walletId": "9a8cf14e-b990-471c-99bd-8efd45001b1a",
+  "credencial": {
+    "id": "b4a46bb1-a7de-4ce2-abb9-a1ec22d0f23f",
+    "format": "dc+sd-jwt",
+    "issuer": "did:issuer:17c7c39b-5855-4b26-9c35-44dbd559c59d",
+    "vct": "http://host.docker.internal:3401/vct/credencialescolar",
+    "claims_divulgaveis": [
+      "anoLetivo",
+      "nomeCompleto",
+      "municipio",
+      "escola",
+      "historicoConsolidadoEm",
+      "dataNascimento",
+      "numeroMatricula",
+      "historico",
+      "cpf",
+      "serie",
+      "turno",
+      "etapa",
+      "turma",
+      "situacaoMatricula",
+      "validoAte",
+      "estado"
+    ]
+  },
+  "corpo_pedido": {
+    "dcql_query": {
+      "credentials": [
+        {
+          "id": "cred",
+          "format": "dc+sd-jwt",
+          "meta": {
+            "vct_values": [
+              "http://host.docker.internal:3401/vct/credencialescolar"
+            ]
+          },
+          "claims": [
+            {
+              "path": [
+                "nomeCompleto"
+              ]
+            },
+            {
+              "path": [
+                "situacaoMatricula"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "signed": false
+  },
+  "resposta_pedido": {
+    "status": 201,
+    "corpo": {
+      "transaction_id": "528d735a-d364-4670-a1c8-2395352f66dd",
+      "request_uri": "http://host.docker.internal:3401/vp/request-object/528d735a-d364-4670-a1c8-2395352f66dd",
+      "qr_data": "openid4vp://?client_id=redirect_uri%3Ahttp%3A%2F%2Fhost.docker.internal%3A3401%2Fvp%2Fresponse&request_uri=http%3A%2F%2Fhost.docker.internal%3A3401%2Fvp%2Frequest-object%2F528d735a-d364-4670-a1c8-2395352f66dd"
+    }
+  },
+  "uri_openid4vp": "openid4vp://?client_id=redirect_uri%3Ahttp%3A%2F%2Fhost.docker.internal%3A3401%2Fvp%2Fresponse&request_uri=http%3A%2F%2Fhost.docker.internal%3A3401%2Fvp%2Frequest-object%2F528d735a-d364-4670-a1c8-2395352f66dd",
+  "request_object_inspecao": {
+    "status": 200,
+    "corpo": {
+      "client_id": "redirect_uri:http://host.docker.internal:3401/vp/response",
+      "response_type": "vp_token",
+      "response_mode": "direct_post",
+      "response_uri": "http://host.docker.internal:3401/vp/response",
+      "nonce": "5iDdEOnWBjrUKKRVDZA6K8hso08Je0P2",
+      "state": "FCS29aofih2xRAZxlE3GxQ",
+      "dcql_query": {
+        "credentials": [
+          {
+            "id": "cred",
+            "format": "dc+sd-jwt",
+            "meta": {
+              "vct_values": [
+                "http://host.docker.internal:3401/vct/credencialescolar"
+              ]
+            },
+            "claims": [
+              {
+                "path": [
+                  "nomeCompleto"
+                ]
+              },
+              {
+                "path": [
+                  "situacaoMatricula"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "carteira": {
+    "http_status": 200,
+    "resposta": {
+      "transmission_success": true,
+      "verifier_response": {
+        "redirect_uri": null,
+        "status": "ok"
+      },
+      "redirect_to": "null"
+    }
+  },
+  "verificador": {
+    "http_status": 200,
+    "resultado": {
+      "status": "verified",
+      "verified": true,
+      "checks": {
+        "holderSignature": "OK",
+        "nonce": "OK",
+        "audience": "OK",
+        "credentialSignatures": "OK",
+        "holderBinding": "OK",
+        "revocation": "OK",
+        "dcql": "OK"
+      },
+      "claims": {
+        "cred": {
+          "nomeCompleto": "Heitor Pereira Gomes",
+          "situacaoMatricula": "ATIVA"
+        }
+      },
+      "holderDid": "did:jwk:eyJrdHkiOiJFQyIsImNydiI6IlAtMjU2Iiwia2lkIjoiUV9nbzBhTmJscFN6dDNNb0RlRXVhU1J5WlVteVg2MUFzOWUzYnpEOGtJTSIsIngiOiI1UXFBVGhrc0FOMFZELUp1OE9oVmpaOUNhbWhGdDlQMEFWTVpPaHF6QXVzIiwieSI6ImpmTk9XeEpwdzJGVTBrT2pZQlpyOTJvVHhvbG1qa25SenBjeTVqMy0xNlEifQ"
+    },
+    "verified": true,
+    "checks": {
+      "holderSignature": "OK",
+      "nonce": "OK",
+      "audience": "OK",
+      "credentialSignatures": "OK",
+      "holderBinding": "OK",
+      "revocation": "OK",
+      "dcql": "OK"
+    }
+  },
+  "captura_proxy": [
+    {
+      "quando": "2026-11-27T14:33:51.853Z",
+      "metodo": "GET",
+      "url": "/vp/request-object/528d735a-d364-4670-a1c8-2395352f66dd",
+      "corpo": "",
+      "status": 200,
+      "resposta": "{\"client_id\":\"redirect_uri:http://host.docker.internal:3401/vp/response\",\"response_type\":\"vp_token\",\"response_mode\":\"direct_post\",\"response_uri\":\"http://host.docker.internal:3401/vp/response\",\"nonce\":\"5iDdEOnWBjrUKKRVDZA6K8hso08Je0P2\",\"state\":\"FCS29aofih2xRAZxlE3GxQ\",\"dcql_query\":{\"credentials\":[{\"id\":\"cred\",\"format\":\"dc+sd-jwt\",\"meta\":{\"vct_values\":[\"http://host.docker.internal:3401/vct/credencialescolar\"]},\"claims\":[{\"path\":[\"nomeCompleto\"]},{\"path\":[\"situacaoMatricula\"]}]}]}}"
+    },
+    {
+      "quando": "2026-11-27T14:33:52.545Z",
+      "metodo": "POST",
+      "url": "/vp/response",
+      "content_type": "application/x-www-form-urlencoded; charset=UTF-8",
+      "corpo": "vp_token=%7B%22cred%22%3A%5B%22eyJ0eXAiOiJ2YytzZC1qd3QiLCJhbGciOiJFUzI1NiIsImtpZCI6ImRpZDppc3N1ZXI6MTdjN2MzOWItNTg1NS00YjI2LTljMzUtNDRkYmQ1NTljNTlkI2p3dC1rZXktMSJ9.eyJpc3MiOiJkaWQ6aXNzdWVyOjE3YzdjMzliLTU4NTUtNGIyNi05YzM1LTQ0ZGJkNTU5YzU5ZCIsInN1YiI6ImRpZDpqd2s6ZXlKcmRIa2lPaUpGUXlJc0ltTnlkaUk2SWxBdE1qVTJJaXdpYTJsa0lqb2lVVjluYnpCaFRtSnNjRk42ZEROTmIwUmxSWFZoVTFKNVdsVnRlVmcyTVVGek9XVXpZbnBFT0d0SlRTSXNJbmdpT2lJMVVYRkJWR2hyYzBGT01GWkVMVXAxT0U5b1ZtcGFPVU5oYldoR2REbFFNRUZXVFZwUGFIRjZRWFZ6SWl3aWVTSTZJbXBtVGs5WGVFcHdkekpHVlRCclQycFpRbHB5T1RKdlZIaHZiRzFxYTI1U2VuQmplVFZxTXkweE5sRWlmUSIsImlhdCI6MTc5NTc4NzY2NCwidmN0IjoiaHR0cDovL2hvc3QuZG9ja2VyLmludGVybmFsOjM0MDEvdmN0L2NyZWRlbmNpYWxlc2NvbGFyIiwianRpIjoiZGlkOnJjdzo5Zjg5YTg1MS01ZTU0LTRjZGYtYTJlNS1lYzc3N2U4YWFiNWEiLCJjbmYiOnsiandrIjp7Imt0eSI6IkVDIiwiY3J2IjoiUC0yNTYiLCJraWQiOiJRX2dvMGFOYmxwU3p0M01vRGVFdWFTUnlaVW15WDYxQXM5ZTNiekQ4a0lNIiwieCI6IjVRcUFUaGtzQU4wVkQtSnU4T2hWalo5Q2FtaEZ0OVAwQVZNWk9ocXpBdXMiLCJ5IjoiamZOT1d4SnB3MkZVMGtPallCWnI5Mm9UeG9sbWprblJ6cGN5NWozLTE2USJ9fSwiX3NkIjpbIjJxZWstUTB0SnBGSGRUUC1QOGZxb1NFYjkyTi11N3lVeXVTdV9FWktUYjAiLCI2Mjcwa2RLZWVrMHA0M0JCY25ZcjJMSk02SWZ6UkJjRkJ0S0hITXRWMEd3IiwiNzVDYS1KVklCMEpnZ1Rmb1JVYnZQUnd4VmZYM0JWbWFsaTlIc0YtRXJSSSIsIjk2TjUzUThwbVdaNHBnTWdEOTBzWHEwOXNDaGpKQktudzFFMEo2N1FmUTAiLCJGYjJOa0ROLV9FRWlZeXlzblp0djJJM0haVkZRaUY0RFhxWTVsUU93emRzIiwiS1hKTXF5RWV6VGRtbUJrTkRrUFdTaW9vS3RvaUU0Uk5qVzFtWVEwYTNWNCIsIkxmaS1ONUxiNnd4SllNYzJ4bEprWkx1RTkxamRsbFVNVzAyRG9oeXMwaEUiLCJPNHZ4bWZTVHBJT3RYa3hnUkNUd2xDZWtyTXJjUXRIaTY3",
+      "status": 200,
+      "resposta": "{\"redirect_uri\":null,\"status\":\"ok\"}"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+u3 / perfil smoke
+duração do teste: 3.84 s
+
+Tempos (ms): média / med / p90 / p95 / p99 / máx
+  fluxo_u3_candidatura_ms                42.67 / 45.00 / 46.60 / 46.80 / 46.96 / 47.00
+  http_req_duration                      27.41 / 7.71 / 120 / 130 / 146 / 147
+
+Contadores e taxas
+  data_received                          379013 (98659/s)
+  data_sent                              137354 (35754/s)
+  fluxo_u3_candidatura_ok                100.00 %
+  http_req_failed                        0.00 %
+  http_reqs                              115 (29.94/s)
+  iterations                             3.00 (0.78/s)
+
+Thresholds
+  OK     fluxo_u3_candidatura_ms  p(95)<2000
+  OK     fluxo_u3_candidatura_ok  rate>0.99
+  OK     http_req_failed  rate<0.01
+
+RESULTADO: sem thresholds violados

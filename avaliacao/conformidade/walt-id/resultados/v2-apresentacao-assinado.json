@@ -1,0 +1,65 @@
+{
+  "quando": "2026-11-27T14:33:58.156Z",
+  "modo": "assinado (client_id did:)",
+  "walletId": "9a8cf14e-b990-471c-99bd-8efd45001b1a",
+  "credencial": {
+    "id": "b4a46bb1-a7de-4ce2-abb9-a1ec22d0f23f",
+    "format": "dc+sd-jwt",
+    "issuer": "did:issuer:17c7c39b-5855-4b26-9c35-44dbd559c59d",
+    "vct": "http://host.docker.internal:3401/vct/credencialescolar",
+    "claims_divulgaveis": [
+      "anoLetivo",
+      "nomeCompleto",
+      "municipio",
+      "escola",
+      "historicoConsolidadoEm",
+      "dataNascimento",
+      "numeroMatricula",
+      "historico",
+      "cpf",
+      "serie",
+      "turno",
+      "etapa",
+      "turma",
+      "situacaoMatricula",
+      "validoAte",
+      "estado"
+    ]
+  },
+  "corpo_pedido": {
+    "dcql_query": {
+      "credentials": [
+        {
+          "id": "cred",
+          "format": "dc+sd-jwt",
+          "meta": {
+            "vct_values": [
+              "http://host.docker.internal:3401/vct/credencialescolar"
+            ]
+          },
+          "claims": [
+            {
+              "path": [
+                "nomeCompleto"
+              ]
+            },
+            {
+              "path": [
+                "situacaoMatricula"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "signed": true
+  },
+  "resposta_pedido": {
+    "status": 500,
+    "corpo": {
+      "statusCode": 500,
+      "message": "OID4VP_SIGN_REQUEST is enabled but no externally-resolvable verifier DID is configured (issuer DID is did:rcw:2d4c721b-8e02-4dc5-9e50-4259ba35039b; a did:rcw is resolvable only by identity-service itself, so no wallet could verify the request object) — set VERIFIER_DID to a did:web, or set OID4VP_SIGN_REQUEST=false / OID4VP_LEGACY_CLIENT_ID_SCHEME=true",
+      "error": "Internal Server Error"
+    }
+  }
+}

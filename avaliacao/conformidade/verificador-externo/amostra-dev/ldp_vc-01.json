@@ -1,0 +1,67 @@
+{
+  "id": "did:rcw:467e6ce7-9ec7-42ba-8c0c-8bbf9e868400",
+  "type": [
+    "VerifiableCredential",
+    "CertificadoConclusao"
+  ],
+  "proof": {
+    "type": "Ed25519Signature2020",
+    "created": "2026-11-26T14:34:57Z",
+    "proofValue": "z2ryC73z66M2Zi4khGY1MBDdNXcfk4gGfApeRmzSQvpn9S4CGssMETM1tMCfmLRW5qmddpVx6xxrUEiRF3qHGargq",
+    "proofPurpose": "assertionMethod",
+    "verificationMethod": "did:issuer:17c7c39b-5855-4b26-9c35-44dbd559c59d#key-0"
+  },
+  "issuer": "did:issuer:17c7c39b-5855-4b26-9c35-44dbd559c59d",
+  "@context": [
+    "https://www.w3.org/2018/credentials/v1",
+    {
+      "@vocab": "https://gestao-escolar.example/vocab#"
+    },
+    "https://w3id.org/security/suites/ed25519-2020/v1"
+  ],
+  "issuanceDate": "2026-11-26T14:34:57.715Z",
+  "credentialSubject": {
+    "id": "urn:ge:matricula:2025-010000",
+    "cpf": "91000500080",
+    "etapa": "Ensino Médio",
+    "serie": "3ª série",
+    "turma": "3ª série C (integral)",
+    "escola": "Escola Estadual Paulista",
+    "estado": "São Paulo",
+    "historico": [
+      {
+        "etapa": "Ensino Médio",
+        "serie": "3ª série",
+        "escola": "Escola Estadual Paulista",
+        "anoLetivo": 2025,
+        "disciplinas": [
+          {
+            "nota": 6.2,
+            "disciplina": "Língua Portuguesa"
+          },
+          {
+            "nota": 4.8,
+            "disciplina": "Matemática"
+          },
+          {
+            "nota": 6.9,
+            "disciplina": "Biologia"
+          },
+          {
+            "nota": 10,
+            "disciplina": "Física"
+          }
+        ]
+      }
+    ],
+    "municipio": "São Paulo",
+    "instituicao": "Sistema de Gestão Escolar",
+    "nomeCompleto": "Bruno Costa Almeida",
+    "dataConclusao": "2025-12-14",
+    "dataNascimento": "2006-10-22",
+    "numeroRegistro": "CC-2026-005000",
+    "numeroMatricula": "2025-010000",
+    "anoLetivoConcluido": 2025,
+    "historicoConsolidadoEm": "2026-11-26T14:34:57.715Z"
+  }
+}

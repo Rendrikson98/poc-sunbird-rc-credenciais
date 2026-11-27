@@ -1,0 +1,275 @@
+{
+ "config": "B",
+ "matriz": {
+  "1": {
+   "containers": {
+    "credential": "running",
+    "identity": "running"
+   },
+   "fonte": "ao vivo",
+   "formatos": {
+    "ldp_vc": {
+     "assinatura": {
+      "contagem": {
+       "ok": 51
+      },
+      "motivos": {
+       "ok": "ok"
+      },
+      "resultado": "ok"
+     },
+     "revogacao": {
+      "contagem": {
+       "ok": 51
+      },
+      "motivos": {
+       "ok": "nao_revogada"
+      },
+      "resultado": "ok"
+     },
+     "sunbird": {
+      "contagem": {
+       "falhou": 41,
+       "ok": 10
+      },
+      "motivos": {
+       "falhou": "status=ISSUED revoked=OK proof=NOK",
+       "ok": "status=REVOKED revoked=NOK proof=NOK"
+      },
+      "resultado": "misto"
+     }
+    },
+    "vc+sd-jwt": {
+     "assinatura": {
+      "contagem": {
+       "ok": 51
+      },
+      "motivos": {
+       "ok": "ok"
+      },
+      "resultado": "ok"
+     },
+     "revogacao": {
+      "contagem": {
+       "nao_verificavel": 51
+      },
+      "motivos": {
+       "nao_verificavel": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+      },
+      "resultado": "nao_verificavel"
+     },
+     "sunbird": {
+      "contagem": {
+       "ok": 51
+      },
+      "motivos": {
+       "ok": "status=ISSUED revoked=OK proof=OK"
+      },
+      "resultado": "ok"
+     }
+    }
+   }
+  },
+  "2": {
+   "containers": {
+    "credential": "exited",
+    "identity": "running"
+   },
+   "fonte": "ao vivo",
+   "formatos": {
+    "ldp_vc": {
+     "assinatura": {
+      "contagem": {
+       "ok": 51
+      },
+      "motivos": {
+       "ok": "ok"
+      },
+      "resultado": "ok"
+     },
+     "revogacao": {
+      "contagem": {
+       "indisponivel": 51
+      },
+      "motivos": {
+       "indisponivel": "status list: UND_ERR_SOCKET"
+      },
+      "resultado": "indisponivel"
+     },
+     "sunbird": {
+      "contagem": {
+       "indisponivel": 51
+      },
+      "motivos": {
+       "indisponivel": "GET verify: ECONNRESET"
+      },
+      "resultado": "indisponivel"
+     }
+    },
+    "vc+sd-jwt": {
+     "assinatura": {
+      "contagem": {
+       "ok": 51
+      },
+      "motivos": {
+       "ok": "ok"
+      },
+      "resultado": "ok"
+     },
+     "revogacao": {
+      "contagem": {
+       "nao_verificavel": 51
+      },
+      "motivos": {
+       "nao_verificavel": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+      },
+      "resultado": "nao_verificavel"
+     },
+     "sunbird": {
+      "contagem": {
+       "indisponivel": 51
+      },
+      "motivos": {
+       "indisponivel": "GET verify: ECONNREFUSED"
+      },
+      "resultado": "indisponivel"
+     }
+    }
+   }
+  },
+  "3": {
+   "containers": {
+    "credential": "exited",
+    "identity": "exited"
+   },
+   "fonte": "ao vivo",
+   "formatos": {
+    "ldp_vc": {
+     "assinatura": {
+      "contagem": {
+       "indisponivel": 51
+      },
+      "motivos": {
+       "indisponivel": "DID did:issuer:17c7c39b-5855-4b26-9c35-44dbd559c59d não resolvido: ECONNREFUSED"
+      },
+      "resultado": "indisponivel"
+     },
+     "revogacao": {
+      "contagem": {
+       "indisponivel": 51
+      },
+      "motivos": {
+       "indisponivel": "status list: ECONNREFUSED"
+      },
+      "resultado": "indisponivel"
+     },
+     "sunbird": {
+      "contagem": {
+       "indisponivel": 51
+      },
+      "motivos": {
+       "indisponivel": "GET verify: ECONNREFUSED"
+      },
+      "resultado": "indisponivel"
+     }
+    },
+    "vc+sd-jwt": {
+     "assinatura": {
+      "contagem": {
+       "indisponivel": 51
+      },
+      "motivos": {
+       "indisponivel": "DID did:issuer:17c7c39b-5855-4b26-9c35-44dbd559c59d não resolvido: ECONNREFUSED"
+      },
+      "resultado": "indisponivel"
+     },
+     "revogacao": {
+      "contagem": {
+       "nao_verificavel": 51
+      },
+      "motivos": {
+       "nao_verificavel": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+      },
+      "resultado": "nao_verificavel"
+     },
+     "sunbird": {
+      "contagem": {
+       "indisponivel": 51
+      },
+      "motivos": {
+       "indisponivel": "GET verify: ECONNREFUSED"
+      },
+      "resultado": "indisponivel"
+     }
+    }
+   }
+  },
+  "4": {
+   "containers": {
+    "credential": "exited",
+    "identity": "exited"
+   },
+   "fonte": "cache local",
+   "formatos": {
+    "ldp_vc": {
+     "assinatura": {
+      "contagem": {
+       "ok": 51
+      },
+      "motivos": {
+       "ok": "ok"
+      },
+      "resultado": "ok"
+     },
+     "revogacao": {
+      "contagem": {
+       "ok": 51
+      },
+      "motivos": {
+       "ok": "nao_revogada"
+      },
+      "resultado": "ok"
+     },
+     "sunbird": {
+      "contagem": {
+       "indisponivel": 51
+      },
+      "motivos": {
+       "indisponivel": "GET verify: ECONNREFUSED"
+      },
+      "resultado": "indisponivel"
+     }
+    },
+    "vc+sd-jwt": {
+     "assinatura": {
+      "contagem": {
+       "ok": 51
+      },
+      "motivos": {
+       "ok": "ok"
+      },
+      "resultado": "ok"
+     },
+     "revogacao": {
+      "contagem": {
+       "nao_verificavel": 51
+      },
+      "motivos": {
+       "nao_verificavel": "credencial sem credentialStatus: a revogação só existe no banco do emissor"
+      },
+      "resultado": "nao_verificavel"
+     },
+     "sunbird": {
+      "contagem": {
+       "indisponivel": 51
+      },
+      "motivos": {
+       "indisponivel": "GET verify: ECONNREFUSED"
+      },
+      "resultado": "indisponivel"
+     }
+    }
+   }
+  }
+ }
+}

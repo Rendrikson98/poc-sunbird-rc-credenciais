@@ -1,0 +1,67 @@
+{
+  "id": "did:rcw:d680c877-4c45-4eed-9e1e-91e8be29bd15",
+  "type": [
+    "VerifiableCredential",
+    "CertificadoConclusao"
+  ],
+  "proof": {
+    "type": "Ed25519Signature2020",
+    "created": "2026-11-26T14:34:56Z",
+    "proofValue": "z63oaLkSUZX1nxL2gFxxMCcLZLJL7YtpvfjX2PrN5QXNDzJu5iqMXQotuEaUNkUPPzz118pQxk3LhbaUEPbgdEJC6",
+    "proofPurpose": "assertionMethod",
+    "verificationMethod": "did:issuer:17c7c39b-5855-4b26-9c35-44dbd559c59d#key-0"
+  },
+  "issuer": "did:issuer:17c7c39b-5855-4b26-9c35-44dbd559c59d",
+  "@context": [
+    "https://www.w3.org/2018/credentials/v1",
+    {
+      "@vocab": "https://gestao-escolar.example/vocab#"
+    },
+    "https://w3id.org/security/suites/ed25519-2020/v1"
+  ],
+  "issuanceDate": "2026-11-26T14:34:56.853Z",
+  "credentialSubject": {
+    "id": "urn:ge:matricula:2025-009993",
+    "cpf": "91000499308",
+    "etapa": "Ensino Médio",
+    "serie": "3ª série",
+    "turma": "3ª série B (noite)",
+    "escola": "Escola Municipal Monteiro Lobato",
+    "estado": "Alagoas",
+    "historico": [
+      {
+        "etapa": "Ensino Médio",
+        "serie": "3ª série",
+        "escola": "Escola Municipal Monteiro Lobato",
+        "anoLetivo": 2025,
+        "disciplinas": [
+          {
+            "nota": 5.6,
+            "disciplina": "Língua Portuguesa"
+          },
+          {
+            "nota": 5,
+            "disciplina": "Matemática"
+          },
+          {
+            "nota": 5.3,
+            "disciplina": "Biologia"
+          },
+          {
+            "nota": 4,
+            "disciplina": "Física"
+          }
+        ]
+      }
+    ],
+    "municipio": "Maceió",
+    "instituicao": "Sistema de Gestão Escolar",
+    "nomeCompleto": "Ana Ribeiro Nascimento",
+    "dataConclusao": "2025-12-13",
+    "dataNascimento": "2007-05-07",
+    "numeroRegistro": "CC-2026-004993",
+    "numeroMatricula": "2025-009993",
+    "anoLetivoConcluido": 2025,
+    "historicoConsolidadoEm": "2026-11-26T14:34:56.852Z"
+  }
+}

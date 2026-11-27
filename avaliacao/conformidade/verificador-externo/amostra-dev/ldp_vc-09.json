@@ -1,0 +1,67 @@
+{
+  "id": "did:rcw:06f0bd56-1b07-42ba-a292-3adc6afd2c6f",
+  "type": [
+    "VerifiableCredential",
+    "CertificadoConclusao"
+  ],
+  "proof": {
+    "type": "Ed25519Signature2020",
+    "created": "2026-11-26T14:34:56Z",
+    "proofValue": "z2yx3FUdDWU6FUKPabfQSfPFvvkRA3S2g9Yyfri3uVhFvdM5zTeKmFRSvz8A5whc1j51jBJnDpMpsdDkty3wkFxvi",
+    "proofPurpose": "assertionMethod",
+    "verificationMethod": "did:issuer:17c7c39b-5855-4b26-9c35-44dbd559c59d#key-0"
+  },
+  "issuer": "did:issuer:17c7c39b-5855-4b26-9c35-44dbd559c59d",
+  "@context": [
+    "https://www.w3.org/2018/credentials/v1",
+    {
+      "@vocab": "https://gestao-escolar.example/vocab#"
+    },
+    "https://w3id.org/security/suites/ed25519-2020/v1"
+  ],
+  "issuanceDate": "2026-11-26T14:34:56.760Z",
+  "credentialSubject": {
+    "id": "urn:ge:matricula:2025-009992",
+    "cpf": "91000499219",
+    "etapa": "Ensino Médio",
+    "serie": "3ª série",
+    "turma": "3ª série C (integral)",
+    "escola": "Escola Municipal Monteiro Lobato",
+    "estado": "Alagoas",
+    "historico": [
+      {
+        "etapa": "Ensino Médio",
+        "serie": "3ª série",
+        "escola": "Escola Municipal Monteiro Lobato",
+        "anoLetivo": 2025,
+        "disciplinas": [
+          {
+            "nota": 7.1,
+            "disciplina": "Língua Portuguesa"
+          },
+          {
+            "nota": 4.9,
+            "disciplina": "Matemática"
+          },
+          {
+            "nota": 7.1,
+            "disciplina": "Biologia"
+          },
+          {
+            "nota": 8.2,
+            "disciplina": "Física"
+          }
+        ]
+      }
+    ],
+    "municipio": "Maceió",
+    "instituicao": "Sistema de Gestão Escolar",
+    "nomeCompleto": "Beatriz Barbosa Gomes",
+    "dataConclusao": "2025-12-17",
+    "dataNascimento": "2007-11-10",
+    "numeroRegistro": "CC-2026-004992",
+    "numeroMatricula": "2025-009992",
+    "anoLetivoConcluido": 2025,
+    "historicoConsolidadoEm": "2026-11-26T14:34:56.759Z"
+  }
+}

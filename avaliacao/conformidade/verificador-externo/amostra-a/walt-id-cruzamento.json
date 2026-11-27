@@ -1,0 +1,16 @@
+[
+ {
+  "carteira": "9a8cf14e-b990-471c-99bd-8efd45001b1a",
+  "credId": "b4a46bb1-a7de-4ce2-abb9-a1ec22d0f23f",
+  "formato": "dc+sd-jwt",
+  "issuer": "did:issuer:17c7c39b-5855-4b26-9c35-44dbd559c59d",
+  "tamanho": 3604,
+  "verificacao": {
+   "id": "did:rcw:9f89a851-5e54-4cdf-a2e5-ec777e8aab5a",
+   "formato": "vc+sd-jwt",
+   "assinatura": "valida",
+   "motivo": "ok",
+   "revogacao": "nao_verificavel"
+  }
+ }
+]

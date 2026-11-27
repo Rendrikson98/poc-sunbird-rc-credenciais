@@ -1,0 +1,10 @@
+arquivo,status,adicionadas,removidas
+.env.poc,A,37,0
+.gitattributes,A,2,0
+docker-compose.override.yml,M,6,0
+enable-v2.sh,M,4,0
+services/credentials-service/src/credentials/credentials.controller.ts,M,12,1
+services/credentials-service/src/credentials/credentials.service.ts,M,6,3
+services/credentials-service/src/credentials/utils/rendering.utils.service.spec.ts,A,38,0
+services/credentials-service/src/credentials/utils/rendering.utils.service.ts,M,55,6
+start-local-stack.sh,A,36,0
